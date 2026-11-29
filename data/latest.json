@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:59:26.650968+00:00",
+  "updated_at": "2026-11-29T16:03:03.897645+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2629,7 +2629,10 @@
       "cap_bn": 1.77,
       "name": "Golden Textiles & Clothes Wool",
       "tech": -0.424,
-      "change_pct": -2.42
+      "change_pct": -2.42,
+      "div_date": "2018-08-13",
+      "div_amt": 0.5,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "CEFM",
@@ -3138,6 +3141,169 @@
       "div_date": "2005-10-02",
       "div_amt": 0.073,
       "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "AFDI",
+      "price": 44.34,
+      "cap_bn": 0.8,
+      "name": "Alahly For Development & Investment",
+      "tech": -0.245,
+      "change_pct": 0.02
+    },
+    {
+      "symbol": "ICLE",
+      "price": 15.76,
+      "cap_bn": 0.79,
+      "name": "International Co. for Leasing SAE",
+      "tech": -0.367,
+      "change_pct": 0.0,
+      "div_date": "2022-09-27",
+      "div_amt": 0.961,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "EBSC",
+      "price": 1.5,
+      "cap_bn": 0.77,
+      "name": "Osool ESB Securities Brokerage",
+      "tech": -0.267,
+      "change_pct": 1.35,
+      "div_date": "2010-11-22",
+      "div_amt": 0.004,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "ALUM",
+      "price": 18.66,
+      "cap_bn": 0.77,
+      "name": "Arab Aluminum Co. SAE",
+      "tech": -0.4,
+      "change_pct": 2.53,
+      "div_date": "2024-05-29",
+      "div_amt": 0.082,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "RTVC",
+      "price": 3.11,
+      "cap_bn": 0.77,
+      "name": "Remco for Touristic Villages Construction",
+      "tech": -0.083,
+      "change_pct": 0.0,
+      "div_date": "2008-08-05",
+      "div_amt": 1.25,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "RUBX",
+      "price": 12.44,
+      "cap_bn": 0.75,
+      "name": "Rubex International for Plastic & Acrylic Manufacturing",
+      "tech": -0.333,
+      "change_pct": 2.3,
+      "div_date": "2012-05-29",
+      "div_amt": 0.082,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "TANM",
+      "price": 5.3,
+      "cap_bn": 0.75,
+      "name": "Tanmiya for Real Estate Investment",
+      "tech": -0.355,
+      "change_pct": 3.11
+    },
+    {
+      "symbol": "PRMH",
+      "price": 2.07,
+      "cap_bn": 0.7,
+      "name": "Prime Holding",
+      "tech": -0.242,
+      "change_pct": 2.99,
+      "div_date": "2019-04-15",
+      "div_amt": 0.06,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "APSW",
+      "price": 7.43,
+      "cap_bn": 0.7,
+      "name": "Arab Polvara Spinning & Weaving Co.",
+      "ni_fy": -46947449,
+      "ni_growth": -88.6,
+      "tech": -0.467,
+      "change_pct": -0.93,
+      "div_date": "2007-05-08",
+      "div_amt": 0.23,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "KWIN",
+      "price": 68.0,
+      "cap_bn": 0.69,
+      "name": "El Kahera El Watania Investment",
+      "tech": -0.109,
+      "change_pct": 3.61,
+      "div_date": "2010-04-21",
+      "div_amt": 0.5,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "RAKT",
+      "price": 21.87,
+      "cap_bn": 0.67,
+      "name": "Rakta Paper Manufacturing",
+      "tech": -0.558,
+      "change_pct": -2.67,
+      "div_date": "2009-12-29",
+      "div_amt": 0.172,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "UNIP",
+      "price": 0.31,
+      "cap_bn": 0.67,
+      "name": "Universal Co. for Paper & Packaging Materials-Unipack",
+      "tech": 0.158,
+      "change_pct": 6.16,
+      "div_date": "2020-06-16",
+      "div_amt": 0.009,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "COPR",
+      "price": 0.433,
+      "cap_bn": 0.65,
+      "name": "Cooper for Commercial Investment & Real Estate Development",
+      "tech": 0.424,
+      "change_pct": 4.84,
+      "div_date": "2014-07-10",
+      "div_amt": 1.346,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "TYCN",
+      "price": 12.62,
+      "cap_bn": 0.65,
+      "name": "Tycoon Holding Company For Financial Investments",
+      "tech": -0.358,
+      "change_pct": 2.1
+    },
+    {
+      "symbol": "RREI",
+      "price": 2.75,
+      "cap_bn": 0.63,
+      "name": "Arab Real Estate Investment Co.",
+      "tech": 0.024,
+      "change_pct": 7.42
+    },
+    {
+      "symbol": "AMII",
+      "price": 8.25,
+      "cap_bn": 0.59,
+      "name": "Arabian Metal Industries and Industrial Investments",
+      "tech": -0.333,
+      "change_pct": 4.83
     }
   ]
 }
