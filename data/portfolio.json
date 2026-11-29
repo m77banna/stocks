@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-29T16:25:09.907Z",
+  "saved_at": "2026-11-29T16:25:17.447Z",
   "lists": [
     {
       "id": "my",
@@ -1692,7 +1692,13 @@
     {
       "id": "lmx21vhwj",
       "name": "Best Dividend",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s353",
+          "symbol": "POUL",
+          "shares": 1.7457142857142858
+        }
+      ]
     }
   ]
 }
