@@ -480,5 +480,9 @@
   {
     "symbol": "SPIN",
     "name": ""
+  },
+  {
+    "symbol": "ELEC",
+    "name": ""
   }
 ]
