@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:50:52.867994+00:00",
+  "updated_at": "2026-11-29T15:53:29.538290+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2592,6 +2592,153 @@
       "change_pct": 5.36,
       "div_date": "2018-04-23",
       "div_amt": 0.758,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "MPCO",
+      "price": 1.94,
+      "cap_bn": 1.87,
+      "name": "Mansourah Poultry Co.",
+      "pe": 923.81,
+      "pe_src": "eps_fy",
+      "eps": 0.002,
+      "eps_growth": -276.5,
+      "eps_growth_basis": "last 12 months",
+      "ni_fy": 2050271,
+      "ni_growth": -98.7,
+      "tech": -0.021,
+      "change_pct": 3.74,
+      "div_date": "2017-05-29",
+      "div_amt": 0.009,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "SNFC",
+      "price": 11.27,
+      "cap_bn": 1.85,
+      "name": "Sharkia National Food",
+      "tech": 0.424,
+      "change_pct": -0.09,
+      "div_date": "2015-04-23",
+      "div_amt": 0.01,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "GTWL",
+      "price": 121.0,
+      "cap_bn": 1.77,
+      "name": "Golden Textiles & Clothes Wool",
+      "tech": -0.424,
+      "change_pct": -2.42
+    },
+    {
+      "symbol": "CEFM",
+      "price": 124.8,
+      "cap_bn": 1.77,
+      "name": "Middle Egypt Flour Mills",
+      "div_amt": 5.0,
+      "div_date": "2026-10-29",
+      "div_src": "TradingView",
+      "div_pay": "2026-11-02",
+      "div_yield": 4.16,
+      "tech": 0.291,
+      "change_pct": 3.95
+    },
+    {
+      "symbol": "ICID",
+      "price": 17.5,
+      "cap_bn": 1.7,
+      "name": "International Company for Investment & Development",
+      "tech": 0.512,
+      "change_pct": 5.8,
+      "div_date": "2008-05-21",
+      "div_amt": 0.019,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "MOSC",
+      "price": 285.0,
+      "cap_bn": 1.7,
+      "name": "Misr Oils & Soap Co.",
+      "div_amt": 0.5,
+      "div_date": "2026-01-27",
+      "div_src": "TradingView",
+      "div_pay": "2026-01-29",
+      "div_yield": 0.18,
+      "tech": 0.515,
+      "change_pct": 0.56
+    },
+    {
+      "symbol": "ISMA",
+      "price": 20.38,
+      "cap_bn": 1.68,
+      "name": "Ismailia Misr Poultry",
+      "tech": 0.024,
+      "change_pct": 9.16,
+      "div_date": "2019-08-14",
+      "div_amt": 0.1,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "NARE",
+      "price": 13.06,
+      "cap_bn": 1.66,
+      "name": "Naeem Real Estate Holding Group",
+      "tech": -0.333,
+      "change_pct": 1.16
+    },
+    {
+      "symbol": "MENA",
+      "price": 6.71,
+      "cap_bn": 1.61,
+      "name": "Mena Touristic & Real Estate Investment",
+      "tech": 0.379,
+      "change_pct": 0.9,
+      "div_date": "2007-04-30",
+      "div_amt": 0.045,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "NDRL",
+      "price": 4.69,
+      "cap_bn": 1.58,
+      "name": "National Drilling Co.",
+      "tech": 0.167,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "CRST",
+      "price": 1.34,
+      "cap_bn": 1.56,
+      "name": "Creast Mark For Contracting And Real Estate Development",
+      "tech": -0.491,
+      "change_pct": -3.6
+    },
+    {
+      "symbol": "RACC",
+      "price": 8.3,
+      "cap_bn": 1.55,
+      "name": "Raya Contact Center",
+      "tech": 0.158,
+      "change_pct": 6.41,
+      "div_date": "2019-06-10",
+      "div_amt": 0.425,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "ECAP",
+      "price": 28.59,
+      "cap_bn": 1.49,
+      "name": "El Ezz Ceramics & Porcelain Co. (Gemma)",
+      "target": 31.6,
+      "target_lo": 31.6,
+      "target_hi": 31.6,
+      "target_n": 1,
+      "analyst": 2.0,
+      "tech": 0.136,
+      "change_pct": 2.4,
+      "div_date": "2023-04-18",
+      "div_amt": 0.9,
       "div_src": "Yahoo Finance"
     }
   ]
