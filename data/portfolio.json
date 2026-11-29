@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-29T17:18:34.420Z",
+  "saved_at": "2026-11-29T17:18:40.062Z",
   "lists": [
     {
       "id": "my",
@@ -2013,7 +2013,13 @@
     {
       "id": "lmx23s6ig",
       "name": "Invest",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s419",
+          "symbol": "ETEL",
+          "shares": null
+        }
+      ]
     }
   ]
 }
