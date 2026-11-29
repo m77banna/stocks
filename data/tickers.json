@@ -992,5 +992,9 @@
   {
     "symbol": "BIDI",
     "name": ""
+  },
+  {
+    "symbol": "EOSB",
+    "name": ""
   }
 ]
