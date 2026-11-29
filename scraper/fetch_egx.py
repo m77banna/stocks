@@ -2,14 +2,14 @@
 Fetches everything shown on the portfolio page for the tickers in data/tickers.json
 and writes data/latest.json. Nothing in the output is typed by hand:
 
-* price, daily change, market cap, name, technical rating, P/E, EPS, PEG, analyst targets and rating,
-  and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
+* price, daily change, market cap, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
 * dividend records TradingView lacks are filled from Yahoo Finance.
 Only values shown on the page are collected.
 
 If the main TradingView request fails, the existing latest.json is left untouched.
 """
 import json
+import re
 import sys
 import time
 import datetime
@@ -36,7 +36,7 @@ COLUMN_SETS = [
 ]
 EXTRA_COLUMNS = [
     "earnings_per_share_basic_ttm", "earnings_per_share_diluted_fy", "net_income_ttm", "net_income_fy",
-    "price_target_average", "price_target_high", "price_target_low", "recommendation_total", "recommendation_mark",
+    "price_target_average", "price_target_high", "price_target_low", "recommendation_total",
     "dividend_ex_date_recent", "dividend_payment_date_recent", "dividend_amount_recent", "dividends_yield_current",
     "earnings_per_share_diluted_yoy_growth_ttm", "earnings_per_share_diluted_yoy_growth_fy", "net_income_yoy_growth_fy",
 ]
@@ -59,10 +59,13 @@ def fetch(tickers):
     return None, None
 
 
-def fetch_columns(tickers, columns, label):
+def fetch_columns(tickers, columns, label, options=None):
     """Optional data in a separate request, so a failure never affects prices."""
     try:
-        r = post(symbols_body(tickers, columns))
+        body = symbols_body(tickers, columns)
+        if options:
+            body["options"] = options
+        r = post(body)
         if r.status_code != 200:
             print(f"[warn] {label}: HTTP {r.status_code}")
             return {}
@@ -127,7 +130,8 @@ def main():
         print("TradingView request failed; keeping the existing latest.json")
         sys.exit(1)
     rows = {row["s"].split(":", 1)[1]: dict(zip(cols, row["d"])) for row in data}
-    tech = fetch_columns(tickers, ["Recommend.All", "change"], "technical rating and daily change")
+    change = fetch_columns(tickers, ["change"], "daily change")
+    arabic = fetch_columns(tickers, ["description"], "Arabic names", {"lang": "ar"})
     extra = fetch_columns(tickers, EXTRA_COLUMNS, "extra fields")
 
     stocks = []
@@ -171,8 +175,6 @@ def main():
             item["ni_fy"] = round(float(ex["net_income_fy"]))
             if ex.get("net_income_yoy_growth_fy") is not None:
                 item["ni_growth"] = round(float(ex["net_income_yoy_growth_fy"]), 1)
-        if ex.get("recommendation_mark") is not None:
-            item["analyst"] = round(float(ex["recommendation_mark"]), 2)
         if ex.get("dividend_amount_recent") and ts_to_date(ex.get("dividend_ex_date_recent")):
             item["div_amt"] = round(float(ex["dividend_amount_recent"]), 3)
             item["div_date"] = ts_to_date(ex["dividend_ex_date_recent"])
@@ -181,10 +183,11 @@ def main():
                 item["div_pay"] = ts_to_date(ex["dividend_payment_date_recent"])
             if ex.get("dividends_yield_current") is not None:
                 item["div_yield"] = round(float(ex["dividends_yield_current"]), 2)
-        if sym in tech and tech[sym].get("Recommend.All") is not None:
-            item["tech"] = round(float(tech[sym]["Recommend.All"]), 3)
-        if sym in tech and tech[sym].get("change") is not None:
-            item["change_pct"] = round(float(tech[sym]["change"]), 2)
+        if sym in change and change[sym].get("change") is not None:
+            item["change_pct"] = round(float(change[sym]["change"]), 2)
+        name_ar = (arabic.get(sym) or {}).get("description")
+        if name_ar and re.search(r"[\u0600-\u06FF]", name_ar):
+            item["name_ar"] = name_ar
         stocks.append(item)
 
     missing = [s["symbol"] for s in stocks if "error" not in s and "div_amt" not in s]
