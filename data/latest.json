@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:17:50.097484+00:00",
+  "updated_at": "2026-11-29T15:18:50.180372+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1076,6 +1076,58 @@
       "div_yield": 3.61,
       "tech": 0.203,
       "change_pct": 0.02
+    },
+    {
+      "symbol": "HDBK",
+      "price": 99.26,
+      "cap_bn": 106.55,
+      "name": "Housing & Development Bank",
+      "pe": 5.3,
+      "pe_src": "ttm",
+      "eps": 18.727,
+      "eps_growth": 24.3,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.22,
+      "target": 71.2,
+      "target_lo": 54.9,
+      "target_hi": 87.5,
+      "target_n": 2,
+      "ni_fy": 18680766637,
+      "ni_growth": 50.3,
+      "analyst": 2.0,
+      "div_amt": 8.0,
+      "div_date": "2026-04-07",
+      "div_src": "TradingView",
+      "div_pay": "2026-04-09",
+      "div_yield": 3.99,
+      "tech": -0.336,
+      "change_pct": -1.01
+    },
+    {
+      "symbol": "EAST",
+      "price": 33.9,
+      "cap_bn": 99.09,
+      "name": "Eastern Company",
+      "pe": 7.99,
+      "pe_src": "ttm",
+      "eps": 4.242,
+      "eps_growth": 46.9,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.17,
+      "target": 43.7,
+      "target_lo": 41.4,
+      "target_hi": 46.0,
+      "target_n": 2,
+      "ni_fy": 8662101000,
+      "ni_growth": 5.6,
+      "analyst": 1.25,
+      "div_amt": 1.45,
+      "div_date": "2026-05-21",
+      "div_src": "TradingView",
+      "div_pay": "2026-06-28",
+      "div_yield": 13.02,
+      "tech": 0.312,
+      "change_pct": 2.63
     }
   ]
 }
