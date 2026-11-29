@@ -1,0 +1,8 @@
+== options lang=ar, from the Pages origin, text/plain
+{"totalCount":4,"data":[{"s":"EGX:ETEL","d":["المصرية للاتصالات","ETEL"]},{"s":"EGX:SWDY","d":["السويدي اليكتريك","SWDY"]},{"s":"EGX:TMGH","d":["طلعت مصطفى","TMGH"]},{"s":"EGX:LUTS","d":["Lotus For Agricultural Investments And Development","LUTS"]}]}
+== lang=ar as a top-level field
+{"totalCount":2,"data":[{"s":"EGX:ETEL","d":["Telecom Egypt"]},{"s":"EGX:SWDY","d":["El Sewedy Electric Company"]}]}
+== URL parameter label_ar
+{"totalCount":2,"data":[{"s":"EGX:ETEL","d":["Telecom Egypt"]},{"s":"EGX:SWDY","d":["El Sewedy Electric Company"]}]}
+== plain English for comparison
+{"totalCount":2,"data":[{"s":"EGX:ETEL","d":["Telecom Egypt"]},{"s":"EGX:SWDY","d":["El Sewedy Electric Company"]}]}
