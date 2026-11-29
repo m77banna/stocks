@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-29T14:09:27.184Z",
+  "saved_at": "2026-11-29T14:09:35.990Z",
   "lists": [
     {
       "id": "my",
@@ -256,7 +256,13 @@
     {
       "id": "lmx1x0yxj",
       "name": "Everything",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s63",
+          "symbol": "COMI",
+          "shares": 3.38147378516624
+        }
+      ]
     }
   ]
 }
