@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:53:08.822468+00:00",
+  "updated_at": "2026-11-29T14:09:26.650021+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -360,10 +360,10 @@
     },
     {
       "symbol": "TALM",
-      "price": 20.02,
+      "price": 20.1,
       "cap_bn": 14.64,
       "name": "Taaleem Management Services S.A.E",
-      "pe": 23.96,
+      "pe": 24.05,
       "pe_src": "ttm",
       "eps": 0.836,
       "eps_growth": -18.1,
@@ -375,8 +375,8 @@
       "ni_fy": 624321961,
       "ni_growth": 18.7,
       "analyst": 2.0,
-      "tech": -0.067,
-      "change_pct": 0.35
+      "tech": 0.158,
+      "change_pct": 0.75
     },
     {
       "symbol": "NIPH",
@@ -484,7 +484,7 @@
     },
     {
       "symbol": "AXPH",
-      "price": 1310.82,
+      "price": 1314.99,
       "cap_bn": 6.56,
       "name": "Alexandria Company for Pharmaceuticals and Chemical Industries",
       "div_amt": 80.0,
@@ -492,8 +492,8 @@
       "div_src": "TradingView",
       "div_pay": "2026-11-26",
       "div_yield": 4.8,
-      "tech": -0.448,
-      "change_pct": -0.12
+      "tech": -0.403,
+      "change_pct": 0.2
     },
     {
       "symbol": "LUTS",
@@ -645,10 +645,10 @@
     },
     {
       "symbol": "CIRA",
-      "price": 37.96,
+      "price": 37.65,
       "cap_bn": 21.71,
       "name": "Cairo For Investment And Real Estate Developments -CIRA Education",
-      "pe": 70.82,
+      "pe": 70.24,
       "pe_src": "eps_fy",
       "eps": 0.536,
       "eps_growth": 423.9,
@@ -661,8 +661,8 @@
       "div_src": "TradingView",
       "div_pay": "2025-12-30",
       "div_yield": 0.92,
-      "tech": 0.424,
-      "change_pct": 1.91
+      "tech": 0.158,
+      "change_pct": 1.07
     },
     {
       "symbol": "EFIH",
@@ -757,7 +757,7 @@
     },
     {
       "symbol": "SCTS",
-      "price": 453.66,
+      "price": 452.02,
       "cap_bn": 40.96,
       "name": "Sues Canal Co. for Technology Settling",
       "div_amt": 13.0,
@@ -765,8 +765,8 @@
       "div_src": "TradingView",
       "div_pay": "2026-06-29",
       "div_yield": 3.11,
-      "tech": -0.309,
-      "change_pct": 0.67
+      "tech": -0.355,
+      "change_pct": 0.31
     },
     {
       "symbol": "SAUD",
@@ -992,10 +992,10 @@
     },
     {
       "symbol": "ACGC",
-      "price": 13.85,
+      "price": 13.9,
       "cap_bn": 4.03,
       "name": "Arab Cotton Ginning Co.",
-      "pe": 9.8,
+      "pe": 9.83,
       "pe_src": "eps_fy",
       "eps": 1.413,
       "eps_growth": -16.3,
@@ -1003,10 +1003,53 @@
       "ni_fy": 404226740,
       "ni_growth": -16.3,
       "tech": 0.445,
-      "change_pct": -1.77,
+      "change_pct": -1.42,
       "div_date": "2024-01-22",
       "div_amt": 0.231,
       "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "HELI",
+      "price": 6.57,
+      "cap_bn": 25.23,
+      "name": "Heliopolis Housing",
+      "target": 9.56,
+      "target_lo": 9.56,
+      "target_hi": 9.56,
+      "target_n": 1,
+      "analyst": 1.0,
+      "div_amt": 0.446,
+      "div_date": "2026-05-18",
+      "div_src": "TradingView",
+      "div_pay": "2026-12-30",
+      "div_yield": 7.08,
+      "tech": -0.2,
+      "change_pct": 4.29
+    },
+    {
+      "symbol": "COMI",
+      "price": 125.12,
+      "cap_bn": 423.09,
+      "name": "Commercial International Bank - Egypt (CIB) S.A.E.",
+      "pe": 6.34,
+      "pe_src": "ttm",
+      "eps": 19.744,
+      "eps_growth": -2.7,
+      "eps_growth_basis": "last 12 months",
+      "target": 181.18,
+      "target_lo": 156.0,
+      "target_hi": 213.71,
+      "target_n": 4,
+      "ni_fy": 61634295000,
+      "ni_growth": 24.0,
+      "analyst": 1.12,
+      "div_amt": 6.0,
+      "div_date": "2026-04-07",
+      "div_src": "TradingView",
+      "div_pay": "2026-04-09",
+      "div_yield": 4.83,
+      "tech": -0.355,
+      "change_pct": 0.7
     }
   ]
 }
