@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:25:45.680191+00:00",
+  "updated_at": "2026-11-29T15:27:01.604695+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1349,6 +1349,58 @@
       "div_date": "2019-10-24",
       "div_amt": 0.288,
       "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "FERC",
+      "price": 63.78,
+      "cap_bn": 25.21,
+      "name": "Ferchem Misr Co. for Fertilizers & Chemicals",
+      "pe": 9.43,
+      "pe_src": "eps_fy",
+      "eps": 6.761,
+      "eps_growth": 154.6,
+      "eps_growth_basis": "last fiscal year",
+      "peg": 0.06,
+      "ni_fy": 2129017466,
+      "ni_growth": 4469.0,
+      "div_amt": 1.25,
+      "div_date": "2026-11-10",
+      "div_src": "TradingView",
+      "div_pay": "2026-11-12",
+      "div_yield": 9.39,
+      "tech": -0.445,
+      "change_pct": 1.21
+    },
+    {
+      "symbol": "SCEM",
+      "price": 100.5,
+      "cap_bn": 25.18,
+      "name": "Sinai Cement Co.",
+      "pe": 8.49,
+      "pe_src": "ttm",
+      "eps": 11.837,
+      "eps_growth": -45.9,
+      "eps_growth_basis": "last 12 months",
+      "target": 120.0,
+      "target_lo": 120.0,
+      "target_hi": 120.0,
+      "target_n": 1,
+      "ni_fy": 2284539004,
+      "ni_growth": -25.6,
+      "analyst": 1.0,
+      "tech": 0.558,
+      "change_pct": 4.11,
+      "div_date": "2015-04-07",
+      "div_amt": 0.792,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "IRAX",
+      "price": 1250.0,
+      "cap_bn": 24.45,
+      "name": "El Ezz Aldekhela Steel-Alexandria",
+      "tech": 0.278,
+      "change_pct": 0.0
     }
   ]
 }
