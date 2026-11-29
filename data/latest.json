@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:10:43.671840+00:00",
+  "updated_at": "2026-11-29T16:15:11.459747+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -3661,6 +3661,237 @@
       "cap_bn": 0.05,
       "name": "El Badr Investment and Development - BID",
       "tech": 0.35,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "EOSB",
+      "price": 1.6,
+      "cap_bn": 0.04,
+      "name": "El Orouba Securities Brokerage",
+      "tech": -0.358,
+      "change_pct": -1.23,
+      "div_date": "2010-02-18",
+      "div_amt": 0.071,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "APPC",
+      "price": 1.31,
+      "cap_bn": 0.02,
+      "name": "Advanced Pharmaceutical Packaging Co.",
+      "tech": -0.47,
+      "change_pct": -8.39
+    },
+    {
+      "symbol": "RMTV",
+      "price": 100.0,
+      "name": "Rowad Misr Tourism Investment",
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "NBCC",
+      "price": 5.0,
+      "name": "ALNASR For Building And Construction Company",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "INEG",
+      "price": 0.366,
+      "name": "Integrated Engineering Group S.A.E",
+      "tech": 0.424,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "DGTZ",
+      "price": 2.12,
+      "name": "Digitize for Investment And Technology",
+      "tech": 0.27,
+      "change_pct": 4.95
+    },
+    {
+      "symbol": "TOUR",
+      "price": 10.0,
+      "name": "Tourism Urbanization",
+      "tech": 0.457,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "TWSA",
+      "price": 6.08,
+      "name": "Tawasoa Factoring",
+      "div_amt": 0.071,
+      "div_date": "2026-05-05",
+      "div_src": "TradingView",
+      "div_pay": "2026-05-10",
+      "tech": -0.333,
+      "change_pct": -0.49
+    },
+    {
+      "symbol": "MLIC",
+      "price": 1.0,
+      "name": "Misr Life Insurance",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "ADRI",
+      "price": 13.49,
+      "name": "Arab Development & Real Estate Investment",
+      "tech": 0.558,
+      "change_pct": 5.14
+    },
+    {
+      "symbol": "TORA",
+      "price": 55.11,
+      "name": "Tourah Cement Co",
+      "tech": -0.467,
+      "change_pct": -1.06
+    },
+    {
+      "symbol": "MMHC",
+      "price": 10.0,
+      "name": "El Mamoura Company For Construction & Tourism Development",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "SINA",
+      "price": 15.0,
+      "name": "Sinai Manganese Company",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "ACFR",
+      "price": 10.0,
+      "name": "Alexandria Company For Refractories",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "SPRK",
+      "price": 10.0,
+      "name": "Spark For Acquisition - SPAC",
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "PMSC",
+      "price": 10.0,
+      "name": "Petroleum Marine Services Company",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "EGWA",
+      "price": 5.0,
+      "name": "General Warehouses of Egypt",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "GGRN",
+      "price": 0.976,
+      "name": "Gogreen for Agricultural Investment and Development Company",
+      "tech": -0.309,
+      "change_pct": 2.31
+    },
+    {
+      "symbol": "NAMI",
+      "price": 5.0,
+      "name": "National Asset Management And Investment",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "POCO",
+      "price": 5.0,
+      "name": "Port Said Container And Cargo Handling",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "SIEG",
+      "price": 10.0,
+      "name": "Egyptian Company for Pipes and Cement Products -Siegwart",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "ALXD",
+      "price": 5.0,
+      "name": "Alexandria For Investment and Urban Development",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "ENPI",
+      "price": 0.125,
+      "name": "Engineering for the Petroleum and Process Industries",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "MITR",
+      "price": 6.0,
+      "name": "Misr Travel&Touris Egp6",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "EEP",
+      "price": 1.0,
+      "name": "Egypt Education Platform - EEP",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "CID",
+      "price": 10.0,
+      "name": "Chemical Development Industries (CID)",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "WATP",
+      "price": 24.15,
+      "name": "Modern Co. for Water Proofing",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "GROV",
+      "price": 1.0,
+      "name": "Grova Special Purpose Acquisition Company",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "NMIN",
+      "price": 10.0,
+      "name": "El Nasr Mining Co Egp10",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "FTNS",
+      "price": 0.917,
+      "name": "Fitness Prime",
+      "tech": -0.264,
+      "change_pct": 1.89
+    },
+    {
+      "symbol": "ELAB",
+      "price": 0.1,
+      "name": "Egyptian Linear Alkyl Benzene Company",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "NFCI",
+      "price": 10.0,
+      "name": "ELNASR Co For Fertilizers And Chemical Industries",
+      "tech": 0.0,
       "change_pct": 0.0
     }
   ]
