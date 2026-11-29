@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:44:42.931890+00:00",
+  "updated_at": "2026-11-29T21:29:57.076798+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1597,32 +1597,6 @@
       "ni_growth": 44.9,
       "tech": -0.155,
       "change_pct": 2.42
-    },
-    {
-      "symbol": "EGBE",
-      "price": 0.498,
-      "cap_bn": 14.4,
-      "name": "Egyptian Gulf Bank",
-      "pe": 3.33,
-      "pe_src": "ttm",
-      "eps": 0.149,
-      "eps_growth": 8.0,
-      "eps_growth_basis": "last 12 months",
-      "peg": 0.42,
-      "target": 10.74,
-      "target_lo": 10.74,
-      "target_hi": 10.74,
-      "target_n": 1,
-      "ni_fy": 3651067277,
-      "ni_growth": 51.6,
-      "analyst": 3.0,
-      "div_amt": 0.803,
-      "div_date": "2026-07-13",
-      "div_src": "TradingView",
-      "div_pay": "2026-07-15",
-      "div_yield": 3.18,
-      "tech": 0.2,
-      "change_pct": 0.81
     },
     {
       "symbol": "EGTS",
