@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:06:40.173884+00:00",
+  "updated_at": "2026-11-29T16:10:43.671840+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2629,7 +2629,10 @@
       "cap_bn": 1.77,
       "name": "Golden Textiles & Clothes Wool",
       "tech": -0.424,
-      "change_pct": -2.42
+      "change_pct": -2.42,
+      "div_date": "2018-08-13",
+      "div_amt": 0.5,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "CEFM",
@@ -3415,6 +3418,250 @@
       "name": "Egyptians Real Estate Fund",
       "tech": 0.045,
       "change_pct": 2.86
+    },
+    {
+      "symbol": "GRCA",
+      "price": 34.74,
+      "cap_bn": 0.36,
+      "name": "Grand Investment Capital",
+      "pe": 12.2,
+      "pe_src": "ttm",
+      "eps": 2.849,
+      "eps_growth": 151.3,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.08,
+      "ni_fy": 27397461,
+      "ni_growth": 140.9,
+      "tech": 0.224,
+      "change_pct": 1.14,
+      "div_date": "2010-06-23",
+      "div_amt": 0.15,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "EPCO",
+      "price": 8.49,
+      "cap_bn": 0.35,
+      "name": "Egypt for Poultry Co.",
+      "tech": -0.2,
+      "change_pct": 3.54
+    },
+    {
+      "symbol": "LKGP",
+      "price": 2.29,
+      "cap_bn": 0.34,
+      "name": "The Holding Company for Financial Investment - The Lakah Group",
+      "tech": -0.421,
+      "change_pct": 0.88
+    },
+    {
+      "symbol": "TRTO",
+      "price": 0.059,
+      "cap_bn": 0.34,
+      "name": "TransOceans Tours",
+      "pe": 31.05,
+      "pe_src": "ttm",
+      "eps": 0.002,
+      "eps_growth": -13.6,
+      "eps_growth_basis": "last 12 months",
+      "ni_fy": 11147327,
+      "ni_growth": -26.4,
+      "tech": -0.133,
+      "change_pct": 0.0,
+      "div_date": "2019-10-10",
+      "div_amt": 0.0,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "ELNA",
+      "price": 39.22,
+      "cap_bn": 0.32,
+      "name": "El Nasr for Manufacturing Agricultural Crops",
+      "tech": 0.067,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "GIHD",
+      "price": 47.39,
+      "cap_bn": 0.26,
+      "name": "Gharbia Islamic Housing Development",
+      "tech": -0.242,
+      "change_pct": 3.02,
+      "div_date": "2018-06-11",
+      "div_amt": 0.2,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "UTOP",
+      "price": 83.94,
+      "cap_bn": 0.25,
+      "name": "Utopia Real Estate Investment & Tourism SAE",
+      "pe": 12.92,
+      "pe_src": "ttm",
+      "eps": 6.499,
+      "eps_growth": 529.2,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.02,
+      "ni_fy": 11595603,
+      "ni_growth": -9.8,
+      "div_amt": 2.0,
+      "div_date": "2026-05-19",
+      "div_src": "TradingView",
+      "div_pay": "2026-05-21",
+      "div_yield": 2.39,
+      "tech": -0.379,
+      "change_pct": 2.74
+    },
+    {
+      "symbol": "IBCT",
+      "price": 10.29,
+      "cap_bn": 0.25,
+      "name": "International Business Corp. for Trading & Agencies",
+      "pe": 232.81,
+      "pe_src": "ttm",
+      "eps": 0.044,
+      "eps_growth": 82.6,
+      "eps_growth_basis": "last 12 months",
+      "peg": 2.82,
+      "ni_fy": 18423539,
+      "ni_growth": 3022.3,
+      "tech": -0.088,
+      "change_pct": -0.1
+    },
+    {
+      "symbol": "MMAT",
+      "price": 4.75,
+      "cap_bn": 0.23,
+      "name": "Marsa Marsa Alam for Tourism Development",
+      "tech": 0.336,
+      "change_pct": 1.5
+    },
+    {
+      "symbol": "ELWA",
+      "price": 1.09,
+      "cap_bn": 0.2,
+      "name": "Elwadi for International Investment & Development",
+      "tech": -0.355,
+      "change_pct": -1.8,
+      "div_date": "2013-05-29",
+      "div_amt": 0.036,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "NEDA",
+      "price": 2.42,
+      "cap_bn": 0.16,
+      "name": "Northern Upper Egypt Development & Agricultural Production",
+      "tech": -0.245,
+      "change_pct": -0.41
+    },
+    {
+      "symbol": "FNAR",
+      "price": 9.84,
+      "cap_bn": 0.15,
+      "name": "Al Fanar Contracting Construction Trade Import & Export Co.",
+      "pe": 22.99,
+      "pe_src": "eps_fy",
+      "eps": 0.428,
+      "eps_growth": -102.2,
+      "eps_growth_basis": "last 12 months",
+      "ni_fy": 6847548,
+      "ni_growth": 27.8,
+      "tech": -0.309,
+      "change_pct": 2.07
+    },
+    {
+      "symbol": "VERT",
+      "price": 3.69,
+      "cap_bn": 0.1,
+      "name": "Vertika for Industry & Trade",
+      "pe": 60.29,
+      "pe_src": "ttm",
+      "eps": 0.061,
+      "eps_growth": 18.4,
+      "eps_growth_basis": "last 12 months",
+      "peg": 3.28,
+      "ni_fy": 1470398,
+      "ni_growth": 42.2,
+      "tech": -0.582,
+      "change_pct": -4.16
+    },
+    {
+      "symbol": "EPPK",
+      "price": 9.78,
+      "cap_bn": 0.08,
+      "name": "El Ahram Co. for Printing & Packing",
+      "tech": -0.35,
+      "change_pct": 0.0,
+      "div_date": "2016-08-09",
+      "div_amt": 0.125,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "RKAZ",
+      "price": 3.73,
+      "cap_bn": 0.08,
+      "name": "REKAZ Financial Holding",
+      "pe": 77.07,
+      "pe_src": "eps_fy",
+      "eps": 0.048,
+      "eps_growth": -330.0,
+      "eps_growth_basis": "last 12 months",
+      "ni_fy": 968901,
+      "tech": -0.603,
+      "change_pct": -4.6
+    },
+    {
+      "symbol": "AMPI",
+      "price": 2.35,
+      "cap_bn": 0.07,
+      "name": "AL Moasher Pay for Electronic Payment and Collection (S.A.E)",
+      "tech": -0.112,
+      "change_pct": 0.86
+    },
+    {
+      "symbol": "FIRE",
+      "price": 4.74,
+      "cap_bn": 0.07,
+      "name": "First Investment & Real Estate Development",
+      "tech": 0.1,
+      "change_pct": -4.82
+    },
+    {
+      "symbol": "BIGP",
+      "price": 0.202,
+      "cap_bn": 0.07,
+      "name": "ElBarbary Investment Group",
+      "tech": -0.558,
+      "change_pct": -0.49
+    },
+    {
+      "symbol": "GMCI",
+      "price": 1.61,
+      "cap_bn": 0.06,
+      "name": "GMC Group for Industrial Commercial & Financial Investments",
+      "ni_fy": -11311815,
+      "ni_growth": 76.2,
+      "tech": -0.067,
+      "change_pct": -4.17
+    },
+    {
+      "symbol": "MISR",
+      "price": 5.51,
+      "cap_bn": 0.05,
+      "name": "MISR Intercontinental for Granite & Marble",
+      "ni_fy": -756589,
+      "ni_growth": 67.9,
+      "tech": 0.083,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "BIDI",
+      "price": 2.12,
+      "cap_bn": 0.05,
+      "name": "El Badr Investment and Development - BID",
+      "tech": 0.35,
+      "change_pct": 0.0
     }
   ]
 }
