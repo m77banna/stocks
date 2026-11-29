@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:30:54.235190+00:00",
+  "updated_at": "2026-11-29T15:32:16.160321+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1602,6 +1602,79 @@
       "div_yield": 1.31,
       "tech": -0.288,
       "change_pct": 2.35
+    },
+    {
+      "symbol": "MTIE",
+      "price": 6.78,
+      "cap_bn": 15.0,
+      "name": "MM Group for Industry & International Trade",
+      "pe": 12.17,
+      "pe_src": "eps_fy",
+      "eps": 0.557,
+      "eps_growth": 44.9,
+      "eps_growth_basis": "last fiscal year",
+      "peg": 0.27,
+      "ni_fy": 1262042529,
+      "ni_growth": 44.9,
+      "tech": -0.155,
+      "change_pct": 2.42
+    },
+    {
+      "symbol": "EGBE",
+      "price": 0.498,
+      "cap_bn": 14.4,
+      "name": "Egyptian Gulf Bank",
+      "pe": 3.33,
+      "pe_src": "ttm",
+      "eps": 0.149,
+      "eps_growth": 8.0,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.42,
+      "target": 10.74,
+      "target_lo": 10.74,
+      "target_hi": 10.74,
+      "target_n": 1,
+      "ni_fy": 3651067277,
+      "ni_growth": 51.6,
+      "analyst": 3.0,
+      "div_amt": 0.803,
+      "div_date": "2026-07-13",
+      "div_src": "TradingView",
+      "div_pay": "2026-07-15",
+      "div_yield": 3.18,
+      "tech": 0.2,
+      "change_pct": 0.81
+    },
+    {
+      "symbol": "EGTS",
+      "price": 12.45,
+      "cap_bn": 12.44,
+      "name": "Egyptian for Tourism Resorts",
+      "ni_fy": -119025700,
+      "ni_growth": -163.7,
+      "tech": -0.309,
+      "change_pct": 5.06,
+      "div_date": "2008-06-03",
+      "div_amt": 0.16,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "MHOT",
+      "price": 15.23,
+      "cap_bn": 11.97,
+      "name": "Misr Hotels Co.",
+      "pe": 11.87,
+      "pe_src": "ttm",
+      "eps": 1.283,
+      "ni_fy": 984285751,
+      "ni_growth": -29.2,
+      "div_amt": 1.2,
+      "div_date": "2026-10-13",
+      "div_src": "TradingView",
+      "div_pay": "2026-10-15",
+      "div_yield": 7.94,
+      "tech": -0.355,
+      "change_pct": 0.2
     }
   ]
 }
