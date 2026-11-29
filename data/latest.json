@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:03:03.897645+00:00",
+  "updated_at": "2026-11-29T16:06:40.173884+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2629,10 +2629,7 @@
       "cap_bn": 1.77,
       "name": "Golden Textiles & Clothes Wool",
       "tech": -0.424,
-      "change_pct": -2.42,
-      "div_date": "2018-08-13",
-      "div_amt": 0.5,
-      "div_src": "Yahoo Finance"
+      "change_pct": -2.42
     },
     {
       "symbol": "CEFM",
@@ -3304,6 +3301,120 @@
       "name": "Arabian Metal Industries and Industrial Investments",
       "tech": -0.333,
       "change_pct": 4.83
+    },
+    {
+      "symbol": "EASB",
+      "price": 5.61,
+      "cap_bn": 0.55,
+      "name": "Egyptian Arabian Company for Securities Brokerage EAC",
+      "div_amt": 0.05,
+      "div_date": "2025-05-11",
+      "div_src": "TradingView",
+      "div_pay": "2025-05-13",
+      "div_yield": 0.82,
+      "tech": -0.309,
+      "change_pct": 2.56
+    },
+    {
+      "symbol": "SEIG",
+      "price": 218.0,
+      "cap_bn": 0.55,
+      "name": "Saudi Egyptian Investment & Finance Co. SAE",
+      "pe": 25.2,
+      "pe_src": "ttm",
+      "eps": 8.652,
+      "eps_growth": 32.0,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.79,
+      "ni_fy": 40254529,
+      "ni_growth": 10.6,
+      "div_amt": 2.0,
+      "div_date": "2026-04-29",
+      "div_src": "TradingView",
+      "div_pay": "2026-05-03",
+      "div_yield": 0.92,
+      "tech": -0.224,
+      "change_pct": -0.25
+    },
+    {
+      "symbol": "EEII",
+      "price": 2.03,
+      "cap_bn": 0.53,
+      "name": "El Arabia Engineering Industries",
+      "tech": 0.47,
+      "change_pct": 2.53,
+      "div_date": "2024-04-18",
+      "div_amt": 0.031,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "SPMD",
+      "price": 0.323,
+      "cap_bn": 0.53,
+      "name": "Speed Medical SAE",
+      "tech": -0.333,
+      "change_pct": 1.89
+    },
+    {
+      "symbol": "ROTO",
+      "price": 31.97,
+      "cap_bn": 0.53,
+      "name": "Rowad Tourism (Al Rowad) Co",
+      "pe": 18.2,
+      "pe_src": "ttm",
+      "eps": 1.756,
+      "ni_fy": 37697012,
+      "tech": -0.2,
+      "change_pct": 4.99,
+      "div_date": "2020-05-28",
+      "div_amt": 1.5,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "MOED",
+      "price": 0.488,
+      "cap_bn": 0.46,
+      "name": "Egyptian Modern Education Systems",
+      "tech": -0.042,
+      "change_pct": 6.09
+    },
+    {
+      "symbol": "DCRC",
+      "price": 45.01,
+      "cap_bn": 0.43,
+      "name": "Delta Construction & Rebuilding Co.",
+      "tech": -0.221,
+      "change_pct": 0.02
+    },
+    {
+      "symbol": "CCRS",
+      "price": 1.99,
+      "cap_bn": 0.41,
+      "name": "Gulf Canadian Real Estate Investment Co.",
+      "tech": -0.133,
+      "change_pct": 1.53,
+      "div_date": "2016-04-26",
+      "div_amt": 0.008,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "AREH",
+      "price": 1.21,
+      "cap_bn": 0.4,
+      "name": "Egyptian Real Estate Group",
+      "tech": 0.291,
+      "change_pct": 19.8,
+      "div_date": "2020-07-16",
+      "div_amt": 0.05,
+      "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "EGREF",
+      "price": 21.97,
+      "cap_bn": 0.38,
+      "name": "Egyptians Real Estate Fund",
+      "tech": 0.045,
+      "change_pct": 2.86
     }
   ]
 }
