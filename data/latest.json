@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T14:39:08.152812+00:00",
+  "updated_at": "2026-11-29T15:17:50.097484+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1050,6 +1050,32 @@
       "div_yield": 4.83,
       "tech": -0.355,
       "change_pct": 0.7
+    },
+    {
+      "symbol": "QNBE",
+      "price": 55.7,
+      "cap_bn": 119.38,
+      "name": "Qatar National Bank",
+      "pe": 3.99,
+      "pe_src": "eps_fy",
+      "eps": 13.953,
+      "eps_growth": 13.6,
+      "eps_growth_basis": "last fiscal year",
+      "peg": 0.29,
+      "target": 54.2,
+      "target_lo": 54.2,
+      "target_hi": 54.2,
+      "target_n": 1,
+      "ni_fy": 30065417445,
+      "ni_growth": 13.6,
+      "analyst": 1.0,
+      "div_amt": 2.0,
+      "div_date": "2026-03-10",
+      "div_src": "TradingView",
+      "div_pay": "2026-03-12",
+      "div_yield": 3.61,
+      "tech": 0.203,
+      "change_pct": 0.02
     }
   ]
 }
