@@ -1116,5 +1116,9 @@
   {
     "symbol": "ELAB",
     "name": ""
+  },
+  {
+    "symbol": "NFCI",
+    "name": ""
   }
 ]
