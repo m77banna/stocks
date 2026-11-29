@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:15:11.459747+00:00",
+  "updated_at": "2026-11-29T16:20:23.570794+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2629,10 +2629,7 @@
       "cap_bn": 1.77,
       "name": "Golden Textiles & Clothes Wool",
       "tech": -0.424,
-      "change_pct": -2.42,
-      "div_date": "2018-08-13",
-      "div_amt": 0.5,
-      "div_src": "Yahoo Finance"
+      "change_pct": -2.42
     },
     {
       "symbol": "CEFM",
@@ -3892,6 +3889,125 @@
       "price": 10.0,
       "name": "ELNASR Co For Fertilizers And Chemical Industries",
       "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "EFAC",
+      "price": 10.0,
+      "name": "Egyptian Ferro All Egp10",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "APPF",
+      "price": 100.0,
+      "name": "Alamal Alsharif for Plastics",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "ANCC",
+      "price": 10.0,
+      "name": "ALNAHDA Industrial Co.",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "KNGC",
+      "price": 10.0,
+      "name": "EL- Nasr Glass And Crystal",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "YAYT",
+      "price": 10.0,
+      "name": "Spring & Transportation Needs Manufacturing Co.",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "DCCC",
+      "price": 10.0,
+      "name": "Damietta Container and Cargo Handling",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "EGOTH",
+      "price": 100.0,
+      "name": "El Masreyah Touris Egp100",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "PHGC",
+      "price": 0.077,
+      "name": "Premium Healthcare Group",
+      "tech": -0.367,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "OCAP",
+      "price": 1.0,
+      "name": "OG Capital For Investments SPAC",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "AIDC",
+      "price": 0.5,
+      "name": "Arabia for Investment and Development",
+      "tech": -0.176,
+      "change_pct": 3.09
+    },
+    {
+      "symbol": "HDST",
+      "price": 0.1,
+      "name": "HEDGESTONE INVESTMENT",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "EITP",
+      "price": 7.63,
+      "name": "Egyptian International Tourism Projects",
+      "tech": -0.491,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "GEOS",
+      "price": 1.0,
+      "name": "Geos for trading and contracting",
+      "tech": 0.0,
+      "change_pct": 0.0
+    },
+    {
+      "symbol": "HBCO",
+      "price": 10.93,
+      "name": "Heibco for Commercial Investments & Real Estate Development",
+      "tech": 0.603,
+      "change_pct": 3.02
+    },
+    {
+      "symbol": "SNFI",
+      "price": 9.0,
+      "name": "Souhag National Food Industries",
+      "tech": -0.424,
+      "change_pct": -1.21
+    },
+    {
+      "symbol": "UPMS",
+      "price": 9.11,
+      "name": "Union Pharmacist Company For Medical Services And Investment",
+      "tech": -0.603,
+      "change_pct": -3.7
+    },
+    {
+      "symbol": "GTEX",
+      "price": 0.041,
+      "name": "G-TEX for Commercial and Industrial Investments S.A.E",
+      "tech": 0.467,
       "change_pct": 0.0
     }
   ]
