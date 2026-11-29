@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T12:18:23.777852+00:00",
+  "updated_at": "2026-11-29T12:53:08.822468+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -30,15 +30,15 @@
     },
     {
       "symbol": "SWDY",
-      "price": 117.5,
+      "price": 116.4,
       "cap_bn": 248.02,
       "name": "El Sewedy Electric Company",
-      "pe": 15.42,
+      "pe": 15.28,
       "pe_src": "ttm",
       "eps": 7.618,
       "eps_growth": 6.0,
       "eps_growth_basis": "last 12 months",
-      "peg": 2.56,
+      "peg": 2.54,
       "target": 116.4,
       "target_lo": 80.0,
       "target_hi": 141.2,
@@ -51,15 +51,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-06-04",
       "div_yield": 1.6,
-      "tech": 0.491,
-      "change_pct": 1.35
+      "tech": 0.133,
+      "change_pct": 0.41
     },
     {
       "symbol": "TMGH",
-      "price": 80.89,
+      "price": 81.0,
       "cap_bn": 163.29,
       "name": "Talaat Moustafa Group Holding",
-      "pe": 10.14,
+      "pe": 10.15,
       "pe_src": "eps_ttm",
       "eps": 7.978,
       "eps_growth": 59.5,
@@ -78,14 +78,14 @@
       "div_pay": "2026-07-30",
       "div_yield": 0.38,
       "tech": -0.267,
-      "change_pct": 2.08
+      "change_pct": 2.22
     },
     {
       "symbol": "EGAL",
-      "price": 298.5,
+      "price": 299.5,
       "cap_bn": 120.66,
       "name": "Egypt Aluminum",
-      "pe": 7.95,
+      "pe": 7.98,
       "pe_src": "ttm",
       "eps": 37.554,
       "eps_growth": 52.1,
@@ -103,15 +103,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-11-19",
       "div_yield": 2.74,
-      "tech": -0.355,
-      "change_pct": 2.05
+      "tech": -0.288,
+      "change_pct": 2.39
     },
     {
       "symbol": "MFPC",
-      "price": 36.7,
+      "price": 36.79,
       "cap_bn": 105.52,
       "name": "Misr Fertilizers Production Company MOPCO",
-      "pe": 6.73,
+      "pe": 6.74,
       "pe_src": "ttm",
       "eps": 5.457,
       "eps_growth": 226.7,
@@ -130,14 +130,14 @@
       "div_pay": "2026-09-30",
       "div_yield": 10.71,
       "tech": -0.536,
-      "change_pct": -0.24
+      "change_pct": 0.0
     },
     {
       "symbol": "ABUK",
-      "price": 73.2,
+      "price": 73.41,
       "cap_bn": 92.74,
       "name": "Abou Kir Fertilizers & Chemical Industries Co.",
-      "pe": 19.83,
+      "pe": 19.89,
       "pe_src": "eps_fy",
       "eps": 3.691,
       "eps_growth": -59.7,
@@ -155,14 +155,14 @@
       "div_pay": "2026-06-24",
       "div_yield": 11.29,
       "tech": -0.491,
-      "change_pct": -0.39
+      "change_pct": -0.11
     },
     {
       "symbol": "ALCN",
-      "price": 30.91,
+      "price": 31.15,
       "cap_bn": 91.98,
       "name": "Alexandria Containers & Goods",
-      "pe": 14.29,
+      "pe": 14.4,
       "pe_src": "ttm",
       "eps": 2.163,
       "eps_growth": -14.1,
@@ -179,12 +179,12 @@
       "div_src": "TradingView",
       "div_pay": "2026-05-14",
       "div_yield": 9.6,
-      "tech": -0.358,
-      "change_pct": 0.13
+      "tech": -0.403,
+      "change_pct": 0.91
     },
     {
       "symbol": "ORAS",
-      "price": 780.27,
+      "price": 780.02,
       "cap_bn": 94.18,
       "name": "Orascom Construction Plc",
       "pe": 5.81,
@@ -206,19 +206,19 @@
       "div_pay": "2025-08-13",
       "div_yield": 3.08,
       "tech": -0.312,
-      "change_pct": -1.23
+      "change_pct": -1.26
     },
     {
       "symbol": "ORHD",
-      "price": 11.0,
+      "price": 10.88,
       "cap_bn": 38.14,
       "name": "Orascom Development Egypt (S.A.E)",
-      "pe": 7.49,
+      "pe": 7.41,
       "pe_src": "eps_ttm",
       "eps": 1.468,
       "eps_growth": 78.5,
       "eps_growth_basis": "last fiscal year",
-      "peg": 0.1,
+      "peg": 0.09,
       "target": 16.98,
       "target_lo": 16.0,
       "target_hi": 17.96,
@@ -232,11 +232,11 @@
       "div_pay": "2025-09-25",
       "div_yield": 1.14,
       "tech": 0.47,
-      "change_pct": 5.26
+      "change_pct": 4.11
     },
     {
       "symbol": "VLMRA",
-      "price": 25.97,
+      "price": 26.0,
       "cap_bn": 29.99,
       "name": "Valmore Holding",
       "pe": 4.99,
@@ -257,15 +257,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-04-29",
       "div_yield": 6.99,
-      "tech": 0.045,
-      "change_pct": 0.27
+      "tech": 0.091,
+      "change_pct": 0.39
     },
     {
       "symbol": "JUFO",
-      "price": 22.13,
+      "price": 22.17,
       "cap_bn": 31.95,
       "name": "Juhayna Food Industries",
-      "pe": 14.58,
+      "pe": 14.6,
       "pe_src": "ttm",
       "eps": 1.518,
       "eps_growth": 9.6,
@@ -284,14 +284,14 @@
       "div_pay": "2026-05-14",
       "div_yield": 2.36,
       "tech": -0.309,
-      "change_pct": 1.89
+      "change_pct": 2.07
     },
     {
       "symbol": "RAYA",
-      "price": 6.17,
+      "price": 6.2,
       "cap_bn": 25.94,
       "name": "Raya Holding for Financial Investments SAE",
-      "pe": 12.72,
+      "pe": 12.78,
       "pe_src": "ttm",
       "eps": 0.485,
       "eps_growth": -6.1,
@@ -304,14 +304,14 @@
       "div_pay": "2025-07-10",
       "div_yield": 0.66,
       "tech": 0.403,
-      "change_pct": 1.82
+      "change_pct": 2.31
     },
     {
       "symbol": "AMOC",
-      "price": 12.03,
+      "price": 11.95,
       "cap_bn": 15.5,
       "name": "Alexandria Mineral Oils Co.",
-      "pe": 4.51,
+      "pe": 4.48,
       "pe_src": "ttm",
       "eps": 2.668,
       "eps_growth": 159.2,
@@ -329,15 +329,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-10-15",
       "div_yield": 10.0,
-      "tech": -0.088,
-      "change_pct": 0.25
+      "tech": -0.155,
+      "change_pct": -0.42
     },
     {
       "symbol": "MASR",
-      "price": 6.49,
+      "price": 6.55,
       "cap_bn": 13.56,
       "name": "Madinet Masr for Housing & Development",
-      "pe": 4.51,
+      "pe": 4.55,
       "pe_src": "ttm",
       "eps": 1.438,
       "eps_growth": 13.8,
@@ -355,15 +355,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-05-24",
       "div_yield": 2.36,
-      "tech": -0.312,
-      "change_pct": 2.2
+      "tech": -0.267,
+      "change_pct": 3.15
     },
     {
       "symbol": "TALM",
-      "price": 20.07,
+      "price": 20.02,
       "cap_bn": 14.64,
       "name": "Taaleem Management Services S.A.E",
-      "pe": 24.02,
+      "pe": 23.96,
       "pe_src": "ttm",
       "eps": 0.836,
       "eps_growth": -18.1,
@@ -375,8 +375,8 @@
       "ni_fy": 624321961,
       "ni_growth": 18.7,
       "analyst": 2.0,
-      "tech": 0.024,
-      "change_pct": 0.6
+      "tech": -0.067,
+      "change_pct": 0.35
     },
     {
       "symbol": "NIPH",
@@ -408,15 +408,15 @@
     },
     {
       "symbol": "ISPH",
-      "price": 10.2,
+      "price": 10.14,
       "cap_bn": 11.39,
       "name": "Ibnsina Pharma",
-      "pe": 10.57,
+      "pe": 10.51,
       "pe_src": "ttm",
       "eps": 0.965,
       "eps_growth": 38.4,
       "eps_growth_basis": "last 12 months",
-      "peg": 0.28,
+      "peg": 0.27,
       "target": 17.03,
       "target_lo": 14.5,
       "target_hi": 18.6,
@@ -429,23 +429,23 @@
       "div_src": "TradingView",
       "div_pay": "2026-10-14",
       "div_yield": 2.56,
-      "tech": -0.088,
-      "change_pct": 0.99
+      "tech": -0.288,
+      "change_pct": 0.4
     },
     {
       "symbol": "AMES",
-      "price": 37.9,
+      "price": 38.97,
       "cap_bn": 9.03,
       "name": "Alexandria New Medical Center Co.",
-      "tech": -0.445,
-      "change_pct": 2.65,
+      "tech": -0.379,
+      "change_pct": 5.55,
       "div_date": "2022-06-13",
       "div_amt": 0.052,
       "div_src": "Yahoo Finance"
     },
     {
       "symbol": "OLFI",
-      "price": 20.49,
+      "price": 20.4,
       "cap_bn": 8.09,
       "name": "Obour Land for Food Industries",
       "target": 29.95,
@@ -458,15 +458,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-09-24",
       "div_yield": 8.65,
-      "tech": 0.158,
-      "change_pct": 0.99
+      "tech": 0.091,
+      "change_pct": 0.54
     },
     {
       "symbol": "MPCI",
-      "price": 316.0,
+      "price": 317.0,
       "cap_bn": 7.15,
       "name": "Memphis Pharmaceutical & Chemical Industries",
-      "pe": 13.87,
+      "pe": 13.91,
       "pe_src": "ttm",
       "eps": 22.782,
       "eps_growth": 26.6,
@@ -479,12 +479,12 @@
       "div_src": "TradingView",
       "div_pay": "2026-11-30",
       "div_yield": 4.2,
-      "tech": -0.379,
-      "change_pct": 0.53
+      "tech": -0.288,
+      "change_pct": 0.85
     },
     {
       "symbol": "AXPH",
-      "price": 1313.0,
+      "price": 1310.82,
       "cap_bn": 6.56,
       "name": "Alexandria Company for Pharmaceuticals and Chemical Industries",
       "div_amt": 80.0,
@@ -492,31 +492,27 @@
       "div_src": "TradingView",
       "div_pay": "2026-11-26",
       "div_yield": 4.8,
-      "tech": -0.403,
-      "change_pct": 0.04
+      "tech": -0.448,
+      "change_pct": -0.12
     },
     {
       "symbol": "LUTS",
-      "price": 0.666,
+      "price": 0.664,
       "name": "Lotus For Agricultural Investments And Development",
       "tech": -0.358,
-      "change_pct": -0.15
-    },
-    {
-      "symbol": "HEHI",
-      "error": "no_data"
+      "change_pct": -0.45
     },
     {
       "symbol": "DTPP",
-      "price": 59.8,
+      "price": 59.56,
       "cap_bn": 1.28,
       "name": "Delta for Printing & Packaging",
-      "pe": 20.25,
+      "pe": 20.17,
       "pe_src": "eps_fy",
       "eps": 2.953,
       "eps_growth": 4.6,
       "eps_growth_basis": "last fiscal year",
-      "peg": 4.44,
+      "peg": 4.42,
       "ni_fy": 66142996,
       "ni_growth": 4.6,
       "div_amt": 10.0,
@@ -524,12 +520,12 @@
       "div_src": "TradingView",
       "div_pay": "2026-05-10",
       "div_yield": 4.36,
-      "tech": 0.47,
-      "change_pct": 4.33
+      "tech": 0.358,
+      "change_pct": 3.91
     },
     {
       "symbol": "MBSC",
-      "price": 341.9,
+      "price": 342.11,
       "cap_bn": 17.35,
       "name": "Misr Beni Suef Cement Co. SAE",
       "target": 396.35,
@@ -543,14 +539,14 @@
       "div_pay": "2026-10-01",
       "div_yield": 6.06,
       "tech": 0.379,
-      "change_pct": 3.61
+      "change_pct": 3.67
     },
     {
       "symbol": "FAIT",
-      "price": 49.0,
+      "price": 49.18,
       "cap_bn": 33.31,
       "name": "Faisal Islamic Bank of Egypt",
-      "pe": 4.32,
+      "pe": 4.34,
       "pe_src": "ttm",
       "eps": 11.344,
       "eps_growth": 10.0,
@@ -564,19 +560,19 @@
       "div_pay": "2026-04-16",
       "div_yield": 4.02,
       "tech": 0.512,
-      "change_pct": 3.2
+      "change_pct": 3.58
     },
     {
       "symbol": "EGAS",
-      "price": 49.49,
+      "price": 49.93,
       "cap_bn": 6.93,
       "name": "Egypt Gas Co.",
-      "pe": 22.86,
+      "pe": 23.06,
       "pe_src": "eps_fy",
       "eps": 2.165,
       "eps_growth": 7.3,
       "eps_growth_basis": "last fiscal year",
-      "peg": 3.12,
+      "peg": 3.15,
       "ni_fy": 312255371,
       "ni_growth": 7.3,
       "div_amt": 0.5,
@@ -584,15 +580,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-05-06",
       "div_yield": 1.04,
-      "tech": 0.024,
-      "change_pct": 2.93
+      "tech": 0.224,
+      "change_pct": 3.85
     },
     {
       "symbol": "MCQE",
-      "price": 178.45,
+      "price": 177.61,
       "cap_bn": 16.66,
       "name": "Misr Cement Co. (Qena)",
-      "pe": 6.71,
+      "pe": 6.68,
       "pe_src": "ttm",
       "eps": 26.608,
       "eps_growth": 68.7,
@@ -610,12 +606,12 @@
       "div_src": "TradingView",
       "div_pay": "2026-06-29",
       "div_yield": 5.76,
-      "tech": 0.112,
-      "change_pct": 2.86
+      "tech": -0.021,
+      "change_pct": 2.37
     },
     {
       "symbol": "POUL",
-      "price": 6.96,
+      "price": 7.0,
       "cap_bn": 12.22,
       "name": "Cairo Poultry Co.",
       "div_amt": 1.9,
@@ -624,14 +620,14 @@
       "div_pay": "2026-11-18",
       "div_yield": 0.0,
       "tech": -0.309,
-      "change_pct": 1.9
+      "change_pct": 2.49
     },
     {
       "symbol": "MICH",
-      "price": 45.9,
+      "price": 46.55,
       "cap_bn": 4.94,
       "name": "Misr Chemical Industries Ltd.",
-      "pe": 9.34,
+      "pe": 9.48,
       "pe_src": "ttm",
       "eps": 4.913,
       "eps_growth": 460.2,
@@ -645,14 +641,14 @@
       "div_pay": "2027-02-25",
       "div_yield": 7.22,
       "tech": 0.467,
-      "change_pct": 1.95
+      "change_pct": 3.4
     },
     {
       "symbol": "CIRA",
-      "price": 37.9,
+      "price": 37.96,
       "cap_bn": 21.71,
       "name": "Cairo For Investment And Real Estate Developments -CIRA Education",
-      "pe": 70.71,
+      "pe": 70.82,
       "pe_src": "eps_fy",
       "eps": 0.536,
       "eps_growth": 423.9,
@@ -666,19 +662,19 @@
       "div_pay": "2025-12-30",
       "div_yield": 0.92,
       "tech": 0.424,
-      "change_pct": 1.74
+      "change_pct": 1.91
     },
     {
       "symbol": "EFIH",
-      "price": 25.15,
+      "price": 24.6,
       "cap_bn": 85.31,
       "name": "e-finance for Digital and Financial Investments S.A.E.",
-      "pe": 44.88,
+      "pe": 43.9,
       "pe_src": "eps_fy",
       "eps": 0.56,
       "eps_growth": 18.7,
       "eps_growth_basis": "last fiscal year",
-      "peg": 2.4,
+      "peg": 2.35,
       "ni_fy": 1942878186,
       "ni_growth": 21.1,
       "div_amt": 0.119,
@@ -686,33 +682,33 @@
       "div_src": "TradingView",
       "div_pay": "2026-06-29",
       "div_yield": 1.19,
-      "tech": 0.648,
-      "change_pct": 2.19
+      "tech": 0.358,
+      "change_pct": -0.04
     },
     {
       "symbol": "INFI",
-      "price": 147.0,
+      "price": 144.44,
       "cap_bn": 2.95,
       "name": "Ismailia National Food Industries",
-      "pe": 41.72,
+      "pe": 40.99,
       "pe_src": "eps_fy",
-      "eps": 3.524,
+      "eps": 3.523,
       "eps_growth": -24.8,
       "eps_growth_basis": "last fiscal year",
       "ni_fy": 71762139,
       "ni_growth": -24.8,
-      "tech": 0.221,
-      "change_pct": 1.58,
+      "tech": 0.176,
+      "change_pct": -0.19,
       "div_date": "2025-04-28",
       "div_amt": 0.179,
       "div_src": "Yahoo Finance"
     },
     {
       "symbol": "ARCC",
-      "price": 66.93,
+      "price": 67.3,
       "cap_bn": 24.73,
       "name": "Arabian Cement Company",
-      "pe": 7.05,
+      "pe": 7.09,
       "pe_src": "eps_fy",
       "eps": 9.494,
       "eps_growth": 214.0,
@@ -730,12 +726,12 @@
       "div_src": "TradingView",
       "div_pay": "2026-04-16",
       "div_yield": 8.09,
-      "tech": -0.179,
-      "change_pct": 1.04
+      "tech": 0.333,
+      "change_pct": 1.6
     },
     {
       "symbol": "ORWE",
-      "price": 24.32,
+      "price": 24.31,
       "cap_bn": 15.96,
       "name": "Oriental Weavers Carpet",
       "pe": 5.3,
@@ -757,11 +753,11 @@
       "div_pay": "2027-02-24",
       "div_yield": 6.25,
       "tech": -0.288,
-      "change_pct": 1.33
+      "change_pct": 1.29
     },
     {
       "symbol": "SCTS",
-      "price": 456.0,
+      "price": 453.66,
       "cap_bn": 40.96,
       "name": "Sues Canal Co. for Technology Settling",
       "div_amt": 13.0,
@@ -770,19 +766,19 @@
       "div_pay": "2026-06-29",
       "div_yield": 3.11,
       "tech": -0.309,
-      "change_pct": 1.19
+      "change_pct": 0.67
     },
     {
       "symbol": "SAUD",
-      "price": 22.0,
+      "price": 22.17,
       "cap_bn": 15.83,
       "name": "Al Baraka Bank Egypt",
-      "pe": 4.76,
+      "pe": 4.8,
       "pe_src": "ttm",
       "eps": 4.622,
       "eps_growth": 7.5,
       "eps_growth_basis": "last 12 months",
-      "peg": 0.63,
+      "peg": 0.64,
       "ni_fy": 3476281000,
       "ni_growth": 34.4,
       "div_amt": 1.1,
@@ -790,20 +786,20 @@
       "div_src": "TradingView",
       "div_pay": "2026-04-16",
       "div_yield": 5.05,
-      "tech": -0.155,
-      "change_pct": 1.06
+      "tech": 0.291,
+      "change_pct": 1.84
     },
     {
       "symbol": "RMDA",
-      "price": 5.06,
+      "price": 5.08,
       "cap_bn": 10.18,
       "name": "Tenth of Ramadan Pharmaceutical Industries & Diagnostic-Rameda",
-      "pe": 27.2,
+      "pe": 27.31,
       "pe_src": "ttm",
       "eps": 0.186,
       "eps_growth": 30.8,
       "eps_growth_basis": "last 12 months",
-      "peg": 0.88,
+      "peg": 0.89,
       "target": 5.13,
       "target_lo": 4.4,
       "target_hi": 5.79,
@@ -816,15 +812,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-06-04",
       "div_yield": 0.6,
-      "tech": -0.333,
-      "change_pct": 1.0
+      "tech": -0.267,
+      "change_pct": 1.4
     },
     {
       "symbol": "PHAR",
-      "price": 99.97,
+      "price": 100.0,
       "cap_bn": 16.73,
       "name": "Egyptian International Pharmaceutical Industries Co.",
-      "pe": 15.48,
+      "pe": 15.49,
       "pe_src": "ttm",
       "eps": 6.456,
       "eps_growth": -21.2,
@@ -842,14 +838,14 @@
       "div_pay": "2026-09-30",
       "div_yield": 3.53,
       "tech": -0.267,
-      "change_pct": 0.57
+      "change_pct": 0.6
     },
     {
       "symbol": "GOUR",
-      "price": 13.52,
+      "price": 13.5,
       "cap_bn": 5.37,
       "name": "Gourmet Egypt.Com Foods",
-      "pe": 28.5,
+      "pe": 28.46,
       "pe_src": "eps_fy",
       "eps": 0.474,
       "eps_growth": 51.8,
@@ -868,14 +864,14 @@
       "div_pay": "2026-07-29",
       "div_yield": 1.62,
       "tech": -0.294,
-      "change_pct": 0.75
+      "change_pct": 0.6
     },
     {
       "symbol": "SKPC",
-      "price": 14.8,
+      "price": 15.0,
       "cap_bn": 16.67,
       "name": "Sidi Kerir Petrochemicals",
-      "pe": 16.82,
+      "pe": 17.05,
       "pe_src": "eps_fy",
       "eps": 0.88,
       "eps_growth": -61.6,
@@ -892,26 +888,26 @@
       "div_src": "TradingView",
       "div_pay": "2025-10-30",
       "div_yield": 5.44,
-      "tech": -0.312,
-      "change_pct": 0.68
+      "tech": 0.045,
+      "change_pct": 2.04
     },
     {
       "symbol": "OCPH",
-      "price": 189.05,
+      "price": 190.03,
       "cap_bn": 4.53,
       "name": "October Pharma Co.",
-      "tech": -0.358,
-      "change_pct": 0.51,
+      "tech": -0.291,
+      "change_pct": 1.03,
       "div_date": "2024-05-28",
       "div_amt": 1.25,
       "div_src": "Yahoo Finance"
     },
     {
       "symbol": "EFID",
-      "price": 21.3,
+      "price": 21.0,
       "cap_bn": 44.61,
       "name": "Edita Food Industries SAE",
-      "pe": 12.82,
+      "pe": 12.64,
       "pe_src": "ttm",
       "eps": 1.662,
       "eps_growth": 71.2,
@@ -929,15 +925,15 @@
       "div_src": "TradingView",
       "div_pay": "2026-05-14",
       "div_yield": 2.7,
-      "tech": 0.603,
-      "change_pct": 0.0
+      "tech": 0.582,
+      "change_pct": -1.41
     },
     {
       "symbol": "ETRS",
-      "price": 11.15,
+      "price": 11.1,
       "cap_bn": 2.48,
       "name": "Egyptian Transport And Commercial Services Co. (Egytrans Nosco)",
-      "pe": 13.79,
+      "pe": 13.73,
       "pe_src": "ttm",
       "eps": 0.809,
       "eps_growth": -42.9,
@@ -949,12 +945,12 @@
       "div_src": "TradingView",
       "div_pay": "2026-10-01",
       "div_yield": 3.17,
-      "tech": 0.603,
-      "change_pct": 1.09
+      "tech": 0.536,
+      "change_pct": 0.63
     },
     {
       "symbol": "CPCI",
-      "price": 537.52,
+      "price": 537.69,
       "cap_bn": 8.0,
       "name": "Kahira Pharmaceuticals & Chemical Industries Co.",
       "pe": 14.83,
@@ -971,14 +967,14 @@
       "div_pay": "2026-11-22",
       "div_yield": 3.13,
       "tech": -0.245,
-      "change_pct": -0.45
+      "change_pct": -0.42
     },
     {
       "symbol": "CSAG",
-      "price": 38.05,
+      "price": 37.97,
       "cap_bn": 11.45,
       "name": "Canal Shipping Agencies Co.",
-      "pe": 10.21,
+      "pe": 10.19,
       "pe_src": "eps_fy",
       "eps": 3.728,
       "eps_growth": 395.8,
@@ -992,7 +988,25 @@
       "div_pay": "2025-12-22",
       "div_yield": 7.59,
       "tech": 0.309,
-      "change_pct": -0.34
+      "change_pct": -0.55
+    },
+    {
+      "symbol": "ACGC",
+      "price": 13.85,
+      "cap_bn": 4.03,
+      "name": "Arab Cotton Ginning Co.",
+      "pe": 9.8,
+      "pe_src": "eps_fy",
+      "eps": 1.413,
+      "eps_growth": -16.3,
+      "eps_growth_basis": "last fiscal year",
+      "ni_fy": 404226740,
+      "ni_growth": -16.3,
+      "tech": 0.445,
+      "change_pct": -1.77,
+      "div_date": "2024-01-22",
+      "div_amt": 0.231,
+      "div_src": "Yahoo Finance"
     }
   ]
 }
