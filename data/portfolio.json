@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-29T12:51:51.293Z",
+  "saved_at": "2026-11-29T12:53:09.682Z",
   "lists": [
     {
       "id": "my",
@@ -126,11 +126,6 @@
       "id": "wishlist",
       "name": "Wishlist",
       "stocks": [
-        {
-          "id": "s37",
-          "symbol": "HEHI",
-          "shares": null
-        },
         {
           "id": "s38",
           "symbol": "DTPP",
