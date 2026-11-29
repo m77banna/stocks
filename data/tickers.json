@@ -224,5 +224,9 @@
   {
     "symbol": "ETRS",
     "name": ""
+  },
+  {
+    "symbol": "CPCI",
+    "name": ""
   }
 ]
