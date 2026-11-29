@@ -52,6 +52,10 @@
 <body>
 <div class="wrap">
   <div class="card bar">
+    <select id="listSel" title="Switch list" style="padding:4px 8px"></select>
+    <button id="listAdd" title="Create a new list">＋ List</button>
+    <input id="newList" placeholder="New list name, then Enter" maxlength="30" autocomplete="off" style="display:none;width:190px;padding:4px 8px">
+    <button id="listDel" title="Delete this list" style="display:none">🗑</button>
     <input id="newSym" placeholder="Ticker, e.g. COMI" maxlength="12" autocomplete="off" style="width:150px;padding:4px 8px;text-transform:uppercase">
     <button class="primary" id="addRow">+ Add stock</button>
     <button id="refreshBtn">↻ Refresh prices</button>
@@ -86,7 +90,16 @@ const TK='egx_gh_token';
 const getTok=()=>{ try{ return localStorage.getItem(TK)||''; }catch(e){ return ''; } };
 const setTok=v=>{ try{ if(v) localStorage.setItem(TK,v); else localStorage.removeItem(TK); }catch(e){} };
 
-let stocks = [], nextId = 1, dirty = false, techMap = {}, liveMap = {};
+let stocks = [], lists = [], activeId = 'my', nextId = 1, dirty = false, techMap = {}, liveMap = {};
+const activeList=()=>lists.find(l=>l.id===activeId)||lists[0];
+const allStocks=()=>lists.flatMap(l=>l.stocks);
+const allSymbols=()=>[...new Set(allStocks().map(s=>s.symbol).filter(Boolean))];
+function useActive(){ const l=activeList(); stocks=l?l.stocks:[]; }
+function renderLists(){
+  const sel=document.getElementById('listSel');
+  sel.innerHTML=lists.map(l=>`<option value="${esc(l.id)}"${l.id===activeId?' selected':''}>${esc(l.name)} (${l.stocks.length})</option>`).join('');
+  document.getElementById('listDel').style.display = activeId==='my' ? 'none' : '';
+}
 const PE_TIP={ttm:'TradingView trailing P/E (last 12 months)',eps_ttm:'Price ÷ last-12-month EPS (TradingView)',ni_ttm:'Market cap ÷ last-12-month net profit (TradingView)',eps_fy:'Price ÷ last fiscal-year EPS (TradingView) — may be dated',ni_fy:'Market cap ÷ last fiscal-year net profit (TradingView) — may be dated'};
 function peCell(r){
   return r.pe!=null ? `<td class="n" title="${esc(PE_TIP[r.L.pe_src]||'TradingView')}">${fmt(r.pe)}</td>` : '<td class="sub" title="No earnings data (loss-making or not reported)">—</td>';
@@ -231,7 +244,7 @@ function render(){
   });
   document.querySelectorAll('[data-del]').forEach(b=>b.onclick=()=>{
     const id=b.dataset.del;
-    if(pendingDel===id){ clearTimeout(delTimer); pendingDel=null; stocks=stocks.filter(s=>s.id!==id); markDirty(); render(); return; }
+    if(pendingDel===id){ clearTimeout(delTimer); pendingDel=null; activeList().stocks=activeList().stocks.filter(s=>s.id!==id); useActive(); renderLists(); markDirty(); render(); return; }
     pendingDel=id; clearTimeout(delTimer); delTimer=setTimeout(()=>{ pendingDel=null; render(); },3000); render();
   });
 }
@@ -284,13 +297,33 @@ async function addStock(){
   const tok=getTok();
   if(!tok){ document.getElementById('settings').style.display='flex'; say('Add a GitHub token in ⚙ to look up new tickers'); return; }
   const s={id:'s'+(nextId++),symbol:sym,name:'',shares:null};
-  stocks.push(s); inp.value=''; markDirty(); render();
+  stocks.push(s); inp.value=''; renderLists(); markDirty(); render();
   say('Looking up '+sym+'…', true);
   try{ await fetchLive(); }catch(e){ try{ await fetchLatest(); }catch(e2){} }
   if(!liveMap[sym]){ say('No data found for '+sym+' — remove it with ✕'); }
   else say(sym+' added', true);
   try{ await addTicker(tok,sym); }catch(e){ say('Could not register '+sym+' for background updates: '+e.message); }
 }
+document.getElementById('listSel').onchange=e=>{ activeId=e.target.value; useActive(); pendingDel=null; renderLists(); render(); };
+const newListBox=document.getElementById('newList');
+document.getElementById('listAdd').onclick=()=>{ newListBox.style.display=''; newListBox.value=''; newListBox.focus(); };
+newListBox.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){ newListBox.style.display='none'; return; }
+  if(e.key!=='Enter') return;
+  const name=newListBox.value.trim();
+  if(!name){ return; }
+  if(lists.some(l=>l.name.toLowerCase()===name.toLowerCase())){ say('A list with that name already exists'); return; }
+  const l={id:'l'+Date.now().toString(36),name,stocks:[]};
+  lists.push(l); activeId=l.id; useActive(); newListBox.style.display='none';
+  renderLists(); markDirty(); render(); say('List "'+name+'" created', true);
+});
+let delListTimer=null, delListPending=false;
+document.getElementById('listDel').onclick=e=>{
+  const b=e.currentTarget, l=activeList(); if(!l||l.id==='my') return;
+  if(!delListPending){ delListPending=true; b.textContent='Delete list?'; clearTimeout(delListTimer); delListTimer=setTimeout(()=>{ delListPending=false; b.textContent='🗑'; },3000); return; }
+  clearTimeout(delListTimer); delListPending=false; b.textContent='🗑';
+  lists=lists.filter(x=>x.id!==l.id); activeId='my'; useActive(); renderLists(); markDirty(); render(); say('List deleted', true);
+};
 document.getElementById('addRow').onclick=addStock;
 document.getElementById('newSym').addEventListener('keydown',e=>{ if(e.key==='Enter') addStock(); });
 
@@ -309,7 +342,7 @@ async function syncTickers(tok){
   const H={Authorization:'Bearer '+tok,Accept:'application/vnd.github+json'};
   const r=await fetch(TICKERS_API+'?ref='+BRANCH,{headers:H,cache:'no-store'}); if(!r.ok) return;
   const j=await r.json(), arr=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,'')))));
-  const want=stocks.map(s=>s.symbol).filter(Boolean), have=arr.map(t=>t.symbol);
+  const want=allSymbols(), have=arr.map(t=>t.symbol);
   if(want.length===have.length && want.every(s=>have.includes(s))) return;
   const by=Object.fromEntries(arr.map(t=>[t.symbol,t]));
   const next=want.map(s=>by[s]||{symbol:s,name:''});
@@ -322,7 +355,7 @@ async function save(){
   if(saving){ saveAgain=true; return; }
   saving=true;
   try{
-    const content=b64(JSON.stringify({saved_at:new Date().toISOString(),stocks:stocks.map(s=>({id:s.id,symbol:s.symbol,shares:s.shares??null}))},null,2)+'\n');
+    const content=b64(JSON.stringify({saved_at:new Date().toISOString(),lists:lists.map(l=>({id:l.id,name:l.name,stocks:l.stocks.map(s=>({id:s.id,symbol:s.symbol,shares:s.shares??null}))}))},null,2)+'\n');
     let r=await putFile(tok,content,await getSha(tok));
     if(r.status===409||r.status===422) r=await putFile(tok,content,await getSha(tok));
     if(r.status===401||r.status===403) throw new Error('Token rejected — check it in ⚙');
@@ -349,9 +382,11 @@ async function loadData(){
     try{ const r=await fetch(PATH+'?_='+Date.now()); if(!r.ok) throw 0; data=await r.json(); }
     catch(e){ say('Could not load portfolio data'); return false; }
   }
-  stocks=Array.isArray(data)?data:(data.stocks||[]);
-  stocks.forEach(s=>{ if(s.pe===undefined) s.pe=(s.eps&&s.price)?s.price/s.eps:null; delete s.eps; });
-  nextId=Math.max(0,...stocks.map(s=>parseInt(String(s.id||'s0').slice(1))||0))+1;
+  if(Array.isArray(data.lists)) lists=data.lists.map(l=>({id:l.id,name:l.name,stocks:l.stocks||[]}));
+  else lists=[{id:'my',name:'My Stocks',stocks:Array.isArray(data)?data:(data.stocks||[])},{id:'wishlist',name:'Wishlist',stocks:[]}];
+  if(!lists.some(l=>l.id==='my')) lists.unshift({id:'my',name:'My Stocks',stocks:[]});
+  nextId=Math.max(0,...allStocks().map(s=>parseInt(String(s.id||'s0').slice(1))||0))+1;
+  activeId='my'; useActive(); renderLists();
   dirty=false; showDirty(); render();
   return true;
 }
@@ -412,7 +447,7 @@ function buildItem(sym,r,ex,base){
 }
 function applyLive(items, techs, label, when){
   let n=0, filled=0;
-  stocks.forEach(s=>{
+  allStocks().forEach(s=>{
     const it=items[s.symbol]; if(!it) return;
     liveMap[s.symbol]=it; if(techs[s.symbol]!=null) techMap[s.symbol]=techs[s.symbol];
     if(it.cap_bn && it.price) s.shares=it.cap_bn/it.price;
@@ -425,7 +460,7 @@ function applyLive(items, techs, label, when){
   return n;
 }
 async function fetchLive(){
-  const syms=stocks.map(s=>s.symbol).filter(Boolean); if(!syms.length) return 0;
+  const syms=allSymbols(); if(!syms.length) return 0;
   const [main,extra,tech]=await Promise.all([tvScan(syms,TV_MAIN), tvScan(syms,TV_EXTRA).catch(()=>({})), tvScan(syms,['Recommend.All','change']).catch(()=>({}))]);
   const items={}, techs={};
   syms.forEach(sym=>{ const r=main[sym]; if(r && r.close!=null){ items[sym]=buildItem(sym,r,extra[sym]||{},liveMap[sym]); if(tech[sym] && tech[sym]['Recommend.All']!=null) techs[sym]=rd(tech[sym]['Recommend.All'],3); if(tech[sym] && tech[sym].change!=null) items[sym].change_pct=rd(tech[sym].change,2); } });

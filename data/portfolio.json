@@ -1,120 +1,131 @@
 {
   "saved_at": "2026-11-29T12:02:15.930Z",
-  "stocks": [
+  "lists": [
     {
-      "id": "s0",
-      "symbol": "ETEL",
-      "shares": 1.699934051439877
+      "id": "my",
+      "name": "My Stocks",
+      "stocks": [
+        {
+          "id": "s0",
+          "symbol": "ETEL",
+          "shares": 1.699934051439877
+        },
+        {
+          "id": "s1",
+          "symbol": "SWDY",
+          "shares": 2.1196478933424494
+        },
+        {
+          "id": "s2",
+          "symbol": "TMGH",
+          "shares": 2.0221671826625385
+        },
+        {
+          "id": "s3",
+          "symbol": "EGAL",
+          "shares": 0.4024817372160512
+        },
+        {
+          "id": "s4",
+          "symbol": "MFPC",
+          "shares": 2.8752043596730243
+        },
+        {
+          "id": "s5",
+          "symbol": "ABUK",
+          "shares": 1.2634877384196184
+        },
+        {
+          "id": "s6",
+          "symbol": "ALCN",
+          "shares": 2.957556270096463
+        },
+        {
+          "id": "s7",
+          "symbol": "ORAS",
+          "shares": 0.12028097062579822
+        },
+        {
+          "id": "s11",
+          "symbol": "ORHD",
+          "shares": 3.505514705882353
+        },
+        {
+          "id": "s12",
+          "symbol": "VLMRA",
+          "shares": 1.1508058326937836
+        },
+        {
+          "id": "s14",
+          "symbol": "JUFO",
+          "shares": 1.4457013574660633
+        },
+        {
+          "id": "s18",
+          "symbol": "RAYA",
+          "shares": 4.2178861788617885
+        },
+        {
+          "id": "s23",
+          "symbol": "AMOC",
+          "shares": 1.285240464344942
+        },
+        {
+          "id": "s24",
+          "symbol": "MASR",
+          "shares": 2.099071207430341
+        },
+        {
+          "id": "s25",
+          "symbol": "TALM",
+          "shares": 0.7334669338677354
+        },
+        {
+          "id": "s26",
+          "symbol": "NIPH",
+          "shares": 0.04928571428571429
+        },
+        {
+          "id": "s27",
+          "symbol": "KORA",
+          "shares": 2.1428571429
+        },
+        {
+          "id": "s28",
+          "symbol": "ISPH",
+          "shares": 1.119960668633235
+        },
+        {
+          "id": "s29",
+          "symbol": "AMES",
+          "shares": 0.2413793103448276
+        },
+        {
+          "id": "s31",
+          "symbol": "OLFI",
+          "shares": 0.3942495126705653
+        },
+        {
+          "id": "s32",
+          "symbol": "MPCI",
+          "shares": 0.022670344652652274
+        },
+        {
+          "id": "s34",
+          "symbol": "AXPH",
+          "shares": 0.005019050970910927
+        },
+        {
+          "id": "s36",
+          "symbol": "LUTS",
+          "shares": 1.3333333333
+        }
+      ]
     },
     {
-      "id": "s1",
-      "symbol": "SWDY",
-      "shares": 2.1196478933424494
-    },
-    {
-      "id": "s2",
-      "symbol": "TMGH",
-      "shares": 2.0221671826625385
-    },
-    {
-      "id": "s3",
-      "symbol": "EGAL",
-      "shares": 0.4024817372160512
-    },
-    {
-      "id": "s4",
-      "symbol": "MFPC",
-      "shares": 2.8752043596730243
-    },
-    {
-      "id": "s5",
-      "symbol": "ABUK",
-      "shares": 1.2634877384196184
-    },
-    {
-      "id": "s6",
-      "symbol": "ALCN",
-      "shares": 2.957556270096463
-    },
-    {
-      "id": "s7",
-      "symbol": "ORAS",
-      "shares": 0.12028097062579822
-    },
-    {
-      "id": "s11",
-      "symbol": "ORHD",
-      "shares": 3.505514705882353
-    },
-    {
-      "id": "s12",
-      "symbol": "VLMRA",
-      "shares": 1.1508058326937836
-    },
-    {
-      "id": "s14",
-      "symbol": "JUFO",
-      "shares": 1.4457013574660633
-    },
-    {
-      "id": "s18",
-      "symbol": "RAYA",
-      "shares": 4.2178861788617885
-    },
-    {
-      "id": "s23",
-      "symbol": "AMOC",
-      "shares": 1.285240464344942
-    },
-    {
-      "id": "s24",
-      "symbol": "MASR",
-      "shares": 2.099071207430341
-    },
-    {
-      "id": "s25",
-      "symbol": "TALM",
-      "shares": 0.7334669338677354
-    },
-    {
-      "id": "s26",
-      "symbol": "NIPH",
-      "shares": 0.04928571428571429
-    },
-    {
-      "id": "s27",
-      "symbol": "KORA",
-      "shares": 2.1428571429
-    },
-    {
-      "id": "s28",
-      "symbol": "ISPH",
-      "shares": 1.119960668633235
-    },
-    {
-      "id": "s29",
-      "symbol": "AMES",
-      "shares": 0.2413793103448276
-    },
-    {
-      "id": "s31",
-      "symbol": "OLFI",
-      "shares": 0.3942495126705653
-    },
-    {
-      "id": "s32",
-      "symbol": "MPCI",
-      "shares": 0.022670344652652274
-    },
-    {
-      "id": "s34",
-      "symbol": "AXPH",
-      "shares": 0.005019050970910927
-    },
-    {
-      "id": "s36",
-      "symbol": "LUTS",
-      "shares": 1.3333333333
+      "id": "wishlist",
+      "name": "Wishlist",
+      "stocks": []
     }
   ]
 }
