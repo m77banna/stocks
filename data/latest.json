@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:32:16.160321+00:00",
+  "updated_at": "2026-11-29T15:33:50.242261+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1675,6 +1675,74 @@
       "div_yield": 7.94,
       "tech": -0.355,
       "change_pct": 0.2
+    },
+    {
+      "symbol": "BINV",
+      "price": 52.19,
+      "cap_bn": 11.52,
+      "name": "B Investments Holding SAE",
+      "pe": 20.16,
+      "pe_src": "eps_fy",
+      "eps": 2.589,
+      "eps_growth": -65.3,
+      "eps_growth_basis": "last fiscal year",
+      "ni_fy": 565296747,
+      "ni_growth": -61.7,
+      "div_amt": 1.557,
+      "div_date": "2026-07-21",
+      "div_src": "TradingView",
+      "div_pay": "2026-07-26",
+      "div_yield": 2.95,
+      "tech": -0.088,
+      "change_pct": -0.02
+    },
+    {
+      "symbol": "ATQA",
+      "price": 9.57,
+      "cap_bn": 11.42,
+      "name": "Misr National Steel",
+      "tech": -0.491,
+      "change_pct": 0.53
+    },
+    {
+      "symbol": "CPME",
+      "price": 33.53,
+      "cap_bn": 10.86,
+      "name": "Catalyst Partners Middle East",
+      "pe": 154.59,
+      "pe_src": "eps_fy",
+      "eps": 0.217,
+      "ni_fy": 21521295,
+      "tech": -0.476,
+      "change_pct": -6.78
+    },
+    {
+      "symbol": "CICH",
+      "price": 10.19,
+      "cap_bn": 10.13,
+      "name": "CI Capital Holding for Financial Investments",
+      "pe": 6.32,
+      "pe_src": "eps_fy",
+      "eps": 1.613,
+      "eps_growth": -27.8,
+      "eps_growth_basis": "last fiscal year",
+      "ni_fy": 1613087731,
+      "ni_growth": -27.8,
+      "div_amt": 0.57,
+      "div_date": "2026-09-22",
+      "div_src": "TradingView",
+      "div_pay": "2026-09-24",
+      "div_yield": 5.63,
+      "tech": -0.309,
+      "change_pct": -0.59
+    },
+    {
+      "symbol": "GTHE",
+      "price": 3.0,
+      "cap_bn": 8.83,
+      "name": "Global Telecom Holding S.A.E.",
+      "tech": -0.424,
+      "change_pct": -18.92
     }
   ]
 }
