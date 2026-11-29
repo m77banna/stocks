@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:45:29.043810+00:00",
+  "updated_at": "2026-11-29T15:46:50.501106+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2521,6 +2521,19 @@
       "name": "ASEC Co. for Mining",
       "tech": 0.091,
       "change_pct": 4.95
+    },
+    {
+      "symbol": "ELSH",
+      "price": 10.65,
+      "cap_bn": 2.35,
+      "name": "El-Shams Housing & Development SA",
+      "div_amt": 0.05,
+      "div_date": "2026-06-25",
+      "div_src": "TradingView",
+      "div_pay": "2026-06-29",
+      "div_yield": 0.48,
+      "tech": -0.133,
+      "change_pct": 2.7
     }
   ]
 }
