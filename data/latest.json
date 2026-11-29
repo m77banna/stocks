@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:28:25.047301+00:00",
+  "updated_at": "2026-11-29T15:29:51.460159+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1532,6 +1532,63 @@
       "div_yield": 7.22,
       "tech": 0.4,
       "change_pct": 0.67
+    },
+    {
+      "symbol": "UBEE",
+      "price": 16.03,
+      "cap_bn": 18.23,
+      "name": "United Bank SAE",
+      "pe": 9.02,
+      "pe_src": "eps_fy",
+      "eps": 1.778,
+      "eps_growth": -22.0,
+      "eps_growth_basis": "last fiscal year",
+      "ni_fy": 1955604000,
+      "ni_growth": -22.0,
+      "div_amt": 0.75,
+      "div_date": "2026-06-22",
+      "div_src": "TradingView",
+      "div_pay": "2026-06-24",
+      "div_yield": 4.53,
+      "tech": 0.288,
+      "change_pct": -3.26
+    },
+    {
+      "symbol": "TAQA",
+      "price": 13.47,
+      "cap_bn": 18.2,
+      "name": "TAQA Arabia",
+      "tech": -0.491,
+      "change_pct": -0.22
+    },
+    {
+      "symbol": "CCAP",
+      "price": 5.57,
+      "cap_bn": 17.75,
+      "name": "QALA For Financial Investments",
+      "ni_fy": -1249248000,
+      "ni_growth": 62.2,
+      "tech": -0.358,
+      "change_pct": 0.91
+    },
+    {
+      "symbol": "MOIL",
+      "price": 0.679,
+      "cap_bn": 17.53,
+      "name": "Maridive & Oil Services SAE",
+      "pe": 5.35,
+      "pe_src": "ttm",
+      "eps": 0.127,
+      "eps_growth": 172.3,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.03,
+      "ni_fy": 2758938942,
+      "ni_growth": 176.7,
+      "tech": 0.288,
+      "change_pct": 2.11,
+      "div_date": "2011-05-29",
+      "div_amt": 0.045,
+      "div_src": "Yahoo Finance"
     }
   ]
 }
