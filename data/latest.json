@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:20:23.570794+00:00",
+  "updated_at": "2026-11-29T16:44:42.931890+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1511,27 +1511,6 @@
       "ni_growth": 80.8,
       "tech": -0.445,
       "change_pct": 0.22
-    },
-    {
-      "symbol": "EGSA",
-      "price": 9.0,
-      "cap_bn": 18.83,
-      "name": "Egyptian Satellite Co.",
-      "pe": 0.12,
-      "pe_src": "eps_fy",
-      "eps": 76.566,
-      "eps_growth": 14.6,
-      "eps_growth_basis": "last fiscal year",
-      "peg": 0.01,
-      "ni_fy": 2857878582,
-      "ni_growth": 14.6,
-      "div_amt": 35.422,
-      "div_date": "2026-05-18",
-      "div_src": "TradingView",
-      "div_pay": "2026-05-20",
-      "div_yield": 7.22,
-      "tech": 0.4,
-      "change_pct": 0.67
     },
     {
       "symbol": "UBEE",
