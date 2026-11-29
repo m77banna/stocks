@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-29T16:10:11.650Z",
+  "saved_at": "2026-11-29T16:10:16.526Z",
   "lists": [
     {
       "id": "my",
@@ -1470,6 +1470,11 @@
         {
           "id": "s308",
           "symbol": "KORA",
+          "shares": null
+        },
+        {
+          "id": "s309",
+          "symbol": "LUTS",
           "shares": null
         }
       ]
