@@ -744,5 +744,9 @@
   {
     "symbol": "SMPP",
     "name": ""
+  },
+  {
+    "symbol": "ASPI",
+    "name": ""
   }
 ]
