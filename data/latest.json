@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:29:51.460159+00:00",
+  "updated_at": "2026-11-29T15:30:54.235190+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1589,6 +1589,19 @@
       "div_date": "2011-05-29",
       "div_amt": 0.045,
       "div_src": "Yahoo Finance"
+    },
+    {
+      "symbol": "EFIC",
+      "price": 156.08,
+      "cap_bn": 15.25,
+      "name": "Egyptian Financial & Industrial Co.",
+      "div_amt": 2.0,
+      "div_date": "2026-04-28",
+      "div_src": "TradingView",
+      "div_pay": "2026-08-20",
+      "div_yield": 1.31,
+      "tech": -0.288,
+      "change_pct": 2.35
     }
   ]
 }
