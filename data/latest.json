@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:18:50.180372+00:00",
+  "updated_at": "2026-11-29T15:22:52.631903+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1128,6 +1128,33 @@
       "div_yield": 13.02,
       "tech": 0.312,
       "change_pct": 2.63
+    },
+    {
+      "symbol": "BQDC",
+      "price": 5.34,
+      "cap_bn": 81.28,
+      "name": "Banque du Caire",
+      "tech": 0.2,
+      "change_pct": 0.19
+    },
+    {
+      "symbol": "ADIB",
+      "price": 46.41,
+      "cap_bn": 68.97,
+      "name": "Abu Dhabi Islamic Bank-Egypt",
+      "pe": 4.24,
+      "pe_src": "ttm",
+      "eps": 10.953,
+      "eps_growth": 29.7,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.14,
+      "ni_fy": 12588572000,
+      "ni_growth": 39.7,
+      "tech": -0.288,
+      "change_pct": 0.94,
+      "div_date": "2002-04-09",
+      "div_amt": 0.265,
+      "div_src": "Yahoo Finance"
     }
   ]
 }
