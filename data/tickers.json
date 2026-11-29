@@ -1012,5 +1012,9 @@
   {
     "symbol": "INEG",
     "name": ""
+  },
+  {
+    "symbol": "DGTZ",
+    "name": ""
   }
 ]
