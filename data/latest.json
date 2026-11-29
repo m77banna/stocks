@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:23:59.863249+00:00",
+  "updated_at": "2026-11-29T15:24:29.814078+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1244,6 +1244,30 @@
       "div_yield": 1.03,
       "tech": 0.309,
       "change_pct": -0.59
+    },
+    {
+      "symbol": "PHDC",
+      "price": 11.11,
+      "cap_bn": 32.43,
+      "name": "Palm Hills Development Co.",
+      "pe": 7.59,
+      "pe_src": "eps_fy",
+      "eps": 1.464,
+      "eps_growth": 31.0,
+      "eps_growth_basis": "last fiscal year",
+      "peg": 0.24,
+      "target": 15.94,
+      "target_lo": 13.0,
+      "target_hi": 17.5,
+      "target_n": 3,
+      "ni_fy": 4216657655,
+      "ni_growth": 29.5,
+      "analyst": 1.0,
+      "tech": -0.603,
+      "change_pct": -2.03,
+      "div_date": "2022-05-26",
+      "div_amt": 0.1,
+      "div_src": "Yahoo Finance"
     }
   ]
 }
