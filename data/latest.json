@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:49:12.766013+00:00",
+  "updated_at": "2026-11-29T15:50:52.867994+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2580,6 +2580,19 @@
       "div_yield": 1.79,
       "tech": -0.045,
       "change_pct": -0.33
+    },
+    {
+      "symbol": "DAPH",
+      "price": 85.45,
+      "cap_bn": 1.91,
+      "name": "Development & Engineering Consultants",
+      "ni_fy": -138401362,
+      "ni_growth": -409.8,
+      "tech": -0.042,
+      "change_pct": 5.36,
+      "div_date": "2018-04-23",
+      "div_amt": 0.758,
+      "div_src": "Yahoo Finance"
     }
   ]
 }
