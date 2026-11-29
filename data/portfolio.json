@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-11-29T16:16:14.541Z",
+  "saved_at": "2026-11-29T16:25:09.907Z",
   "lists": [
     {
       "id": "my",
@@ -1688,6 +1688,11 @@
           "shares": null
         }
       ]
+    },
+    {
+      "id": "lmx21vhwj",
+      "name": "Best Dividend",
+      "stocks": []
     }
   ]
 }
