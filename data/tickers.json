@@ -536,5 +536,9 @@
   {
     "symbol": "UNIT",
     "name": ""
+  },
+  {
+    "symbol": "LCSW",
+    "name": ""
   }
 ]
