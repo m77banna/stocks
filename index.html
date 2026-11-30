@@ -123,13 +123,13 @@ function chgCells(r){
   const abs=r.price-r.price/(1+r.chg/100), flat=Math.abs(r.chg)<0.05;
   const cls=flat?'':(r.chg>0?'up':'down'), arrow=flat?'●':(r.chg>0?'▲':'▼');
   const tip='Change versus the previous close (the last session while the market is closed) — TradingView';
-  return `<td class="${cls}" title="${tip}">${abs>=0?'+':'−'}${Math.abs(abs).toFixed(r.price<1?3:2)}</td><td class="${cls}" title="${tip}"><b>${arrow} ${Math.abs(r.chg).toFixed(1)}%</b></td>`;
+  return `<td class="${cls}" title="${tip}">${abs>=0?'+':'−'}${Math.abs(abs).toFixed(2)}</td><td class="${cls}" title="${tip}"><b>${arrow} ${Math.abs(r.chg).toFixed(2)}%</b></td>`;
 }
 function bigNum(v){
   const a=Math.abs(v), sign=v<0?'-':'';
-  if(a>=1e9) return sign+(a/1e9).toFixed(1)+'B';
-  if(a>=1e6) return sign+Math.round(a/1e6).toLocaleString('en-US')+'M';
-  return sign+Math.round(a/1e3).toLocaleString('en-US')+'K';
+  if(a>=1e9) return sign+(a/1e9).toFixed(2)+'B';
+  if(a>=1e6) return sign+(a/1e6).toFixed(2)+'M';
+  return sign+(a/1e3).toFixed(2)+'K';
 }
 function profitCell(r){
   if(r.ni==null) return '<td class="sub" title="No annual profit reported">—</td>';
@@ -144,7 +144,7 @@ function divCells(r){
   const txt=dt.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'});
   const tip=esc('Ex-dividend date'+(d.pay?'; paid '+d.pay:'')+' — '+d.src);
   const ytip=esc(d.yld!=null?'Dividend yield (TradingView)':'Last dividend ÷ current price (only when the dividend is less than 18 months old)');
-  return `<td class="${old?'sub':''}" title="${tip}">${txt}</td><td title="${tip}">${fmt(d.amt,'',2)}</td>${r.divp!=null?`<td title="${ytip}">${fmt(r.divp,'%',1)}</td>`:'<td class="sub" title="No recent dividend, so no yield">—</td>'}`;
+  return `<td class="${old?'sub':''}" title="${tip}">${txt}</td><td title="${tip}">${fmt(d.amt,'',2)}</td>${r.divp!=null?`<td title="${ytip}">${fmt(r.divp,'%')}</td>`:'<td class="sub" title="No recent dividend, so no yield">—</td>'}`;
 }
 let sortKey = 'cap', sortDir = 'desc';
 let pendingDel = null, delTimer = null;
@@ -181,7 +181,7 @@ function enrich(){
       };
   });
 }
-const fmt=(n,s='',d=0)=> n==null||isNaN(n)?'—':n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+s;
+const fmt=(n,s='',d=2)=> n==null||isNaN(n)?'—':n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+s;
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 
 function head(){
@@ -214,7 +214,7 @@ function render(){
       <td class="tx" title="${esc(r.name)}">${esc(r.name)}</td>
       ${r.nameAr?`<td class="ar" dir="auto" title="${esc(r.nameAr)}">${esc(r.nameAr)}</td>`:'<td class="sub">—</td>'}
       <td class="n">${fmt(r.cap)}</td>
-      <td class="n">${fmt(r.price,'',1)}</td>
+      <td class="n">${fmt(r.price)}</td>
       ${chgCells(r)}
       ${peCell(r)}
       ${pegCell(r)}
