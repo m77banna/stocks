@@ -2,7 +2,7 @@
 Fetches everything shown on the portfolio page for the tickers in data/tickers.json
 and writes data/latest.json. Nothing in the output is typed by hand:
 
-* price, daily change, market cap, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
+* price, daily and 1-year change, market cap, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
 * dividend records TradingView lacks are filled from Yahoo Finance.
 Only values shown on the page are collected.
 
@@ -131,6 +131,7 @@ def main():
         sys.exit(1)
     rows = {row["s"].split(":", 1)[1]: dict(zip(cols, row["d"])) for row in data}
     change = fetch_columns(tickers, ["change"], "daily change")
+    perf = fetch_columns(tickers, ["Perf.Y"], "1-year performance")
     arabic = fetch_columns(tickers, ["description"], "Arabic names", {"lang": "ar"})
     extra = fetch_columns(tickers, EXTRA_COLUMNS, "extra fields")
 
@@ -185,6 +186,8 @@ def main():
                 item["div_yield"] = round(float(ex["dividends_yield_current"]), 2)
         if sym in change and change[sym].get("change") is not None:
             item["change_pct"] = round(float(change[sym]["change"]), 2)
+        if sym in perf and perf[sym].get("Perf.Y") is not None:
+            item["perf_y"] = round(float(perf[sym]["Perf.Y"]), 2)
         name_ar = (arabic.get(sym) or {}).get("description")
         if name_ar and re.search(r"[\u0600-\u06FF]", name_ar):
             item["name_ar"] = name_ar
