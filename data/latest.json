@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:36:39.742953+00:00",
+  "updated_at": "2026-12-01T04:16:17.395530+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -193,10 +193,10 @@
       "eps_growth": 85.0,
       "eps_growth_basis": "last 12 months",
       "peg": 0.07,
-      "target": 733.0,
-      "target_lo": 470.0,
-      "target_hi": 996.0,
-      "target_n": 2,
+      "target": 994.67,
+      "target_lo": 900.0,
+      "target_hi": 1088.0,
+      "target_n": 3,
       "ni_fy": 9461434713,
       "ni_growth": 54.7,
       "div_amt": 12.232,
@@ -743,12 +743,12 @@
       "price": 24.56,
       "cap_bn": 15.96,
       "name": "Oriental Weavers Carpet",
-      "pe": 5.35,
+      "pe": 5.15,
       "pe_src": "ttm",
-      "eps": 4.59,
-      "eps_growth": 53.6,
+      "eps": 4.764,
+      "eps_growth": 59.4,
       "eps_growth_basis": "last 12 months",
-      "peg": 0.1,
+      "peg": 0.09,
       "target": 37.17,
       "target_lo": 33.5,
       "target_hi": 40.9,
@@ -891,14 +891,12 @@
       "target_n": 4,
       "ni_fy": 1000865311,
       "ni_growth": -56.0,
-      "div_amt": 1.0,
-      "div_date": "2025-05-27",
-      "div_src": "TradingView",
-      "div_pay": "2025-10-30",
-      "div_yield": 5.44,
       "change_pct": 0.67,
       "perf_y": -0.19,
-      "name_ar": "سيدي كرير للبتروكيماويات"
+      "name_ar": "سيدي كرير للبتروكيماويات",
+      "div_date": "2025-05-27",
+      "div_amt": 0.8,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "OCPH",
@@ -1232,7 +1230,7 @@
     {
       "symbol": "GPPL",
       "price": 1.4,
-      "cap_bn": 45.33,
+      "cap_bn": 44.95,
       "name": "Golden Pyramids Plaza",
       "change_pct": 0.0,
       "perf_y": -1.41,
@@ -1581,7 +1579,7 @@
     {
       "symbol": "MOIL",
       "price": 0.677,
-      "cap_bn": 17.53,
+      "cap_bn": 17.38,
       "name": "Maridive & Oil Services SAE",
       "pe": 5.33,
       "pe_src": "ttm",
@@ -1914,19 +1912,17 @@
       "eps_growth_basis": "last fiscal year",
       "ni_fy": 130908711,
       "ni_growth": -67.3,
-      "div_amt": 0.85,
-      "div_date": "2025-05-22",
-      "div_src": "TradingView",
-      "div_pay": "2025-05-26",
-      "div_yield": 3.47,
       "change_pct": 0.16,
       "perf_y": 5.71,
-      "name_ar": "دومتي"
+      "name_ar": "دومتي",
+      "div_date": "2025-05-22",
+      "div_amt": 0.85,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "SPHT",
       "price": 1.42,
-      "cap_bn": 6.7,
+      "cap_bn": 6.64,
       "name": "El Shams Pyramids Co. for Hotels & Touristic Projects SAE",
       "change_pct": 0.0,
       "perf_y": -25.47,
@@ -2049,14 +2045,12 @@
       "eps_growth_basis": "last fiscal year",
       "ni_fy": 728595767,
       "ni_growth": -17.8,
-      "div_amt": 1.25,
-      "div_date": "2025-05-06",
-      "div_src": "TradingView",
-      "div_pay": "2025-05-08",
-      "div_yield": 3.42,
       "change_pct": 1.42,
       "perf_y": -0.97,
-      "name_ar": "ايكون"
+      "name_ar": "ايكون",
+      "div_date": "2025-05-06",
+      "div_amt": 1.25,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "SPIN",
@@ -2109,7 +2103,7 @@
     {
       "symbol": "SAIB",
       "price": 2.53,
-      "cap_bn": 4.69,
+      "cap_bn": 4.66,
       "name": "Societe Arabe Internationale de Banque",
       "pe": 5.28,
       "pe_src": "ttm",
@@ -2414,7 +2408,7 @@
     {
       "symbol": "CFGH",
       "price": 0.106,
-      "cap_bn": 2.82,
+      "cap_bn": 2.8,
       "name": "Concrete Fashion Group for Commercial and Industrial Investments S.A.E",
       "pe": 0.08,
       "pe_src": "eps_fy",
@@ -2533,7 +2527,7 @@
     {
       "symbol": "NAHO",
       "price": 0.122,
-      "cap_bn": 2.43,
+      "cap_bn": 2.41,
       "name": "Naeem Holding Co.",
       "change_pct": -1.61,
       "perf_y": 4.27,
@@ -2744,7 +2738,7 @@
     {
       "symbol": "NDRL",
       "price": 4.69,
-      "cap_bn": 1.58,
+      "cap_bn": 1.56,
       "name": "National Drilling Co.",
       "change_pct": 0.0,
       "perf_y": 0.0,
@@ -3401,14 +3395,12 @@
       "price": 5.65,
       "cap_bn": 0.55,
       "name": "Egyptian Arabian Company for Securities Brokerage EAC",
-      "div_amt": 0.05,
-      "div_date": "2025-05-11",
-      "div_src": "TradingView",
-      "div_pay": "2025-05-13",
-      "div_yield": 0.82,
       "change_pct": 0.71,
       "perf_y": 62.07,
-      "name_ar": "ثمار"
+      "name_ar": "ثمار",
+      "div_date": "2025-05-11",
+      "div_amt": 0.045,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "SEIG",
@@ -3558,7 +3550,7 @@
     {
       "symbol": "TRTO",
       "price": 0.059,
-      "cap_bn": 0.34,
+      "cap_bn": 0.33,
       "name": "TransOceans Tours",
       "pe": 31.05,
       "pe_src": "ttm",
