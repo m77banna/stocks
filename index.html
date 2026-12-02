@@ -167,8 +167,8 @@ const COLS = [
   {k:'rn',l:'#',t:'none',w:'2.5%'},{k:'symbol',l:'Symbol',t:'str',w:'5%'},{k:'name',l:'Name',t:'str',w:'11%'},{k:'namear',l:'Arabic name',t:'str',w:'11%'},
   {k:'cap',l:'Market cap',t:'num',w:'6%'},
   {k:'price',l:'Price',t:'num',w:'5%'},{k:'chgabs',l:'Change',t:'num',w:'5.5%'},{k:'chg',l:'Change %',t:'num',w:'6%'},{k:'perfy',l:'1 Year %',t:'num',w:'6%'},
-  {k:'pe',l:'PE',t:'num',w:'3.5%'},{k:'peg',l:'PEG',t:'num',w:'4%'},{k:'eps',l:'EPS',t:'num',w:'4%'},
   {k:'target',l:'Target',t:'num',w:'5.5%'},{k:'upside',l:'Upside',t:'num',w:'6%'},
+  {k:'pe',l:'PE',t:'num',w:'3.5%'},{k:'peg',l:'PEG',t:'num',w:'4%'},{k:'eps',l:'EPS',t:'num',w:'4%'},
   {k:'ni',l:'Annual profit',t:'num',w:'6%'},
   {k:'divd',l:'Last dividend',t:'num',w:'7%'},{k:'diva',l:'Dividend',t:'num',w:'4.5%'},{k:'divp',l:'Dividend %',t:'num',w:'5.5%'},{k:'del',l:'',t:'none',w:'4%'}
 ];
@@ -222,10 +222,10 @@ function render(){
       <td class="n">${fmt(r.price)}</td>
       ${chgCells(r)}
       ${perfCell(r)}
+      ${targetCells(r)}
       ${peCell(r)}
       ${pegCell(r)}
       ${epsCell(r)}
-      ${targetCells(r)}
       ${profitCell(r)}
       ${divCells(r)}
       <td class="act">${pendingDel===r.id?`<button class="del" data-del="${r.id}" style="font-weight:700;white-space:nowrap">Delete?</button>`:`<button class="del" data-del="${r.id}">✕</button>`}</td></tr>`;
