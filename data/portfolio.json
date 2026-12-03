@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T21:23:50.979Z",
+  "saved_at": "2026-12-03T21:25:31.724Z",
   "lists": [
     {
       "id": "my",
@@ -2012,107 +2012,6 @@
           "id": "s438",
           "symbol": "ARCC",
           "shares": 0.37934118348487106
-        }
-      ]
-    },
-    {
-      "id": "lmx23s6ig",
-      "name": "Invest",
-      "stocks": [
-        {
-          "id": "s419",
-          "symbol": "ETEL",
-          "shares": 1.7301866585067318
-        },
-        {
-          "id": "s420",
-          "symbol": "SWDY",
-          "shares": 2.2006034482758623
-        },
-        {
-          "id": "s421",
-          "symbol": "ORAS",
-          "shares": 0.12266937669376694
-        },
-        {
-          "id": "s422",
-          "symbol": "TMGH",
-          "shares": 2.015885714285714
-        },
-        {
-          "id": "s423",
-          "symbol": "EGAL",
-          "shares": 0.4145897271592864
-        },
-        {
-          "id": "s424",
-          "symbol": "ABUK",
-          "shares": 1.2903506230078239
-        },
-        {
-          "id": "s425",
-          "symbol": "MFPC",
-          "shares": 3.0168612191958495
-        },
-        {
-          "id": "s426",
-          "symbol": "VLMRA",
-          "shares": 1.1830985915492958
-        },
-        {
-          "id": "s427",
-          "symbol": "AXPH",
-          "shares": 0.005
-        },
-        {
-          "id": "s428",
-          "symbol": "RAYA",
-          "shares": 4.236363636363636
-        },
-        {
-          "id": "s429",
-          "symbol": "MASR",
-          "shares": 2.1865443425076454
-        },
-        {
-          "id": "s430",
-          "symbol": "POUL",
-          "shares": 1.8121387283236994
-        },
-        {
-          "id": "s431",
-          "symbol": "ALCN",
-          "shares": 3.002217997465146
-        },
-        {
-          "id": "s432",
-          "symbol": "ARCC",
-          "shares": 0.37934118348487106
-        },
-        {
-          "id": "s433",
-          "symbol": "FAIT",
-          "shares": 0.6989495798319328
-        },
-        {
-          "id": "s434",
-          "symbol": "EFID",
-          "shares": 2.1833333333333336
-        },
-        {
-          "id": "s435",
-          "symbol": "ORWE",
-          "shares": 0.6765566234851651
-        },
-        {
-          "id": "s436",
-          "symbol": "EFIH",
-          "shares": 3.452083333333333
-        },
-        {
-          "id": "s437",
-          "symbol": "CPCI",
-          "shares": 0.014953512874068872
         }
       ]
     },
