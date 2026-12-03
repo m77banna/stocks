@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T17:47:30.294Z",
+  "saved_at": "2026-12-03T17:47:34.861Z",
   "lists": [
     {
       "id": "my",
@@ -2299,7 +2299,13 @@
     {
       "id": "lmx7ukslg",
       "name": "Tech",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s469",
+          "symbol": "ETEL",
+          "shares": 1.7301866585067318
+        }
+      ]
     }
   ]
 }
