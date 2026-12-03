@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T17:35:56.164Z",
+  "saved_at": "2026-12-03T17:36:05.076Z",
   "lists": [
     {
       "id": "my",
@@ -2273,7 +2273,13 @@
     {
       "id": "lmx7u5wzt",
       "name": "Banking",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s465",
+          "symbol": "SAUD",
+          "shares": 0.7461187214611873
+        }
+      ]
     }
   ]
 }
