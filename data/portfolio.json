@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T17:52:55.863Z",
+  "saved_at": "2026-12-03T17:53:00.375Z",
   "lists": [
     {
       "id": "my",
@@ -2413,7 +2413,13 @@
     {
       "id": "lmx7urrsy",
       "name": "Services",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s487",
+          "symbol": "ALCN",
+          "shares": 3.002217997465146
+        }
+      ]
     }
   ]
 }
