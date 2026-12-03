@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T21:14:19.664Z",
+  "saved_at": "2026-12-03T21:14:28.052Z",
   "lists": [
     {
       "id": "my",
@@ -2628,7 +2628,13 @@
     {
       "id": "lmx81yrq1",
       "name": "Textile",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s537",
+          "symbol": "ORWE",
+          "shares": 0.6765566234851651
+        }
+      ]
     }
   ]
 }
