@@ -1,0 +1,2894 @@
+{
+ "ran_at": "2026-12-03T19:08:48.600746+00:00",
+ "stocks": {
+  "ETEL": {
+   "divs": [
+    {
+     "date": "2025-04-22",
+     "amount": 1.5
+    },
+    {
+     "date": "2026-04-28",
+     "amount": 1.5
+    }
+   ],
+   "splits": [],
+   "last_close": 132.49
+  },
+  "SWDY": {
+   "divs": [
+    {
+     "date": "2025-05-13",
+     "amount": 1.0
+    },
+    {
+     "date": "2026-06-02",
+     "amount": 1.85
+    }
+   ],
+   "splits": [],
+   "last_close": 119.32
+  },
+  "TMGH": {
+   "divs": [
+    {
+     "date": "2025-05-27",
+     "amount": 0.25
+    },
+    {
+     "date": "2026-05-19",
+     "amount": 0.3
+    }
+   ],
+   "splits": [],
+   "last_close": 85.6
+  },
+  "EGAL": {
+   "divs": [
+    {
+     "date": "2024-11-19",
+     "amount": 7.0
+    },
+    {
+     "date": "2025-10-14",
+     "amount": 8.0
+    },
+    {
+     "date": "2026-11-17",
+     "amount": 16.0
+    }
+   ],
+   "splits": [],
+   "last_close": 298.01
+  },
+  "MFPC": {
+   "divs": [
+    {
+     "date": "2025-05-05",
+     "amount": 2.5372
+    },
+    {
+     "date": "2026-05-04",
+     "amount": 3.9386
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-07-24",
+     "ratio": 1.379455
+    }
+   ],
+   "last_close": 40.55
+  },
+  "ABUK": {
+   "divs": [
+    {
+     "date": "2024-10-22",
+     "amount": 7.5
+    },
+    {
+     "date": "2025-10-22",
+     "amount": 6.0
+    },
+    {
+     "date": "2026-04-20",
+     "amount": 2.3
+    }
+   ],
+   "splits": [],
+   "last_close": 70.58
+  },
+  "ALCN": {
+   "divs": [
+    {
+     "date": "2024-11-26",
+     "amount": 0.1805
+    },
+    {
+     "date": "2025-11-11",
+     "amount": 0.1805
+    },
+    {
+     "date": "2026-05-12",
+     "amount": 0.9911
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-09-17",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 31.8
+  },
+  "ORAS": {
+   "divs": [
+    {
+     "date": "2025-01-13",
+     "amount": 11.8294
+    },
+    {
+     "date": "2025-08-07",
+     "amount": 13.4425
+    }
+   ],
+   "splits": [],
+   "last_close": 71.05
+  },
+  "ORHD": {
+   "divs": [
+    {
+     "date": "2025-09-23",
+     "amount": 0.1189
+    }
+   ],
+   "splits": [
+    {
+     "date": "2026-10-07",
+     "ratio": 3.228851
+    }
+   ],
+   "last_close": 11.14
+  },
+  "VLMRA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "JUFO": {
+   "divs": [
+    {
+     "date": "2025-09-08",
+     "amount": 0.192
+    },
+    {
+     "date": "2026-05-12",
+     "amount": 0.32
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-11-06",
+     "ratio": 1.25
+    },
+    {
+     "date": "2026-08-06",
+     "ratio": 1.25
+    }
+   ],
+   "last_close": 21.83
+  },
+  "RAYA": {
+   "divs": [
+    {
+     "date": "2025-07-07",
+     "amount": 0.04
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-07-01",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 6.53
+  },
+  "AMOC": {
+   "divs": [
+    {
+     "date": "2024-10-10",
+     "amount": 0.75
+    },
+    {
+     "date": "2025-10-13",
+     "amount": 0.8
+    },
+    {
+     "date": "2026-04-20",
+     "amount": 0.4
+    }
+   ],
+   "splits": [],
+   "last_close": 12.25
+  },
+  "MASR": {
+   "divs": [
+    {
+     "date": "2025-05-27",
+     "amount": 0.24
+    },
+    {
+     "date": "2026-05-20",
+     "amount": 0.15
+    }
+   ],
+   "splits": [
+    {
+     "date": "2026-03-04",
+     "ratio": 1.041667
+    }
+   ],
+   "last_close": 6.7
+  },
+  "TALM": {
+   "divs": [],
+   "splits": [],
+   "last_close": 20.28
+  },
+  "NIPH": {
+   "divs": [
+    {
+     "date": "2024-11-19",
+     "amount": 2.4695
+    },
+    {
+     "date": "2025-10-29",
+     "amount": 2.0
+    },
+    {
+     "date": "2026-11-25",
+     "amount": 0.5
+    }
+   ],
+   "splits": [],
+   "last_close": 267.51
+  },
+  "KORA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ISPH": {
+   "divs": [
+    {
+     "date": "2025-10-13",
+     "amount": 0.16
+    },
+    {
+     "date": "2026-04-27",
+     "amount": 0.13
+    },
+    {
+     "date": "2026-10-12",
+     "amount": 0.13
+    }
+   ],
+   "splits": [],
+   "last_close": 10.26
+  },
+  "AMES": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-05-09",
+     "ratio": 8.0
+    }
+   ],
+   "last_close": 38.0
+  },
+  "OLFI": {
+   "divs": [
+    {
+     "date": "2025-03-25",
+     "amount": 2.0
+    },
+    {
+     "date": "2026-03-24",
+     "amount": 1.75
+    }
+   ],
+   "splits": [],
+   "last_close": 20.28
+  },
+  "MPCI": {
+   "divs": [
+    {
+     "date": "2024-11-13",
+     "amount": 4.0
+    },
+    {
+     "date": "2025-10-27",
+     "amount": 13.187
+    },
+    {
+     "date": "2026-11-26",
+     "amount": 17.5
+    }
+   ],
+   "splits": [],
+   "last_close": 321.1
+  },
+  "AXPH": {
+   "divs": [
+    {
+     "date": "2024-11-18",
+     "amount": 30.0
+    },
+    {
+     "date": "2025-11-04",
+     "amount": 62.95
+    },
+    {
+     "date": "2026-11-24",
+     "amount": 80.0
+    }
+   ],
+   "splits": [],
+   "last_close": 1309.16
+  },
+  "LUTS": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-07-22",
+     "ratio": 1.875
+    },
+    {
+     "date": "2026-07-27",
+     "ratio": 1.2666666666666666
+    }
+   ],
+   "last_close": 0.62
+  },
+  "DTPP": {
+   "divs": [
+    {
+     "date": "2025-04-17",
+     "amount": 2.25
+    },
+    {
+     "date": "2026-05-05",
+     "amount": 2.5
+    }
+   ],
+   "splits": [
+    {
+     "date": "2026-10-22",
+     "ratio": 4.0
+    }
+   ],
+   "last_close": 58.0
+  },
+  "MBSC": {
+   "divs": [
+    {
+     "date": "2025-07-16",
+     "amount": 6.0
+    },
+    {
+     "date": "2026-06-16",
+     "amount": 20.0
+    }
+   ],
+   "splits": [],
+   "last_close": 340.1
+  },
+  "FAIT": {
+   "divs": [
+    {
+     "date": "2025-03-16",
+     "amount": 2.9051
+    },
+    {
+     "date": "2026-04-14",
+     "amount": 1.9068
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-09-18",
+     "ratio": 1.05
+    }
+   ],
+   "last_close": 48.42
+  },
+  "EGAS": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 0.5
+    },
+    {
+     "date": "2026-05-04",
+     "amount": 0.5
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-05-16",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 50.54
+  },
+  "MCQE": {
+   "divs": [
+    {
+     "date": "2024-09-26",
+     "amount": 0.5
+    },
+    {
+     "date": "2025-06-24",
+     "amount": 1.0
+    },
+    {
+     "date": "2026-04-23",
+     "amount": 10.0
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-10-26",
+     "ratio": 1.333333
+    }
+   ],
+   "last_close": 178.6
+  },
+  "POUL": {
+   "divs": [
+    {
+     "date": "2024-10-22",
+     "amount": 0.8479
+    },
+    {
+     "date": "2026-04-27",
+     "amount": 0.33
+    },
+    {
+     "date": "2026-11-16",
+     "amount": 1.9
+    }
+   ],
+   "splits": [],
+   "last_close": 7.01
+  },
+  "MICH": {
+   "divs": [
+    {
+     "date": "2024-11-26",
+     "amount": 4.0
+    },
+    {
+     "date": "2025-11-04",
+     "amount": 4.0
+    },
+    {
+     "date": "2026-10-14",
+     "amount": 3.25
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-07-18",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 45.49
+  },
+  "CIRA": {
+   "divs": [
+    {
+     "date": "2024-10-29",
+     "amount": 0.2574
+    },
+    {
+     "date": "2025-12-28",
+     "amount": 0.3432
+    }
+   ],
+   "splits": [],
+   "last_close": 38.7
+  },
+  "EFIH": {
+   "divs": [
+    {
+     "date": "2024-12-25",
+     "amount": 0.1316
+    },
+    {
+     "date": "2025-06-23",
+     "amount": 0.1145
+    },
+    {
+     "date": "2025-12-28",
+     "amount": 0.1742
+    },
+    {
+     "date": "2026-06-25",
+     "amount": 0.119
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-07-14",
+     "ratio": 1.25
+    },
+    {
+     "date": "2025-06-02",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 23.9
+  },
+  "INFI": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 0.1786
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-02-08",
+     "ratio": 1.1
+    },
+    {
+     "date": "2025-02-20",
+     "ratio": 1.15
+    },
+    {
+     "date": "2026-02-18",
+     "ratio": 1.4
+    }
+   ],
+   "last_close": 132.48
+  },
+  "ARCC": {
+   "divs": [
+    {
+     "date": "2025-01-08",
+     "amount": 1.585
+    },
+    {
+     "date": "2025-12-22",
+     "amount": 2.94
+    },
+    {
+     "date": "2026-04-14",
+     "amount": 5.34
+    }
+   ],
+   "splits": [],
+   "last_close": 67.88
+  },
+  "ORWE": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 1.6
+    },
+    {
+     "date": "2026-05-18",
+     "amount": 1.5
+    }
+   ],
+   "splits": [],
+   "last_close": 24.34
+  },
+  "SCTS": {
+   "divs": [
+    {
+     "date": "2024-12-30",
+     "amount": 8.75
+    },
+    {
+     "date": "2025-07-15",
+     "amount": 11.25
+    },
+    {
+     "date": "2025-12-29",
+     "amount": 1.01
+    },
+    {
+     "date": "2026-06-25",
+     "amount": 13.0
+    }
+   ],
+   "splits": [],
+   "last_close": 534.83
+  },
+  "SAUD": {
+   "divs": [
+    {
+     "date": "2025-04-14",
+     "amount": 0.85
+    },
+    {
+     "date": "2026-04-14",
+     "amount": 1.1
+    }
+   ],
+   "splits": [
+    {
+     "date": "2022-12-07",
+     "ratio": 2.742832
+    }
+   ],
+   "last_close": 22.47
+  },
+  "RMDA": {
+   "divs": [
+    {
+     "date": "2025-07-07",
+     "amount": 0.0804
+    },
+    {
+     "date": "2026-06-02",
+     "amount": 0.03
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-09-21",
+     "ratio": 1.522533
+    },
+    {
+     "date": "2025-12-03",
+     "ratio": 1.32363
+    }
+   ],
+   "last_close": 5.18
+  },
+  "PHAR": {
+   "divs": [
+    {
+     "date": "2025-04-22",
+     "amount": 3.0
+    },
+    {
+     "date": "2026-04-28",
+     "amount": 3.5
+    }
+   ],
+   "splits": [],
+   "last_close": 101.05
+  },
+  "GOUR": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SKPC": {
+   "divs": [
+    {
+     "date": "2025-05-27",
+     "amount": 0.8
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-02-23",
+     "ratio": 1.2
+    },
+    {
+     "date": "2024-10-10",
+     "ratio": 1.2
+    },
+    {
+     "date": "2026-01-12",
+     "ratio": 1.25
+    }
+   ],
+   "last_close": 15.19
+  },
+  "OCPH": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2022-12-07",
+     "ratio": 2.0
+    },
+    {
+     "date": "2026-08-06",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 189.38
+  },
+  "EFID": {
+   "divs": [
+    {
+     "date": "2024-11-26",
+     "amount": 0.1905
+    },
+    {
+     "date": "2025-04-28",
+     "amount": 0.381
+    },
+    {
+     "date": "2026-05-12",
+     "amount": 0.5759
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-06-10",
+     "ratio": 2.0
+    },
+    {
+     "date": "2026-09-29",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 21.89
+  },
+  "ETRS": {
+   "divs": [
+    {
+     "date": "2025-08-05",
+     "amount": 0.25
+    },
+    {
+     "date": "2026-07-29",
+     "amount": 0.35
+    }
+   ],
+   "splits": [],
+   "last_close": 10.86
+  },
+  "CPCI": {
+   "divs": [
+    {
+     "date": "2024-12-24",
+     "amount": 12.83
+    },
+    {
+     "date": "2025-11-12",
+     "amount": 16.74
+    },
+    {
+     "date": "2026-11-18",
+     "amount": 22.0
+    }
+   ],
+   "splits": [],
+   "last_close": 541.75
+  },
+  "CSAG": {
+   "divs": [
+    {
+     "date": "2024-12-01",
+     "amount": 2.0515
+    },
+    {
+     "date": "2025-12-18",
+     "amount": 2.8995
+    },
+    {
+     "date": "2026-12-02",
+     "amount": 3.1644
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-02-14",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 36.3
+  },
+  "ACGC": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2026-08-20",
+     "ratio": 1.08
+    }
+   ],
+   "last_close": 13.55
+  },
+  "HELI": {
+   "divs": [
+    {
+     "date": "2025-06-02",
+     "amount": 0.4464
+    },
+    {
+     "date": "2026-05-18",
+     "amount": 0.446
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-09-25",
+     "ratio": 3.0
+    }
+   ],
+   "last_close": 6.6
+  },
+  "COMI": {
+   "divs": [
+    {
+     "date": "2025-04-08",
+     "amount": 2.2727
+    },
+    {
+     "date": "2026-04-07",
+     "amount": 6.0
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-12-17",
+     "ratio": 1.1
+    }
+   ],
+   "last_close": 125.9
+  },
+  "QNBE": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "HDBK": {
+   "divs": [
+    {
+     "date": "2025-04-13",
+     "amount": 2.5
+    },
+    {
+     "date": "2026-04-07",
+     "amount": 4.0
+    }
+   ],
+   "splits": [
+    {
+     "date": "2022-10-27",
+     "ratio": 3.5
+    },
+    {
+     "date": "2026-07-08",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 100.28
+  },
+  "EAST": {
+   "divs": [
+    {
+     "date": "2024-10-17",
+     "amount": 2.7
+    },
+    {
+     "date": "2025-12-07",
+     "amount": 2.85
+    },
+    {
+     "date": "2026-05-21",
+     "amount": 1.45
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-06-06",
+     "ratio": 1.345291
+    }
+   ],
+   "last_close": 33.5
+  },
+  "BQDC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ADIB": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-07-14",
+     "ratio": 1.2
+    },
+    {
+     "date": "2025-06-10",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 47.8
+  },
+  "EMFD": {
+   "divs": [],
+   "splits": [],
+   "last_close": 12.8
+  },
+  "FWRY": {
+   "divs": [],
+   "splits": [],
+   "last_close": 17.86
+  },
+  "CANA": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-02-27",
+     "ratio": 1.23953
+    },
+    {
+     "date": "2023-10-12",
+     "ratio": 1.277778
+    },
+    {
+     "date": "2024-02-14",
+     "ratio": 1.086957
+    },
+    {
+     "date": "2025-01-15",
+     "ratio": 1.3
+    },
+    {
+     "date": "2026-11-12",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 33.0
+  },
+  "GPPL": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.4
+  },
+  "HRHO": {
+   "divs": [
+    {
+     "date": "2026-06-25",
+     "amount": 0.278
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-07-31",
+     "ratio": 1.25
+    }
+   ],
+   "last_close": 26.55
+  },
+  "PHDC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 11.36
+  },
+  "BIOC": {
+   "divs": [
+    {
+     "date": "2026-01-12",
+     "amount": 1.0
+    },
+    {
+     "date": "2026-11-24",
+     "amount": 0.75
+    }
+   ],
+   "splits": [],
+   "last_close": 369.0
+  },
+  "OCDI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 25.98
+  },
+  "CIEB": {
+   "divs": [
+    {
+     "date": "2025-04-15",
+     "amount": 3.2
+    },
+    {
+     "date": "2026-04-20",
+     "amount": 3.3233
+    }
+   ],
+   "splits": [],
+   "last_close": 23.78
+  },
+  "EXPA": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-03-20",
+     "ratio": 1.062075
+    },
+    {
+     "date": "2024-02-29",
+     "ratio": 1.127276
+    },
+    {
+     "date": "2024-08-22",
+     "ratio": 1.33
+    },
+    {
+     "date": "2025-09-18",
+     "ratio": 1.3741998
+    },
+    {
+     "date": "2026-10-07",
+     "ratio": 1.323529
+    }
+   ],
+   "last_close": 13.9
+  },
+  "FERC": {
+   "divs": [
+    {
+     "date": "2025-10-14",
+     "amount": 6.0423
+    },
+    {
+     "date": "2026-11-10",
+     "amount": 1.25
+    }
+   ],
+   "splits": [],
+   "last_close": 65.27
+  },
+  "SCEM": {
+   "divs": [],
+   "splits": [],
+   "last_close": 96.23
+  },
+  "IRAX": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "GBCO": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 0.35
+    },
+    {
+     "date": "2026-04-27",
+     "amount": 0.35
+    }
+   ],
+   "splits": [],
+   "last_close": 22.34
+  },
+  "IRON": {
+   "divs": [],
+   "splits": [],
+   "last_close": 25.26
+  },
+  "BTFH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.18
+  },
+  "CLHO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 14.21
+  },
+  "EGCH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 10.56
+  },
+  "VALU": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "UBEE": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "TAQA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "CCAP": {
+   "divs": [],
+   "splits": [],
+   "last_close": 5.81
+  },
+  "MOIL": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.685
+  },
+  "EFIC": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 10.915
+    },
+    {
+     "date": "2026-04-28",
+     "amount": 2.0
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-08-07",
+     "ratio": 1.374255
+    }
+   ],
+   "last_close": 158.5
+  },
+  "MTIE": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-08-24",
+     "ratio": 1.25
+    },
+    {
+     "date": "2024-08-01",
+     "ratio": 1.25
+    },
+    {
+     "date": "2025-09-18",
+     "ratio": 1.25
+    },
+    {
+     "date": "2026-08-13",
+     "ratio": 1.2
+    }
+   ],
+   "last_close": 6.7
+  },
+  "EGTS": {
+   "divs": [],
+   "splits": [],
+   "last_close": 13.27
+  },
+  "MHOT": {
+   "divs": [
+    {
+     "date": "2024-10-08",
+     "amount": 0.6
+    },
+    {
+     "date": "2025-09-29",
+     "amount": 0.75
+    },
+    {
+     "date": "2026-10-13",
+     "amount": 1.2
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-12-21",
+     "ratio": 2.0
+    },
+    {
+     "date": "2024-08-13",
+     "ratio": 5.0
+    },
+    {
+     "date": "2026-07-08",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 16.01
+  },
+  "BINV": {
+   "divs": [
+    {
+     "date": "2025-06-22",
+     "amount": 1.3513
+    },
+    {
+     "date": "2026-07-21",
+     "amount": 1.6407
+    }
+   ],
+   "splits": [],
+   "last_close": 52.54
+  },
+  "ATQA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 9.72
+  },
+  "CPME": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "CICH": {
+   "divs": [
+    {
+     "date": "2025-05-27",
+     "amount": 0.7
+    },
+    {
+     "date": "2026-09-22",
+     "amount": 0.57
+    }
+   ],
+   "splits": [],
+   "last_close": 10.17
+  },
+  "GTHE": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "MIPH": {
+   "divs": [
+    {
+     "date": "2025-08-13",
+     "amount": 2.5
+    },
+    {
+     "date": "2026-08-12",
+     "amount": 2.5
+    }
+   ],
+   "splits": [],
+   "last_close": 783.19
+  },
+  "OIH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.59
+  },
+  "PHTV": {
+   "divs": [
+    {
+     "date": "2026-05-11",
+     "amount": 4.0
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-10-31",
+     "ratio": 1.3
+    }
+   ],
+   "last_close": 335.0
+  },
+  "MOIN": {
+   "divs": [
+    {
+     "date": "2025-01-16",
+     "amount": 0.2115
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-10-08",
+     "ratio": 1.276596
+    },
+    {
+     "date": "2024-05-09",
+     "ratio": 1.166667
+    },
+    {
+     "date": "2025-05-05",
+     "ratio": 1.428571
+    },
+    {
+     "date": "2026-01-12",
+     "ratio": 1.3
+    }
+   ],
+   "last_close": 32.35
+  },
+  "SVCE": {
+   "divs": [],
+   "splits": [],
+   "last_close": 8.9
+  },
+  "IFAP": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-07-06",
+     "ratio": 1.1
+    },
+    {
+     "date": "2023-12-21",
+     "ratio": 1.73
+    },
+    {
+     "date": "2025-02-27",
+     "ratio": 2.375
+    }
+   ],
+   "last_close": 15.9
+  },
+  "AMIA": {
+   "divs": [
+    {
+     "date": "2025-05-06",
+     "amount": 0.14
+    },
+    {
+     "date": "2026-04-08",
+     "amount": 0.1
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-06-01",
+     "ratio": 1.277778
+    },
+    {
+     "date": "2024-05-30",
+     "ratio": 1.109936
+    }
+   ],
+   "last_close": 15.84
+  },
+  "BONY": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SUGR": {
+   "divs": [
+    {
+     "date": "2024-12-24",
+     "amount": 5.0
+    },
+    {
+     "date": "2026-10-27",
+     "amount": 3.5
+    }
+   ],
+   "splits": [],
+   "last_close": 49.85
+  },
+  "MPRC": {
+   "divs": [
+    {
+     "date": "2025-07-29",
+     "amount": 0.5
+    }
+   ],
+   "splits": [],
+   "last_close": 38.68
+  },
+  "DOMT": {
+   "divs": [
+    {
+     "date": "2025-05-22",
+     "amount": 0.85
+    }
+   ],
+   "splits": [],
+   "last_close": 24.48
+  },
+  "SPHT": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.42
+  },
+  "SUCE": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ZMID": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 0.2
+    },
+    {
+     "date": "2026-04-28",
+     "amount": 0.25
+    }
+   ],
+   "splits": [
+    {
+     "date": "2024-12-19",
+     "ratio": 1.893939
+    }
+   ],
+   "last_close": 6.9
+  },
+  "ISMQ": {
+   "divs": [
+    {
+     "date": "2024-11-19",
+     "amount": 0.1
+    },
+    {
+     "date": "2025-10-14",
+     "amount": 0.42
+    },
+    {
+     "date": "2026-11-17",
+     "amount": 0.35
+    }
+   ],
+   "splits": [],
+   "last_close": 7.02
+  },
+  "PRDC": {
+   "divs": [
+    {
+     "date": "2026-11-26",
+     "amount": 0.1
+    }
+   ],
+   "splits": [],
+   "last_close": 6.67
+  },
+  "ARAB": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-08-09",
+     "ratio": 1.1
+    },
+    {
+     "date": "2024-05-14",
+     "ratio": 6.0
+    }
+   ],
+   "last_close": 0.275
+  },
+  "NBKE": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "AJWA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 318.5
+  },
+  "ENGC": {
+   "divs": [
+    {
+     "date": "2025-05-06",
+     "amount": 1.25
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-09-21",
+     "ratio": 1.2
+    }
+   ],
+   "last_close": 37.5
+  },
+  "SPIN": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-07-31",
+     "ratio": 1.125
+    }
+   ],
+   "last_close": 15.5
+  },
+  "ELEC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.6
+  },
+  "ALEX": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ACAP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SAIB": {
+   "divs": [
+    {
+     "date": "2025-04-15",
+     "amount": 0.5184
+    },
+    {
+     "date": "2026-04-14",
+     "amount": 0.3
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-11-22",
+     "ratio": 2.101746
+    }
+   ],
+   "last_close": 2.53
+  },
+  "CNFN": {
+   "divs": [],
+   "splits": [],
+   "last_close": 4.11
+  },
+  "SDTI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 91.53
+  },
+  "MCRO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.27
+  },
+  "NINH": {
+   "divs": [
+    {
+     "date": "2025-04-28",
+     "amount": 0.0733
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-06-12",
+     "ratio": 1.333333
+    },
+    {
+     "date": "2024-05-16",
+     "ratio": 1.251556
+    },
+    {
+     "date": "2025-05-22",
+     "ratio": 1.1
+    },
+    {
+     "date": "2026-05-14",
+     "ratio": 1.239669
+    }
+   ],
+   "last_close": 14.98
+  },
+  "AFMC": {
+   "divs": [
+    {
+     "date": "2024-11-05",
+     "amount": 0.75
+    },
+    {
+     "date": "2025-11-10",
+     "amount": 0.75
+    },
+    {
+     "date": "2026-11-22",
+     "amount": 0.6
+    }
+   ],
+   "splits": [],
+   "last_close": 134.31
+  },
+  "KABO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 7.85
+  },
+  "GSSC": {
+   "divs": [
+    {
+     "date": "2024-12-17",
+     "amount": 4.0
+    },
+    {
+     "date": "2025-12-17",
+     "amount": 4.25
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-06-12",
+     "ratio": 1.25
+    },
+    {
+     "date": "2023-11-30",
+     "ratio": 1.4
+    }
+   ],
+   "last_close": 233.76
+  },
+  "DSCW": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-11-06",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 1.49
+  },
+  "WCDF": {
+   "divs": [
+    {
+     "date": "2024-10-22",
+     "amount": 27.0
+    },
+    {
+     "date": "2025-10-27",
+     "amount": 27.0
+    },
+    {
+     "date": "2026-10-13",
+     "amount": 38.0
+    }
+   ],
+   "splits": [],
+   "last_close": 503.18
+  },
+  "UNIT": {
+   "divs": [
+    {
+     "date": "2026-05-12",
+     "amount": 0.125
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-06-19",
+     "ratio": 0.974314
+    }
+   ],
+   "last_close": 16.62
+  },
+  "LCSW": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-01-11",
+     "ratio": 1.0416666666666667
+    }
+   ],
+   "last_close": 39.49
+  },
+  "UEFM": {
+   "divs": [
+    {
+     "date": "2024-12-05",
+     "amount": 20.0
+    },
+    {
+     "date": "2025-12-09",
+     "amount": 20.0
+    }
+   ],
+   "splits": [],
+   "last_close": 473.17
+  },
+  "ICFC": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-08-14",
+     "ratio": 3.0
+    },
+    {
+     "date": "2025-10-02",
+     "ratio": 1.73
+    }
+   ],
+   "last_close": 27.0
+  },
+  "MFSC": {
+   "divs": [
+    {
+     "date": "2024-10-15",
+     "amount": 2.8702
+    },
+    {
+     "date": "2025-09-28",
+     "amount": 3.335
+    },
+    {
+     "date": "2026-10-01",
+     "amount": 2.8952
+    }
+   ],
+   "splits": [],
+   "last_close": 34.67
+  },
+  "AMER": {
+   "divs": [],
+   "splits": [],
+   "last_close": 4.07
+  },
+  "OFH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.744
+  },
+  "KZPC": {
+   "divs": [
+    {
+     "date": "2025-09-28",
+     "amount": 0.375
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-01-24",
+     "ratio": 10.0
+    },
+    {
+     "date": "2025-07-24",
+     "ratio": 1.333333
+    },
+    {
+     "date": "2026-06-25",
+     "ratio": 1.2
+    }
+   ],
+   "last_close": 10.9
+  },
+  "AIFI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.61
+  },
+  "ADCI": {
+   "divs": [
+    {
+     "date": "2024-10-28",
+     "amount": 4.175
+    },
+    {
+     "date": "2025-10-28",
+     "amount": 8.333
+    },
+    {
+     "date": "2026-11-25",
+     "amount": 10.0
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-07-10",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 239.31
+  },
+  "CFGH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.107
+  },
+  "GDWA": {
+   "divs": [
+    {
+     "date": "2026-11-03",
+     "amount": 0.02
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-10-14",
+     "ratio": 5.0
+    }
+   ],
+   "last_close": 0.546
+  },
+  "NCGC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ELKA": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2026-02-04",
+     "ratio": 1.75
+    }
+   ],
+   "last_close": 1.48
+  },
+  "ZEOT": {
+   "divs": [
+    {
+     "date": "2025-04-07",
+     "amount": 0.05
+    },
+    {
+     "date": "2026-11-04",
+     "amount": 0.13
+    }
+   ],
+   "splits": [],
+   "last_close": 13.1
+  },
+  "GPIM": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ACAMD": {
+   "divs": [
+    {
+     "date": "2026-08-10",
+     "amount": 0.1
+    }
+   ],
+   "splits": [],
+   "last_close": 1.97
+  },
+  "ACTF": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "NAHO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.124
+  },
+  "ASCM": {
+   "divs": [],
+   "splits": [],
+   "last_close": 53.8
+  },
+  "ELSH": {
+   "divs": [
+    {
+     "date": "2025-07-02",
+     "amount": 0.05
+    },
+    {
+     "date": "2025-12-24",
+     "amount": 0.05
+    },
+    {
+     "date": "2026-06-25",
+     "amount": 0.05
+    }
+   ],
+   "splits": [],
+   "last_close": 11.07
+  },
+  "EDFM": {
+   "divs": [
+    {
+     "date": "2024-12-12",
+     "amount": 22.0
+    },
+    {
+     "date": "2025-11-05",
+     "amount": 23.0
+    },
+    {
+     "date": "2026-11-01",
+     "amount": 25.0
+    }
+   ],
+   "splits": [],
+   "last_close": 358.11
+  },
+  "ATLC": {
+   "divs": [
+    {
+     "date": "2025-04-16",
+     "amount": 0.47
+    },
+    {
+     "date": "2026-04-09",
+     "amount": 0.3465
+    }
+   ],
+   "splits": [],
+   "last_close": 5.25
+  },
+  "SMFR": {
+   "divs": [
+    {
+     "date": "2024-10-02",
+     "amount": 6.3115
+    },
+    {
+     "date": "2026-04-28",
+     "amount": 3.8345
+    }
+   ],
+   "splits": [],
+   "last_close": 221.08
+  },
+  "DAPH": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-10-05",
+     "ratio": 1.1
+    }
+   ],
+   "last_close": 90.44
+  },
+  "MPCO": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-09-05",
+     "ratio": 1.282783
+    },
+    {
+     "date": "2025-11-06",
+     "ratio": 1.52381
+    }
+   ],
+   "last_close": 1.95
+  },
+  "SNFC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 11.28
+  },
+  "GTWL": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "CEFM": {
+   "divs": [
+    {
+     "date": "2024-10-23",
+     "amount": 4.5
+    },
+    {
+     "date": "2025-11-04",
+     "amount": 5.0
+    },
+    {
+     "date": "2026-10-29",
+     "amount": 5.0
+    }
+   ],
+   "splits": [],
+   "last_close": 122.78
+  },
+  "ICID": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-05-31",
+     "ratio": 5.0
+    }
+   ],
+   "last_close": 18.0
+  },
+  "MOSC": {
+   "divs": [
+    {
+     "date": "2026-01-27",
+     "amount": 0.5
+    }
+   ],
+   "splits": [],
+   "last_close": 283.63
+  },
+  "ISMA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 21.1
+  },
+  "NARE": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "MENA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 6.7
+  },
+  "NDRL": {
+   "divs": [],
+   "splits": [],
+   "last_close": 4.69
+  },
+  "CRST": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "RACC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 8.22
+  },
+  "ECAP": {
+   "divs": [],
+   "splits": [],
+   "last_close": 28.7
+  },
+  "EALR": {
+   "divs": [],
+   "splits": [],
+   "last_close": 294.08
+  },
+  "DEIN": {
+   "divs": [
+    {
+     "date": "2024-10-28",
+     "amount": 1.4545
+    },
+    {
+     "date": "2025-06-18",
+     "amount": 1.4545
+    },
+    {
+     "date": "2026-11-25",
+     "amount": 2.455
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-08-09",
+     "ratio": 1.142857
+    },
+    {
+     "date": "2025-07-06",
+     "ratio": 1.25
+    },
+    {
+     "date": "2026-07-08",
+     "ratio": 1.1
+    }
+   ],
+   "last_close": 10.35
+  },
+  "IDRE": {
+   "divs": [],
+   "splits": [],
+   "last_close": 40.49
+  },
+  "ADPC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.95
+  },
+  "AALR": {
+   "divs": [],
+   "splits": [],
+   "last_close": 228.8
+  },
+  "MILS": {
+   "divs": [
+    {
+     "date": "2024-11-03",
+     "amount": 4.0
+    },
+    {
+     "date": "2025-11-04",
+     "amount": 3.0
+    },
+    {
+     "date": "2026-11-03",
+     "amount": 2.25
+    }
+   ],
+   "splits": [],
+   "last_close": 136.39
+  },
+  "WKOL": {
+   "divs": [
+    {
+     "date": "2024-12-17",
+     "amount": 2.3333
+    },
+    {
+     "date": "2025-12-28",
+     "amount": 10.0472
+    }
+   ],
+   "splits": [
+    {
+     "date": "2026-11-04",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 170.24
+  },
+  "EHDR": {
+   "divs": [
+    {
+     "date": "2025-04-10",
+     "amount": 0.1
+    },
+    {
+     "date": "2026-04-14",
+     "amount": 0.1
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-10-30",
+     "ratio": 0.2
+    }
+   ],
+   "last_close": 2.12
+  },
+  "MAAL": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-02-01",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 6.19
+  },
+  "NCCW": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-06-26",
+     "ratio": 5.0
+    },
+    {
+     "date": "2024-01-04",
+     "ratio": 1.5
+    },
+    {
+     "date": "2024-08-14",
+     "ratio": 1.075896
+    },
+    {
+     "date": "2025-08-21",
+     "ratio": 1.301241
+    },
+    {
+     "date": "2026-08-06",
+     "ratio": 1.2
+    }
+   ],
+   "last_close": 5.35
+  },
+  "KRDI": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SCFM": {
+   "divs": [],
+   "splits": [],
+   "last_close": 213.92
+  },
+  "AIH": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ODIN": {
+   "divs": [
+    {
+     "date": "2024-10-02",
+     "amount": 0.0833
+    },
+    {
+     "date": "2026-04-20",
+     "amount": 0.075
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-05-14",
+     "ratio": 1.2
+    }
+   ],
+   "last_close": 2.11
+  },
+  "SMPP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ASPI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.335
+  },
+  "CAED": {
+   "divs": [
+    {
+     "date": "2025-02-04",
+     "amount": 1.25
+    },
+    {
+     "date": "2026-01-19",
+     "amount": 1.4
+    }
+   ],
+   "splits": [],
+   "last_close": 101.72
+  },
+  "SIPC": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2022-11-08",
+     "ratio": 5.0
+    }
+   ],
+   "last_close": 4.69
+  },
+  "GGCC": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-06-26",
+     "ratio": 0.985146
+    },
+    {
+     "date": "2026-04-01",
+     "ratio": 1.500003
+    }
+   ],
+   "last_close": 0.523
+  },
+  "CERA": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-10-23",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 1.02
+  },
+  "UEGC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.45
+  },
+  "MBEG": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-05-30",
+     "ratio": 1.799701
+    }
+   ],
+   "last_close": 5.05
+  },
+  "PACH": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "MEGM": {
+   "divs": [
+    {
+     "date": "2025-07-15",
+     "amount": 6.5
+    }
+   ],
+   "splits": [],
+   "last_close": 12.54
+  },
+  "IEEC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.75
+  },
+  "PRCL": {
+   "divs": [],
+   "splits": [],
+   "last_close": 19.19
+  },
+  "NHPS": {
+   "divs": [
+    {
+     "date": "2024-12-25",
+     "amount": 10.0
+    },
+    {
+     "date": "2025-12-25",
+     "amount": 7.5
+    },
+    {
+     "date": "2026-06-25",
+     "amount": 3.5
+    }
+   ],
+   "splits": [],
+   "last_close": 59.47
+  },
+  "OBRI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 23.08
+  },
+  "MEPA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.33
+  },
+  "COSG": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-09-09",
+     "ratio": 0.2
+    }
+   ],
+   "last_close": 1.39
+  },
+  "AFDI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 50.17
+  },
+  "ICLE": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2026-03-04",
+     "ratio": 2.601186
+    }
+   ],
+   "last_close": 15.76
+  },
+  "EBSC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.55
+  },
+  "ALUM": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-08-23",
+     "ratio": 5.0
+    },
+    {
+     "date": "2023-08-31",
+     "ratio": 1.5
+    }
+   ],
+   "last_close": 19.83
+  },
+  "RTVC": {
+   "divs": [],
+   "splits": [],
+   "last_close": 3.11
+  },
+  "RUBX": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-12-17",
+     "ratio": 1.068427
+    }
+   ],
+   "last_close": 13.42
+  },
+  "TANM": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "PRMH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.05
+  },
+  "APSW": {
+   "divs": [],
+   "splits": [],
+   "last_close": 7.41
+  },
+  "KWIN": {
+   "divs": [],
+   "splits": [],
+   "last_close": 67.23
+  },
+  "RAKT": {
+   "divs": [],
+   "splits": [],
+   "last_close": 22.47
+  },
+  "UNIP": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-09-25",
+     "ratio": 3.0
+    }
+   ],
+   "last_close": 0.323
+  },
+  "COPR": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.509
+  },
+  "TYCN": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "RREI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.7
+  },
+  "AMII": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "EASB": {
+   "divs": [
+    {
+     "date": "2024-10-09",
+     "amount": 0.09
+    },
+    {
+     "date": "2025-05-11",
+     "amount": 0.045
+    }
+   ],
+   "splits": [
+    {
+     "date": "2023-08-24",
+     "ratio": 1.1
+    },
+    {
+     "date": "2024-04-04",
+     "ratio": 1.090909
+    },
+    {
+     "date": "2026-01-12",
+     "ratio": 1.111111
+    }
+   ],
+   "last_close": 5.67
+  },
+  "SEIG": {
+   "divs": [
+    {
+     "date": "2025-03-19",
+     "amount": 2.0
+    },
+    {
+     "date": "2026-04-29",
+     "amount": 2.0
+    }
+   ],
+   "splits": [],
+   "last_close": 221.93
+  },
+  "EEII": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2026-09-03",
+     "ratio": 1.206584
+    }
+   ],
+   "last_close": 2.03
+  },
+  "SPMD": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.324
+  },
+  "ROTO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 32.33
+  },
+  "MOED": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.51
+  },
+  "DCRC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "CCRS": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-03-11",
+     "ratio": 12.0
+    }
+   ],
+   "last_close": 2.18
+  },
+  "AREH": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.19
+  },
+  "EGREF": {
+   "divs": [],
+   "splits": [],
+   "last_close": 21.79
+  },
+  "GRCA": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2026-09-10",
+     "ratio": 1.3333333333333333
+    }
+   ],
+   "last_close": 32.76
+  },
+  "EPCO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 8.34
+  },
+  "LKGP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "TRTO": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.06
+  },
+  "ELNA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 41.28
+  },
+  "GIHD": {
+   "divs": [],
+   "splits": [],
+   "last_close": 49.09
+  },
+  "UTOP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "IBCT": {
+   "divs": [],
+   "splits": [],
+   "last_close": 10.3
+  },
+  "MMAT": {
+   "divs": [],
+   "splits": [],
+   "last_close": 4.89
+  },
+  "ELWA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.11
+  },
+  "NEDA": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.46
+  },
+  "FNAR": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2023-09-14",
+     "ratio": 2.0
+    }
+   ],
+   "last_close": 9.82
+  },
+  "VERT": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "EPPK": {
+   "divs": [],
+   "splits": [],
+   "last_close": 9.78
+  },
+  "RKAZ": {
+   "divs": [],
+   "splits": [],
+   "last_close": 4.08
+  },
+  "AMPI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.3
+  },
+  "FIRE": {
+   "divs": [],
+   "splits": [],
+   "last_close": 4.43
+  },
+  "BIGP": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.208
+  },
+  "GMCI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.58
+  },
+  "MISR": {
+   "divs": [],
+   "splits": [],
+   "last_close": 5.51
+  },
+  "BIDI": {
+   "divs": [],
+   "splits": [],
+   "last_close": 2.12
+  },
+  "EOSB": {
+   "divs": [],
+   "splits": [],
+   "last_close": 1.61
+  },
+  "APPC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "RMTV": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "NBCC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "INEG": {
+   "divs": [],
+   "splits": [],
+   "last_close": 0.355
+  },
+  "DGTZ": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "TOUR": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "TWSA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "MLIC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ADRI": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "TORA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "MMHC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SINA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ACFR": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SPRK": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "PMSC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "EGWA": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "GGRN": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "NAMI": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "POCO": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SIEG": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ALXD": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ENPI": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "MITR": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "EEP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "CID": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "WATP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "GROV": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "NMIN": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "FTNS": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2024-07-18",
+     "ratio": 1.24
+    }
+   ],
+   "last_close": 0.915
+  },
+  "ELAB": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "NFCI": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "EFAC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "APPF": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "ANCC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "KNGC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "YAYT": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "DCCC": {
+   "divs": [],
+   "splits": [
+    {
+     "date": "2025-03-13",
+     "ratio": 5.5
+    }
+   ],
+   "last_close": 1.7
+  },
+  "EGOTH": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "PHGC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "OCAP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "AIDC": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "HDST": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "EITP": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "GEOS": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "HBCO": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "SNFI": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "UPMS": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  },
+  "GTEX": {
+   "divs": [],
+   "splits": [],
+   "last_close": null
+  }
+ }
+}
