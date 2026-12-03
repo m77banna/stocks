@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:07:20.121147+00:00",
+  "updated_at": "2026-12-03T21:16:45.743152+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -880,11 +880,11 @@
       "price": 14.77,
       "cap_bn": 17.23,
       "name": "Sidi Kerir Petrochemicals",
-      "pe": 16.73,
-      "pe_src": "eps_fy",
-      "eps": 0.883,
-      "eps_growth": -61.5,
-      "eps_growth_basis": "last fiscal year",
+      "pe": 19.03,
+      "pe_src": "ttm",
+      "eps": 0.776,
+      "eps_growth": -54.0,
+      "eps_growth_basis": "last 12 months",
       "target": 17.35,
       "target_lo": 17.0,
       "target_hi": 17.9,
@@ -3828,7 +3828,6 @@
     {
       "symbol": "TOUR",
       "price": 10.0,
-      "cap_bn": 0.04,
       "name": "Tourism Urbanization",
       "change_pct": 0.0,
       "perf_y": 45.99
@@ -3862,7 +3861,6 @@
     {
       "symbol": "TORA",
       "price": 59.99,
-      "cap_bn": 2.9,
       "name": "Tourah Cement Co",
       "change_pct": 5.26,
       "perf_y": -16.33
@@ -4094,7 +4092,6 @@
     {
       "symbol": "EITP",
       "price": 7.63,
-      "cap_bn": 5.5,
       "name": "Egyptian International Tourism Projects",
       "change_pct": 0.0,
       "perf_y": -15.22
@@ -4134,6 +4131,10 @@
       "name": "G-TEX for Commercial and Industrial Investments S.A.E",
       "change_pct": 0.0,
       "perf_y": 20.59
+    },
+    {
+      "symbol": "DICE",
+      "error": "no_data"
     }
   ]
 }
