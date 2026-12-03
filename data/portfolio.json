@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T17:34:28.997Z",
+  "saved_at": "2026-12-03T17:34:36.491Z",
   "lists": [
     {
       "id": "my",
@@ -2222,7 +2222,13 @@
     {
       "id": "lmx7u41qn",
       "name": "Medical",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s456",
+          "symbol": "AXPH",
+          "shares": 0.005
+        }
+      ]
     }
   ]
 }
