@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-03T17:11:15.840Z",
+  "saved_at": "2026-12-03T17:11:31.371Z",
   "lists": [
     {
       "id": "my",
@@ -2160,7 +2160,13 @@
     {
       "id": "lmx7ta6rt",
       "name": "Cement",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s446",
+          "symbol": "SCEM",
+          "shares": 0.25876288659793817
+        }
+      ]
     }
   ]
 }
