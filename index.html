@@ -142,14 +142,24 @@ function profitCell(r){
   const tip=esc('Net profit for the last fiscal year (EGP)'+(g!=null?'; '+(g>=0?'+':'')+Math.round(g)+'% vs the year before':'')+' — TradingView. Fiscal years end at different dates, so some figures may be dated.');
   return `<td class="${cls}" title="${tip}">${bigNum(r.ni)}</td>`;
 }
+function divYield(dv,price){
+  if(!dv) return {divp:null,divnote:null};
+  const age=(Date.now()-Date.parse(dv.date))/864e5, lastp=price?dv.amt/price*100:null, y=dv.yld;
+  if(y!=null && y>0){
+    const off=lastp!=null && age<=365 && (lastp>2*y || lastp<0.5*y);
+    return {divp:y, divnote: off ? `Sources disagree: TradingView says ${y.toFixed(2)}% (all payments in 12 months), while the last dividend ÷ price is ${lastp.toFixed(2)}% (one payment). A stock paying twice a year, or a split/bonus issue, can cause this — verify.` : null};
+  }
+  if(age<=365 && lastp!=null) return {divp:lastp, divnote:'TradingView has no usable yield for this stock, so this is the last dividend ÷ current price.'};
+  return {divp:null,divnote:null};
+}
 function divCells(r){
   const d=r.dv;
   if(!d) return '<td class="sub" title="No dividend record found">—</td><td class="sub">—</td><td class="sub">—</td>';
   const dt=new Date(d.date+'T00:00:00Z'), old=(Date.now()-dt.getTime())>3*365*864e5;
   const txt=dt.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'});
   const tip=esc('Ex-dividend date'+(d.pay?'; paid '+d.pay:'')+' — '+d.src);
-  const ytip=esc(d.yld!=null?'Dividend yield (TradingView)':'Last dividend ÷ current price (only when the dividend is less than 18 months old)');
-  return `<td class="${old?'sub':''}" title="${tip}">${txt}</td><td title="${tip}">${fmt(d.amt,'',2)}</td>${r.divp!=null?`<td title="${ytip}">${fmt(r.divp,'%')}</td>`:'<td class="sub" title="No recent dividend, so no yield">—</td>'}`;
+  const ytip=esc(r.divnote||'Dividend yield (TradingView)');
+  return `<td class="${old?'sub':''}" title="${tip}">${txt}</td><td title="${tip}">${fmt(d.amt,'',2)}</td>${r.divp!=null?`<td title="${ytip}">${fmt(r.divp,'%')}${r.divnote?' ⚠':''}</td>`:'<td class="sub" title="No recent dividend, so no yield">—</td>'}`;
 }
 let sortKey = 'cap', sortDir = 'desc';
 let pendingDel = null, delTimer = null;
@@ -180,7 +190,7 @@ function enrich(){
     const price = L.price!=null ? L.price : null;
     const pe = L.pe!=null ? L.pe : null, target = L.target!=null ? L.target : null;
     const dv = L.div_date ? {date:L.div_date,pay:L.div_pay,amt:L.div_amt,yld:L.div_yield,src:L.div_src||'TradingView'} : null;
-    return {...r, name:L.name||r.name||'', industry:L.sector||r.industry||'', price, cap, pe, target, eps:(L.eps!=null?L.eps:null), peg:(L.peg!=null?L.peg:null), L, chg:(L.change_pct!=null?L.change_pct:null), perfy:(L.perf_y!=null?L.perf_y:null), chgabs:(L.change_pct!=null&&price!=null?price-price/(1+L.change_pct/100):null), nameAr:(L.name_ar||arNames[r.symbol]||null), dv, divp:(dv?(dv.yld!=null?dv.yld:((Date.now()-Date.parse(dv.date))<548*864e5&&price?dv.amt/price*100:null)):null), ni:(L.ni_fy!=null?L.ni_fy:null),
+    return {...r, name:L.name||r.name||'', industry:L.sector||r.industry||'', price, cap, pe, target, eps:(L.eps!=null?L.eps:null), peg:(L.peg!=null?L.peg:null), L, chg:(L.change_pct!=null?L.change_pct:null), perfy:(L.perf_y!=null?L.perf_y:null), chgabs:(L.change_pct!=null&&price!=null?price-price/(1+L.change_pct/100):null), nameAr:(L.name_ar||arNames[r.symbol]||null), dv, ...divYield(dv,price), ni:(L.ni_fy!=null?L.ni_fy:null),
       divd: dv?Date.parse(dv.date):null, diva: dv?dv.amt:null,
       upside: (target!=null && price) ? +(((target-price)/price)*100).toFixed(2) : null,
       };
