@@ -119,11 +119,10 @@ function targetCells(r){
   return `<td class="${cls}" title="${tip}">${fmt(r.target)}</td><td class="${cls}" title="Distance from the current price to the analyst target">${pctSpan(r.upside)}</td>`;
 }
 function chgCells(r){
-  if(r.chg==null||r.price==null) return '<td class="sub" title="No daily change available">—</td><td class="sub">—</td>';
-  const abs=r.price-r.price/(1+r.chg/100), flat=Math.abs(r.chg)<0.05;
+  if(r.chg==null||r.price==null) return '<td class="sub" title="No daily change available">—</td>';
+  const flat=Math.abs(r.chg)<0.05;
   const cls=flat?'':(r.chg>0?'up':'down'), arrow=flat?'●':(r.chg>0?'▲':'▼');
-  const tip='Change versus the previous close (the last session while the market is closed) — TradingView';
-  return `<td class="${cls}" title="${tip}">${abs>=0?'+':'−'}${Math.abs(abs).toFixed(2)}</td><td class="${cls}" title="${tip}"><b>${arrow} ${Math.abs(r.chg).toFixed(2)}%</b></td>`;
+  return `<td class="${cls}" title="Change versus the previous close (the last session while the market is closed) — TradingView"><b>${arrow} ${Math.abs(r.chg).toFixed(2)}%</b></td>`;
 }
 function perfCell(r){
   const v=r.perfy; if(v==null) return '<td class="sub" title="No 1-year history available">—</td>';
@@ -174,9 +173,9 @@ function showDirty(){ document.getElementById('dirty').textContent = dirty ? '�
 window.addEventListener('beforeunload', e=>{ if(dirty){ e.preventDefault(); e.returnValue=''; } });
 
 const COLS = [
-  {k:'rn',l:'#',t:'none',w:'2.5%'},{k:'symbol',l:'Symbol',t:'str',w:'5%'},{k:'name',l:'Name',t:'str',w:'11%'},{k:'namear',l:'Arabic name',t:'str',w:'11%'},
+  {k:'rn',l:'#',t:'none',w:'2.5%'},{k:'symbol',l:'Symbol',t:'str',w:'5%'},{k:'name',l:'Name',t:'str',w:'12.5%'},{k:'namear',l:'Arabic name',t:'str',w:'12%'},
   {k:'cap',l:'Market cap',t:'num',w:'6%'},
-  {k:'price',l:'Price',t:'num',w:'5%'},{k:'chgabs',l:'Change',t:'num',w:'5.5%'},{k:'chg',l:'Change %',t:'num',w:'6%'},{k:'perfy',l:'1 Year %',t:'num',w:'6%'},
+  {k:'price',l:'Price',t:'num',w:'5%'},{k:'chg',l:'Change %',t:'num',w:'6%'},{k:'perfy',l:'1 Year %',t:'num',w:'6%'},
   {k:'target',l:'Target',t:'num',w:'5.5%'},{k:'upside',l:'Upside',t:'num',w:'6%'},
   {k:'pe',l:'PE',t:'num',w:'3.5%'},{k:'peg',l:'PEG',t:'num',w:'4%'},{k:'eps',l:'EPS',t:'num',w:'4%'},
   {k:'ni',l:'Annual profit',t:'num',w:'6%'},
