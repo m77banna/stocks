@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:16:45.743152+00:00",
+  "updated_at": "2026-12-04T06:30:09.644029+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -59,12 +59,12 @@
       "price": 87.5,
       "cap_bn": 176.39,
       "name": "Talaat Moustafa Group Holding",
-      "pe": 10.97,
-      "pe_src": "eps_ttm",
-      "eps": 7.978,
-      "eps_growth": 59.5,
-      "eps_growth_basis": "last fiscal year",
-      "peg": 0.18,
+      "pe": 11.54,
+      "pe_src": "ttm",
+      "eps": 7.581,
+      "eps_growth": 12.5,
+      "eps_growth_basis": "last 12 months",
+      "peg": 0.93,
       "target": 132.56,
       "target_lo": 130.0,
       "target_hi": 135.13,
@@ -532,10 +532,10 @@
       "price": 336.0,
       "cap_bn": 17.88,
       "name": "Misr Beni Suef Cement Co. SAE",
-      "target": 396.35,
+      "target": 375.7,
       "target_lo": 375.7,
-      "target_hi": 417.0,
-      "target_n": 2,
+      "target_hi": 375.7,
+      "target_n": 1,
       "div_amt": 20.0,
       "div_date": "2026-06-16",
       "div_src": "TradingView",
@@ -1230,7 +1230,7 @@
     {
       "symbol": "GPPL",
       "price": 1.4,
-      "cap_bn": 44.5,
+      "cap_bn": 44.45,
       "name": "Golden Pyramids Plaza",
       "change_pct": 0.0,
       "perf_y": -1.41,
@@ -1578,7 +1578,7 @@
     {
       "symbol": "MOIL",
       "price": 0.683,
-      "cap_bn": 17.73,
+      "cap_bn": 17.71,
       "name": "Maridive & Oil Services SAE",
       "pe": 3.42,
       "pe_src": "ttm",
@@ -1921,7 +1921,7 @@
     {
       "symbol": "SPHT",
       "price": 1.42,
-      "cap_bn": 6.58,
+      "cap_bn": 6.57,
       "name": "El Shams Pyramids Co. for Hotels & Touristic Projects SAE",
       "change_pct": 0.0,
       "perf_y": -25.47,
@@ -2102,7 +2102,7 @@
     {
       "symbol": "SAIB",
       "price": 2.53,
-      "cap_bn": 4.61,
+      "cap_bn": 4.6,
       "name": "Societe Arabe Internationale de Banque",
       "pe": 5.28,
       "pe_src": "ttm",
@@ -2659,10 +2659,7 @@
       "name": "Golden Textiles & Clothes Wool",
       "change_pct": 6.8,
       "perf_y": 187.91,
-      "name_ar": "جولدن تكس",
-      "div_date": "2018-08-13",
-      "div_amt": 0.5,
-      "div_src": "Yahoo Finance"
+      "name_ar": "جولدن تكس"
     },
     {
       "symbol": "CEFM",
@@ -2740,7 +2737,7 @@
     {
       "symbol": "NDRL",
       "price": 4.69,
-      "cap_bn": 1.55,
+      "cap_bn": 1.54,
       "name": "National Drilling Co.",
       "change_pct": 0.0,
       "perf_y": 0.0,
@@ -3451,9 +3448,9 @@
       "price": 31.66,
       "cap_bn": 0.56,
       "name": "Rowad Tourism (Al Rowad) Co",
-      "pe": 18.02,
+      "pe": 18.11,
       "pe_src": "ttm",
-      "eps": 1.756,
+      "eps": 1.748,
       "ni_fy": 37697012,
       "change_pct": -2.07,
       "perf_y": 4.35,
@@ -4131,10 +4128,6 @@
       "name": "G-TEX for Commercial and Industrial Investments S.A.E",
       "change_pct": 0.0,
       "perf_y": 20.59
-    },
-    {
-      "symbol": "DICE",
-      "error": "no_data"
     }
   ]
 }
