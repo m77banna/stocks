@@ -2,7 +2,7 @@
 Fetches everything shown on the portfolio page for the tickers in data/tickers.json
 and writes data/latest.json. Nothing in the output is typed by hand:
 
-* price, daily and 1-year change, market cap, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
+* price, daily and 1-year change, market cap, growth / margin / ROE / debt, 52-week range, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
 * dividend records TradingView lacks are filled from Yahoo Finance.
 Only values shown on the page are collected.
 
@@ -75,6 +75,23 @@ def fetch_columns(tickers, columns, label, options=None):
         return {}
 
 
+FUND_FIELDS = [
+    "total_revenue_yoy_growth_ttm", "total_revenue_yoy_growth_fy", "net_margin_ttm", "total_revenue_fy",
+    "debt_to_equity_fq", "debt_to_equity_fy", "return_on_equity_fq", "total_equity_fy",
+    "price_52_week_high", "price_52_week_low",
+]
+
+
+def fetch_fundamentals(tickers):
+    """One request per field, so a field TradingView does not support can never break the others."""
+    out = {}
+    for f in FUND_FIELDS:
+        got = fetch_columns(tickers, [f], f"fundamental {f}")
+        for sym, row in got.items():
+            out.setdefault(sym, {})[f] = row.get(f)
+    return out
+
+
 def ts_to_date(v):
     if v is None:
         return None
@@ -133,6 +150,7 @@ def main():
     change = fetch_columns(tickers, ["change"], "daily change")
     perf = fetch_columns(tickers, ["Perf.Y"], "1-year performance")
     arabic = fetch_columns(tickers, ["description"], "Arabic names", {"lang": "ar"})
+    fund = fetch_fundamentals(tickers)
     extra = fetch_columns(tickers, EXTRA_COLUMNS, "extra fields")
 
     stocks = []
@@ -188,6 +206,27 @@ def main():
             item["change_pct"] = round(float(change[sym]["change"]), 2)
         if sym in perf and perf[sym].get("Perf.Y") is not None:
             item["perf_y"] = round(float(perf[sym]["Perf.Y"]), 2)
+        fd = fund.get(sym, {})
+        rg, rg_basis = fd.get("total_revenue_yoy_growth_ttm"), "last 12 months"
+        if rg is None:
+            rg, rg_basis = fd.get("total_revenue_yoy_growth_fy"), "last fiscal year"
+        if rg is not None:
+            item["rev_growth"], item["rev_growth_basis"] = round(float(rg), 2), rg_basis
+        nm, nm_basis = fd.get("net_margin_ttm"), "last 12 months"
+        if nm is None and ex.get("net_income_fy") is not None and fd.get("total_revenue_fy"):
+            nm, nm_basis = ex["net_income_fy"] / fd["total_revenue_fy"] * 100, "last fiscal year"
+        if nm is not None:
+            item["net_margin"], item["net_margin_basis"] = round(float(nm), 2), nm_basis
+        roe, roe_basis = fd.get("return_on_equity_fq"), "latest reported period"
+        if roe is None and ex.get("net_income_fy") is not None and fd.get("total_equity_fy"):
+            roe, roe_basis = ex["net_income_fy"] / fd["total_equity_fy"] * 100, "last fiscal year profit / equity"
+        if roe is not None:
+            item["roe"], item["roe_basis"] = round(float(roe), 2), roe_basis
+        de = fd.get("debt_to_equity_fq") if fd.get("debt_to_equity_fq") is not None else fd.get("debt_to_equity_fy")
+        if de is not None:
+            item["de"] = round(float(de), 2)
+        if fd.get("price_52_week_high") is not None and fd.get("price_52_week_low") is not None:
+            item["hi52"], item["lo52"] = round(float(fd["price_52_week_high"]), 3), round(float(fd["price_52_week_low"]), 3)
         name_ar = (arabic.get(sym) or {}).get("description")
         if name_ar and re.search(r"[\u0600-\u06FF]", name_ar):
             item["name_ar"] = name_ar
