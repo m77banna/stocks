@@ -91,7 +91,8 @@ const allSymbols=()=>[...new Set(allStocks().map(s=>s.symbol).filter(Boolean))];
 function useActive(){ const l=activeList(); stocks=l?l.stocks:[]; }
 function renderLists(){
   const sel=document.getElementById('listSel');
-  sel.innerHTML=lists.map(l=>`<option value="${esc(l.id)}"${l.id===activeId?' selected':''}>${esc(l.name)} (${l.stocks.length})</option>`).join('');
+  const ordered=[...lists].sort((a,b)=> a.id==='my' ? -1 : b.id==='my' ? 1 : a.name.localeCompare(b.name,undefined,{sensitivity:'base'}));
+  sel.innerHTML=ordered.map(l=>`<option value="${esc(l.id)}"${l.id===activeId?' selected':''}>${esc(l.name)} (${l.stocks.length})</option>`).join('');
   document.getElementById('listDel').style.display = activeId==='my' ? 'none' : '';
 }
 const PE_TIP={ttm:'TradingView trailing P/E (last 12 months)',eps_ttm:'Price ÷ last-12-month EPS (TradingView)',ni_ttm:'Market cap ÷ last-12-month net profit (TradingView)',eps_fy:'Price ÷ last fiscal-year EPS (TradingView) — may be dated',ni_fy:'Market cap ÷ last fiscal-year net profit (TradingView) — may be dated'};
