@@ -25,7 +25,7 @@
   select{cursor:pointer;}
   select option{background:var(--card);color:var(--text);}
   .scroll{flex:1 1 auto;min-height:0;overflow:auto;}
-  table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:1650px;}
+  table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;min-width:2050px;}
   th{position:sticky;top:0;z-index:2;background:var(--card);color:var(--sub);font-weight:600;white-space:nowrap;cursor:pointer;user-select:none;text-align:left;}
   td,th{border-bottom:1px solid var(--border);padding:6px 5px;}
   tr:hover td{background:rgba(255,255,255,0.05);}
@@ -84,7 +84,7 @@ const TK='egx_gh_token';
 const getTok=()=>{ try{ return localStorage.getItem(TK)||''; }catch(e){ return ''; } };
 const setTok=v=>{ try{ if(v) localStorage.setItem(TK,v); else localStorage.removeItem(TK); }catch(e){} };
 
-let stocks = [], lists = [], activeId = 'my', nextId = 1, dirty = false, liveMap = {}, arNames = {};
+let stocks = [], lists = [], activeId = 'my', nextId = 1, dirty = false, liveMap = {}, baseMap = {}, baseAt = 0, arNames = {};
 const activeList=()=>lists.find(l=>l.id===activeId)||lists[0];
 const allStocks=()=>lists.flatMap(l=>l.stocks);
 const allSymbols=()=>[...new Set(allStocks().map(s=>s.symbol).filter(Boolean))];
@@ -130,6 +130,28 @@ function perfCell(r){
   const flat=Math.abs(v)<0.05, cls=flat?'':(v>0?'up':'down'), arrow=flat?'●':(v>0?'▲':'▼');
   return `<td class="${cls}" title="Price change over the last 12 months — TradingView"><b>${arrow} ${Math.abs(v).toFixed(2)}%</b></td>`;
 }
+function rangeCell(r){
+  if(r.lo52==null||r.hi52==null) return '<td class="sub" title="No 52-week range available">—</td>';
+  const below=(r.price/r.hi52-1)*100, above=(r.price/r.lo52-1)*100;
+  return `<td title="${esc('Price is '+Math.abs(below).toFixed(2)+'% below the 52-week high and '+above.toFixed(2)+'% above the 52-week low — TradingView')}">${fmt(r.lo52)} – ${fmt(r.hi52)}</td>`;
+}
+function revgCell(r){
+  const v=r.revg; if(v==null) return '<td class="sub" title="No revenue growth available">—</td>';
+  const flat=Math.abs(v)<0.05, cls=flat?'':(v>0?'up':'down'), arrow=flat?'●':(v>0?'▲':'▼');
+  return `<td class="${cls}" title="${esc('Revenue growth versus a year earlier ('+(r.L.rev_growth_basis||'')+') — TradingView. Nominal, so inflation inflates it.')}"><b>${arrow} ${Math.abs(v).toFixed(2)}%</b></td>`;
+}
+function marginCell(r){
+  const v=r.margin; if(v==null) return '<td class="sub" title="No net margin available">—</td>';
+  return `<td class="${v<0?'down':''}" title="${esc('Net profit as a share of revenue ('+(r.L.net_margin_basis||'')+') — TradingView')}">${fmt(v,'%')}</td>`;
+}
+function roeCell(r){
+  const v=r.roe; if(v==null) return '<td class="sub" title="No return on equity available">—</td>';
+  return `<td class="${v<0?'down':''}" title="${esc('Return on equity: profit earned on shareholders capital ('+(r.L.roe_basis||'')+') — TradingView')}">${fmt(v,'%')}</td>`;
+}
+function deCell(r){
+  const v=r.de; if(v==null) return '<td class="sub" title="No debt-to-equity available">—</td>';
+  return `<td title="Total debt divided by shareholders equity — TradingView. Not comparable for banks and insurers.">${fmt(v)}</td>`;
+}
 function bigNum(v){
   const a=Math.abs(v), sign=v<0?'-':'';
   if(a>=1e9) return sign+(a/1e9).toFixed(2)+'B';
@@ -141,6 +163,11 @@ function profitCell(r){
   const g=r.L.ni_growth, cls=r.ni<0?'down':'';
   const tip=esc('Net profit for the last fiscal year (EGP)'+(g!=null?'; '+(g>=0?'+':'')+Math.round(g)+'% vs the year before':'')+' — TradingView. Fiscal years end at different dates, so some figures may be dated.');
   return `<td class="${cls}" title="${tip}">${bigNum(r.ni)}</td>`;
+}
+function range52(L,price){
+  if(L.hi52==null||L.lo52==null||price==null) return {lo52:null,hi52:null,rangepos:null};
+  const hi=Math.max(L.hi52,price), lo=Math.min(L.lo52,price);
+  return {lo52:lo,hi52:hi,rangepos: hi>lo ? (price-lo)/(hi-lo)*100 : null};
 }
 function divYield(dv,price){
   if(!dv) return {divp:null,divnote:null};
@@ -174,12 +201,14 @@ function showDirty(){ document.getElementById('dirty').textContent = dirty ? '�
 window.addEventListener('beforeunload', e=>{ if(dirty){ e.preventDefault(); e.returnValue=''; } });
 
 const COLS = [
-  {k:'rn',l:'#',t:'none',w:'2.5%'},{k:'symbol',l:'Symbol',t:'str',w:'5%'},{k:'name',l:'Name',t:'str',w:'12.5%'},{k:'namear',l:'Arabic name',t:'str',w:'12%'},
-  {k:'price',l:'Price',t:'num',w:'5%'},{k:'chg',l:'Change %',t:'num',w:'6%'},{k:'perfy',l:'1 Year %',t:'num',w:'6%'},
-  {k:'target',l:'Target',t:'num',w:'5.5%'},{k:'upside',l:'Upside',t:'num',w:'6%'},
-  {k:'cap',l:'Market cap',t:'num',w:'6%'},{k:'ni',l:'Annual profit',t:'num',w:'6%'},
-  {k:'pe',l:'PE',t:'num',w:'3.5%'},{k:'peg',l:'PEG',t:'num',w:'4%'},{k:'eps',l:'EPS',t:'num',w:'4%'},
-  {k:'divd',l:'Last dividend',t:'num',w:'7%'},{k:'diva',l:'Dividend',t:'num',w:'4.5%'},{k:'divp',l:'Dividend %',t:'num',w:'5.5%'},{k:'del',l:'',t:'none',w:'4%'}
+  {k:'rn',l:'#',t:'none',w:'2.5%'},{k:'symbol',l:'Symbol',t:'str',w:'4.5%'},{k:'name',l:'Name',t:'str',w:'11%'},{k:'namear',l:'Arabic name',t:'str',w:'10%'},
+  {k:'price',l:'Price',t:'num',w:'4.5%'},{k:'chg',l:'Change %',t:'num',w:'5.5%'},{k:'perfy',l:'1 Year %',t:'num',w:'5.5%'},
+  {k:'rangepos',l:'52W range',t:'num',w:'8%'},
+  {k:'target',l:'Target',t:'num',w:'5%'},{k:'upside',l:'Upside',t:'num',w:'5.5%'},
+  {k:'cap',l:'Market cap',t:'num',w:'5.5%'},{k:'ni',l:'Annual profit',t:'num',w:'5.5%'},
+  {k:'revg',l:'Revenue growth',t:'num',w:'6.5%'},{k:'margin',l:'Net margin',t:'num',w:'5.5%'},{k:'roe',l:'ROE',t:'num',w:'4.5%'},{k:'de',l:'Debt / equity',t:'num',w:'5%'},
+  {k:'pe',l:'PE',t:'num',w:'3.5%'},{k:'peg',l:'PEG',t:'num',w:'3.5%'},{k:'eps',l:'EPS',t:'num',w:'3.5%'},
+  {k:'divd',l:'Last dividend',t:'num',w:'6%'},{k:'diva',l:'Dividend',t:'num',w:'4%'},{k:'divp',l:'Dividend %',t:'num',w:'5%'},{k:'del',l:'',t:'none',w:'3.5%'}
 ];
 
 function enrich(){
@@ -189,7 +218,7 @@ function enrich(){
     const price = L.price!=null ? L.price : null;
     const pe = L.pe!=null ? L.pe : null, target = L.target!=null ? L.target : null;
     const dv = L.div_date ? {date:L.div_date,pay:L.div_pay,amt:L.div_amt,yld:L.div_yield,src:L.div_src||'TradingView'} : null;
-    return {...r, name:L.name||r.name||'', industry:L.sector||r.industry||'', price, cap, pe, target, eps:(L.eps!=null?L.eps:null), peg:(L.peg!=null?L.peg:null), L, chg:(L.change_pct!=null?L.change_pct:null), perfy:(L.perf_y!=null?L.perf_y:null), chgabs:(L.change_pct!=null&&price!=null?price-price/(1+L.change_pct/100):null), nameAr:(L.name_ar||arNames[r.symbol]||null), dv, ...divYield(dv,price), ni:(L.ni_fy!=null?L.ni_fy:null),
+    return {...r, name:L.name||r.name||'', industry:L.sector||r.industry||'', price, cap, pe, target, eps:(L.eps!=null?L.eps:null), peg:(L.peg!=null?L.peg:null), L, chg:(L.change_pct!=null?L.change_pct:null), revg:(L.rev_growth!=null?L.rev_growth:null), margin:(L.net_margin!=null?L.net_margin:null), roe:(L.roe!=null?L.roe:null), de:(L.de!=null?L.de:null), ...range52(L,price), perfy:(L.perf_y!=null?L.perf_y:null), chgabs:(L.change_pct!=null&&price!=null?price-price/(1+L.change_pct/100):null), nameAr:(L.name_ar||arNames[r.symbol]||null), dv, ...divYield(dv,price), ni:(L.ni_fy!=null?L.ni_fy:null),
       divd: dv?Date.parse(dv.date):null, diva: dv?dv.amt:null,
       upside: (target!=null && price) ? +(((target-price)/price)*100).toFixed(2) : null,
       };
@@ -230,9 +259,14 @@ function render(){
       <td class="n">${fmt(r.price)}</td>
       ${chgCells(r)}
       ${perfCell(r)}
+      ${rangeCell(r)}
       ${targetCells(r)}
       <td class="n">${fmt(r.cap)}</td>
       ${profitCell(r)}
+      ${revgCell(r)}
+      ${marginCell(r)}
+      ${roeCell(r)}
+      ${deCell(r)}
       ${peCell(r)}
       ${pegCell(r)}
       ${epsCell(r)}
@@ -421,6 +455,7 @@ function pickPe(price,cap,ex,peTtm){
   return [null,null];
 }
 const rd=(v,n)=>+Number(v).toFixed(n);
+const SLOW=['rev_growth','rev_growth_basis','net_margin','net_margin_basis','roe','roe_basis','de','hi52','lo52'];
 function buildItem(sym,r,ex,base){
   const price=rd(r.close,3), cap=r.market_cap_basic?rd(r.market_cap_basic/1e9,2):null;
   const it={symbol:sym,price};
@@ -447,6 +482,7 @@ function buildItem(sym,r,ex,base){
   } else if(base && base.div_date){ // records only Yahoo has come from the GitHub data
     it.div_amt=base.div_amt; it.div_date=base.div_date; it.div_src=base.div_src; if(base.div_pay) it.div_pay=base.div_pay; if(base.div_yield!=null) it.div_yield=base.div_yield;
   }
+  if(base) SLOW.forEach(k=>{ if(base[k]!=null) it[k]=base[k]; });
   return it;
 }
 function applyLive(items, techs, label, when){
@@ -467,8 +503,13 @@ async function fetchLive(){
   const syms=allSymbols(); if(!syms.length) return 0;
   const [main,extra,chg,ar,pf]=await Promise.all([tvScan(syms,TV_MAIN), tvScan(syms,TV_EXTRA).catch(()=>({})), tvScan(syms,['change']).catch(()=>({})), tvScan(syms,['description'],{lang:'ar'}).catch(()=>({})), tvScan(syms,['Perf.Y']).catch(()=>({}))]);
   const items={}, techs={};
-  syms.forEach(sym=>{ const r=main[sym]; if(r && r.close!=null){ items[sym]=buildItem(sym,r,extra[sym]||{},liveMap[sym]); if(chg[sym] && chg[sym].change!=null) items[sym].change_pct=rd(chg[sym].change,2); if(pf[sym] && pf[sym]['Perf.Y']!=null) items[sym].perf_y=rd(pf[sym]['Perf.Y'],2); else if(liveMap[sym]&&liveMap[sym].perf_y!=null) items[sym].perf_y=liveMap[sym].perf_y; const a=ar[sym]&&ar[sym].description; if(a && /[\u0600-\u06FF]/.test(a)) items[sym].name_ar=a; else if(liveMap[sym]&&liveMap[sym].name_ar) items[sym].name_ar=liveMap[sym].name_ar; } });
+  syms.forEach(sym=>{ const r=main[sym]; if(r && r.close!=null){ items[sym]=buildItem(sym,r,extra[sym]||{},baseMap[sym]||liveMap[sym]); if(chg[sym] && chg[sym].change!=null) items[sym].change_pct=rd(chg[sym].change,2); if(pf[sym] && pf[sym]['Perf.Y']!=null) items[sym].perf_y=rd(pf[sym]['Perf.Y'],2); else if(baseMap[sym]&&baseMap[sym].perf_y!=null) items[sym].perf_y=baseMap[sym].perf_y; else if(liveMap[sym]&&liveMap[sym].perf_y!=null) items[sym].perf_y=liveMap[sym].perf_y; const a=ar[sym]&&ar[sym].description; if(a && /[\u0600-\u06FF]/.test(a)) items[sym].name_ar=a; else if((baseMap[sym]&&baseMap[sym].name_ar)||(liveMap[sym]&&liveMap[sym].name_ar)) items[sym].name_ar=(baseMap[sym]&&baseMap[sym].name_ar)||liveMap[sym].name_ar; } });
   return applyLive(items,techs,'● Live',new Date().toLocaleTimeString('en-GB'));
+}
+async function loadBase(){
+  const j=await getLatest(); baseMap={}; baseAt=Date.now();
+  (j.stocks||[]).forEach(s=>{ if(!s.error && s.price!=null) baseMap[s.symbol]=s; });
+  return j;
 }
 async function fetchLatest(){
   const j=await getLatest(), items={}, techs={};
@@ -478,6 +519,7 @@ async function fetchLatest(){
 let refreshing=false;
 async function refreshAll(){
   if(refreshing) return; refreshing=true;
+  if(Date.now()-baseAt>600000){ try{ await loadBase(); }catch(e){} }
   try{ await fetchLive(); }
   catch(e){ try{ await fetchLatest(); }catch(e2){ document.getElementById('upd').textContent='Could not read prices'; } }
   refreshing=false;
