@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-06T06:16:15.157Z",
+  "saved_at": "2026-12-06T06:16:50.319Z",
   "lists": [
     {
       "id": "my",
@@ -2126,7 +2126,13 @@
     {
       "id": "lmxbg7e6c",
       "name": "Mills",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s556",
+          "symbol": "EDFM",
+          "shares": 0.006
+        }
+      ]
     }
   ]
 }
