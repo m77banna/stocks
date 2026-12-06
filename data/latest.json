@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T14:49:24.879143+00:00",
+  "updated_at": "2026-12-06T21:32:02.196351+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -354,12 +354,12 @@
       "price": 22.09,
       "cap_bn": 32.49,
       "name": "Juhayna Food Industries",
-      "pe": 14.55,
+      "pe": 12.15,
       "pe_src": "ttm",
-      "eps": 1.518,
-      "eps_growth": 9.6,
+      "eps": 1.817,
+      "eps_growth": 107.0,
       "eps_growth_basis": "last 12 months",
-      "peg": 1.51,
+      "peg": 0.11,
       "target": 29.62,
       "target_lo": 24.0,
       "target_hi": 36.4,
@@ -373,13 +373,13 @@
       "div_yield": 2.32,
       "change_pct": 0.0,
       "perf_y": 17.8,
-      "rev_growth": 24.08,
+      "rev_growth": 26.34,
       "rev_growth_basis": "last 12 months",
-      "net_margin": 6.67,
+      "net_margin": 7.53,
       "net_margin_basis": "last 12 months",
-      "roe": 27.58,
+      "roe": 31.86,
       "roe_basis": "latest reported period",
-      "de": 0.97,
+      "de": 0.91,
       "hi52": 28.8,
       "lo52": 18.728,
       "name_ar": "جهينة"
@@ -3648,10 +3648,7 @@
       "de": 0.99,
       "hi52": 248.84,
       "lo52": 36.63,
-      "name_ar": "جولدن تكس",
-      "div_date": "2018-08-13",
-      "div_amt": 0.5,
-      "div_src": "Yahoo Finance"
+      "name_ar": "جولدن تكس"
     },
     {
       "symbol": "CEFM",
