@@ -7,7 +7,7 @@
 <style>
   :root{
     --bg:#000000; --card:#0a0a0a; --text:#ececec; --sub:#8c8c8c; --border:#262626;
-    --up:#22c55e; --down:#f87171; --accent:#3b82f6;
+    --sep:#5a5a5a; --up:#22c55e; --down:#f87171; --accent:#3b82f6;
     box-sizing:border-box;
     color-scheme:dark;
     padding-top:env(safe-area-inset-top,0px);
@@ -42,6 +42,7 @@
   h1{font-size:18px;margin:0 0 2px;}
   .head{margin-bottom:8px;}
 </style>
+<style id="sepStyle"></style>
 </head>
 <body>
 <div class="wrap">
@@ -201,13 +202,13 @@ function showDirty(){ document.getElementById('dirty').textContent = dirty ? '�
 window.addEventListener('beforeunload', e=>{ if(dirty){ e.preventDefault(); e.returnValue=''; } });
 
 const COLS = [
-  {k:'rn',l:'#',t:'none',w:'2.46%'},{k:'symbol',l:'Symbol',t:'str',w:'3.07%'},{k:'name',l:'Name',t:'str',w:'10.51%'},{k:'namear',l:'Arabic name',t:'str',w:'7.19%'},
+  {k:'rn',l:'#',t:'none',w:'2.46%'},{k:'symbol',l:'Symbol',t:'str',w:'3.07%'},{k:'name',l:'Name',t:'str',w:'10.51%'},{k:'namear',l:'Arabic name',t:'str',w:'7.19%',sep:1},
   {k:'price',l:'Price',t:'num',w:'3.81%'},{k:'chg',l:'Change %',t:'num',w:'4.06%'},{k:'perfy',l:'1 Year %',t:'num',w:'4.79%'},
   {k:'rangepos',l:'52W range',t:'num',w:'7.62%'},
-  {k:'target',l:'Target',t:'num',w:'3.81%'},{k:'upside',l:'Upside',t:'num',w:'4.43%'},
+  {k:'target',l:'Target',t:'num',w:'3.81%'},{k:'upside',l:'Upside',t:'num',w:'4.43%',sep:1},
   {k:'cap',l:'Market cap',t:'num',w:'3.56%'},{k:'ni',l:'Annual profit',t:'num',w:'3.81%'},
   {k:'revg',l:'Revenue growth',t:'num',w:'5.16%'},{k:'margin',l:'Net margin',t:'num',w:'4.30%'},{k:'roe',l:'ROE',t:'num',w:'3.44%'},{k:'de',l:'Debt / equity',t:'num',w:'3.20%'},
-  {k:'pe',l:'PE',t:'num',w:'2.83%'},{k:'peg',l:'PEG',t:'num',w:'2.83%'},{k:'eps',l:'EPS',t:'num',w:'3.01%'},
+  {k:'pe',l:'PE',t:'num',w:'2.83%'},{k:'peg',l:'PEG',t:'num',w:'2.83%'},{k:'eps',l:'EPS',t:'num',w:'3.01%',sep:1},
   {k:'divd',l:'Last dividend',t:'num',w:'5.53%'},{k:'diva',l:'Dividend',t:'num',w:'3.20%'},{k:'divp',l:'Dividend %',t:'num',w:'3.93%'},{k:'del',l:'',t:'none',w:'3.44%'}
 ];
 
@@ -229,6 +230,7 @@ const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(
 
 function head(){
   const h=document.getElementById('headRow');
+  document.getElementById('sepStyle').textContent=COLS.map((c,i)=>c.sep?`th:nth-child(${i+1}),td:nth-child(${i+1}){border-right:1px solid var(--sep);}`:'').join('');
   h.innerHTML=COLS.map(c=>c.t==='none'?`<th style="width:${c.w}">${c.l}</th>`:`<th data-k="${c.k}" style="width:${c.w}">${c.l}${sortKey===c.k?(sortDir==='asc'?' ▲':' ▼'):''}</th>`).join('');
   h.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{
     const k=th.dataset.k;
