@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:44:09.872835+00:00",
+  "updated_at": "2026-12-08T03:13:48.160681+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2053,9 +2053,9 @@
       "rev_growth_basis": "last fiscal year",
       "net_margin": 15.98,
       "net_margin_basis": "last fiscal year",
-      "roe": 6.15,
-      "roe_basis": "latest reported period",
-      "de": 0.31,
+      "roe": 4.17,
+      "roe_basis": "last fiscal year profit / equity",
+      "de": 0.45,
       "hi52": 15.37,
       "lo52": 9.61,
       "name_ar": "كيما",
@@ -3647,7 +3647,10 @@
       "de": 0.99,
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس"
+      "name_ar": "جولدن تكس",
+      "div_date": "2018-08-13",
+      "div_amt": 0.173,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "CEFM",
