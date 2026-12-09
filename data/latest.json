@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:20:59.977453+00:00",
+  "updated_at": "2026-12-09T00:22:29.828357+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1617,10 +1617,10 @@
       "eps_growth": 39.8,
       "eps_growth_basis": "last 12 months",
       "peg": 0.44,
-      "target": 26.25,
+      "target": 25.0,
       "target_lo": 22.5,
       "target_hi": 30.0,
-      "target_n": 2,
+      "target_n": 3,
       "ni_fy": 2889189159,
       "ni_growth": 79.8,
       "change_pct": -1.08,
@@ -5229,7 +5229,6 @@
     {
       "symbol": "TOUR",
       "price": 10.0,
-      "cap_bn": 0.04,
       "name": "Tourism Urbanization",
       "change_pct": 0.0,
       "perf_y": 45.99,
@@ -5271,7 +5270,6 @@
     {
       "symbol": "TORA",
       "price": 58.0,
-      "cap_bn": 2.9,
       "name": "Tourah Cement Co",
       "change_pct": -3.32,
       "perf_y": -18.31,
@@ -5565,7 +5563,6 @@
     {
       "symbol": "EITP",
       "price": 7.63,
-      "cap_bn": 5.5,
       "name": "Egyptian International Tourism Projects",
       "change_pct": 0.0,
       "perf_y": -13.79,
