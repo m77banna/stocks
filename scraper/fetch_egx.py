@@ -2,7 +2,7 @@
 Fetches everything shown on the portfolio page for the tickers in data/tickers.json
 and writes data/latest.json. Nothing in the output is typed by hand:
 
-* price, daily and 1-year change, market cap, growth / margin / ROE / debt, 52-week range, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
+* price, daily and 1-year change, market cap, growth / margin / ROE / debt / cash, 52-week range, names (English and Arabic), P/E, EPS, PEG, analyst targets and dividends come from TradingView's public EGX scanner (delayed ~15 minutes);
 * dividend records TradingView lacks are filled from Yahoo Finance.
 Only values shown on the page are collected.
 
@@ -79,6 +79,7 @@ FUND_FIELDS = [
     "total_revenue_yoy_growth_ttm", "total_revenue_yoy_growth_fy", "net_margin_ttm", "total_revenue_fy",
     "debt_to_equity_fq", "debt_to_equity_fy", "return_on_equity_fq", "total_equity_fy",
     "price_52_week_high", "price_52_week_low",
+    "cash_n_short_term_invest_fq", "cash_n_short_term_invest_fy",
 ]
 
 
@@ -225,6 +226,11 @@ def main():
         de = fd.get("debt_to_equity_fq") if fd.get("debt_to_equity_fq") is not None else fd.get("debt_to_equity_fy")
         if de is not None:
             item["de"] = round(float(de), 2)
+        cash, cash_basis = fd.get("cash_n_short_term_invest_fq"), "latest reported period"
+        if cash is None:
+            cash, cash_basis = fd.get("cash_n_short_term_invest_fy"), "last fiscal year"
+        if cash is not None:
+            item["cash"], item["cash_basis"] = round(float(cash)), cash_basis
         if fd.get("price_52_week_high") is not None and fd.get("price_52_week_low") is not None:
             item["hi52"], item["lo52"] = round(float(fd["price_52_week_high"]), 3), round(float(fd["price_52_week_low"]), 3)
         name_ar = (arabic.get(sym) or {}).get("description")
