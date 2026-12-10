@@ -102,10 +102,10 @@ function peCell(r){
 }
 function pegCell(r){
   if(r.peg==null) return `<td class="sub" title="${esc(r.L.eps_growth!=null?'PEG not meaningful: earnings are not growing ('+r.L.eps_growth+'%)':'No earnings-growth data')}">—</td>`;
-  return `<td class="n" title="${esc('P/E ÷ EPS growth ('+r.L.eps_growth+'% over the '+r.L.eps_growth_basis+', year on year) — below 1 means cheap relative to growth. Nominal growth is inflated by Egyptian inflation.')}">${fmt(r.peg,'',2)}</td>`;
+  return `<td class="n" title="${esc('P/E ÷ EPS growth ('+r.L.eps_growth+'% over the '+r.L.eps_growth_basis+', year on year) — below 1 means cheap relative to growth. Nominal growth is inflated by Egyptian inflation.')}">${fmt(r.peg)}</td>`;
 }
 function epsCell(r){
-  return r.eps!=null ? `<td class="n" title="${esc('Earnings per share, same basis as the P/E — TradingView')}">${fmt(r.eps,'',2)}</td>` : '<td class="sub" title="No earnings data">—</td>';
+  return r.eps!=null ? `<td class="n" title="${esc('Earnings per share, same basis as the P/E — TradingView')}">${fmt(r.eps)}</td>` : '<td class="sub" title="No earnings data">—</td>';
 }
 function pctSpan(v){
   if(v==null||isNaN(v)) return '';
@@ -124,12 +124,12 @@ function chgCells(r){
   if(r.chg==null||r.price==null) return '<td class="sub" title="No daily change available">—</td>';
   const flat=Math.abs(r.chg)<0.05;
   const cls=flat?'':(r.chg>0?'up':'down'), arrow=flat?'●':(r.chg>0?'▲':'▼');
-  return `<td class="${cls}" title="Change versus the previous close (the last session while the market is closed) — TradingView"><b>${arrow} ${Math.abs(r.chg).toFixed(2)}%</b></td>`;
+  return `<td class="${cls}" title="Change versus the previous close (the last session while the market is closed) — TradingView"><b>${arrow} ${Math.abs(r.chg).toFixed(1)}%</b></td>`;
 }
 function perfCell(r){
   const v=r.perfy; if(v==null) return '<td class="sub" title="No 1-year history available">—</td>';
   const flat=Math.abs(v)<0.05, cls=flat?'':(v>0?'up':'down'), arrow=flat?'●':(v>0?'▲':'▼');
-  return `<td class="${cls}" title="Price change over the last 12 months — TradingView"><b>${arrow} ${Math.abs(v).toFixed(2)}%</b></td>`;
+  return `<td class="${cls}" title="Price change over the last 12 months — TradingView"><b>${arrow} ${Math.abs(v).toFixed(1)}%</b></td>`;
 }
 function rangeCell(r){
   if(r.lo52==null||r.hi52==null) return '<td class="sub" title="No 52-week range available">—</td>';
@@ -139,7 +139,7 @@ function rangeCell(r){
 function revgCell(r){
   const v=r.revg; if(v==null) return '<td class="sub" title="No revenue growth available">—</td>';
   const flat=Math.abs(v)<0.05, cls=flat?'':(v>0?'up':'down'), arrow=flat?'●':(v>0?'▲':'▼');
-  return `<td class="${cls}" title="${esc('Revenue growth versus a year earlier ('+(r.L.rev_growth_basis||'')+') — TradingView. Nominal, so inflation inflates it.')}"><b>${arrow} ${Math.abs(v).toFixed(2)}%</b></td>`;
+  return `<td class="${cls}" title="${esc('Revenue growth versus a year earlier ('+(r.L.rev_growth_basis||'')+') — TradingView. Nominal, so inflation inflates it.')}"><b>${arrow} ${Math.abs(v).toFixed(1)}%</b></td>`;
 }
 function marginCell(r){
   const v=r.margin; if(v==null) return '<td class="sub" title="No net margin available">—</td>';
@@ -160,9 +160,9 @@ function cashCell(r){
 }
 function bigNum(v){
   const a=Math.abs(v), sign=v<0?'-':'';
-  if(a>=1e9) return sign+(a/1e9).toFixed(2)+'B';
-  if(a>=1e6) return sign+(a/1e6).toFixed(2)+'M';
-  return sign+(a/1e3).toFixed(2)+'K';
+  if(a>=1e9) return sign+(a/1e9).toFixed(1)+'B';
+  if(a>=1e6) return sign+(a/1e6).toFixed(1)+'M';
+  return sign+(a/1e3).toFixed(1)+'K';
 }
 function profitCell(r){
   if(r.ni==null) return '<td class="sub" title="No annual profit reported">—</td>';
@@ -192,7 +192,7 @@ function divCells(r){
   const txt=dt.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric',timeZone:'UTC'});
   const tip=esc('Ex-dividend date'+(d.pay?'; paid '+d.pay:'')+' — '+d.src);
   const ytip=esc(r.divnote||'Dividend yield (TradingView)');
-  return `<td class="${old?'sub':''}" title="${tip}">${txt}</td><td title="${tip}">${fmt(d.amt,'',2)}</td>${r.divp!=null?`<td title="${ytip}">${fmt(r.divp,'%')}${r.divnote?' ⚠':''}</td>`:'<td class="sub" title="No recent dividend, so no yield">—</td>'}`;
+  return `<td class="${old?'sub':''}" title="${tip}">${txt}</td><td title="${tip}">${fmt(d.amt)}</td>${r.divp!=null?`<td title="${ytip}">${fmt(r.divp,'%')}${r.divnote?' ⚠':''}</td>`:'<td class="sub" title="No recent dividend, so no yield">—</td>'}`;
 }
 let sortKey = 'cap', sortDir = 'desc';
 let pendingDel = null, delTimer = null;
@@ -230,7 +230,7 @@ function enrich(){
       };
   });
 }
-const fmt=(n,s='',d=2)=> n==null||isNaN(n)?'—':n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+s;
+const fmt=(n,s='',d=1)=> n==null||isNaN(n)?'—':n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})+s;
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 
 function head(){
