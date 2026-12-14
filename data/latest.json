@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:31:35.487677+00:00",
+  "updated_at": "2026-12-14T04:39:02.794626+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -2757,8 +2757,8 @@
       "div_src": "TradingView",
       "div_pay": "2025-07-31",
       "div_yield": 1.31,
-      "change_pct": -15.27,
-      "perf_y": 15.31,
+      "change_pct": 19.29,
+      "perf_y": 36.81,
       "rev_growth": 14.38,
       "rev_growth_basis": "last fiscal year",
       "net_margin": 55.08,
@@ -2768,8 +2768,8 @@
       "de": 0.0,
       "cash": 2289309242,
       "cash_basis": "latest reported period",
-      "hi52": 52.49,
-      "lo52": 24.05,
+      "hi52": 44.239,
+      "lo52": 20.269,
       "name_ar": "مدينة الانتاج الاعلامى"
     },
     {
