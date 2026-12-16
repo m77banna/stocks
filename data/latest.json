@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:25:54.668517+00:00",
+  "updated_at": "2026-12-16T21:58:24.205515+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -344,8 +344,8 @@
       "eps_growth": 15.2,
       "eps_growth_basis": "last 12 months",
       "peg": 0.3,
-      "target": 61.0,
-      "target_lo": 53.07,
+      "target": 61.42,
+      "target_lo": 54.32,
       "target_hi": 67.4,
       "target_n": 3,
       "ni_fy": 6223002870,
@@ -449,9 +449,9 @@
       "eps_growth": 159.2,
       "eps_growth_basis": "last 12 months",
       "peg": 0.02,
-      "target": 13.43,
+      "target": 12.68,
       "target_lo": 12.35,
-      "target_hi": 14.5,
+      "target_hi": 13.0,
       "target_n": 2,
       "ni_fy": 1329375065,
       "ni_growth": 5.5,
@@ -2264,9 +2264,9 @@
       "eps_growth": 71.2,
       "eps_growth_basis": "last fiscal year",
       "peg": 0.12,
-      "target": 6.89,
-      "target_lo": 6.89,
-      "target_hi": 6.89,
+      "target": 7.0,
+      "target_lo": 7.0,
+      "target_hi": 7.0,
       "target_n": 1,
       "ni_fy": -1249248000,
       "ni_growth": 62.2,
@@ -2826,7 +2826,6 @@
     {
       "symbol": "SUCE",
       "price": 120.0,
-      "cap_bn": 6.36,
       "name": "Suez Cement Co.",
       "change_pct": 2.56,
       "perf_y": 889.28,
@@ -4378,7 +4377,6 @@
     {
       "symbol": "SMPP",
       "price": 90.0,
-      "cap_bn": 1.21,
       "name": "Modern Shorouk Printing & Packaging",
       "change_pct": 0.0,
       "perf_y": -15.9,
@@ -5633,7 +5631,6 @@
     {
       "symbol": "TOUR",
       "price": 10.0,
-      "cap_bn": 0.04,
       "name": "Tourism Urbanization",
       "change_pct": 45.99,
       "perf_y": 45.99,
@@ -5675,7 +5672,6 @@
     {
       "symbol": "TORA",
       "price": 56.0,
-      "cap_bn": 2.9,
       "name": "Tourah Cement Co",
       "change_pct": 1.82,
       "perf_y": -19.89,
@@ -5869,7 +5865,6 @@
     {
       "symbol": "EITP",
       "price": 7.65,
-      "cap_bn": 5.5,
       "name": "Egyptian International Tourism Projects",
       "change_pct": 0.0,
       "perf_y": -23.5,
