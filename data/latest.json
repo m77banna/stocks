@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:40:55.827679+00:00",
+  "updated_at": "2026-12-17T18:41:40.773295+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -197,10 +197,10 @@
       "eps": 3.691,
       "eps_growth": -59.7,
       "eps_growth_basis": "last fiscal year",
-      "target": 84.95,
-      "target_lo": 84.5,
+      "target": 80.53,
+      "target_lo": 71.7,
       "target_hi": 85.4,
-      "target_n": 2,
+      "target_n": 3,
       "ni_fy": 4657100493,
       "ni_growth": -59.7,
       "div_amt": 2.3,
@@ -2826,7 +2826,6 @@
     {
       "symbol": "SUCE",
       "price": 120.0,
-      "cap_bn": 6.36,
       "name": "Suez Cement Co.",
       "change_pct": 2.56,
       "perf_y": 889.28,
@@ -3898,10 +3897,7 @@
       "cash_basis": "latest reported period",
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس",
-      "div_date": "2018-08-13",
-      "div_amt": 0.173,
-      "div_src": "Yahoo Finance"
+      "name_ar": "جولدن تكس"
     },
     {
       "symbol": "CEFM",
@@ -4381,7 +4377,6 @@
     {
       "symbol": "SMPP",
       "price": 90.0,
-      "cap_bn": 1.21,
       "name": "Modern Shorouk Printing & Packaging",
       "change_pct": 0.0,
       "perf_y": -15.9,
@@ -4807,7 +4802,7 @@
     {
       "symbol": "RUBX",
       "price": 8.81,
-      "cap_bn": 0.83,
+      "cap_bn": 0.53,
       "name": "Rubex International for Plastic & Acrylic Manufacturing",
       "change_pct": -34.98,
       "perf_y": -9.36,
@@ -5636,7 +5631,6 @@
     {
       "symbol": "TOUR",
       "price": 10.0,
-      "cap_bn": 0.04,
       "name": "Tourism Urbanization",
       "change_pct": 0.0,
       "perf_y": 45.99,
@@ -5678,7 +5672,6 @@
     {
       "symbol": "TORA",
       "price": 56.0,
-      "cap_bn": 2.9,
       "name": "Tourah Cement Co",
       "change_pct": 1.82,
       "perf_y": -19.89,
@@ -5976,7 +5969,6 @@
     {
       "symbol": "EITP",
       "price": 7.65,
-      "cap_bn": 5.5,
       "name": "Egyptian International Tourism Projects",
       "change_pct": 0.0,
       "perf_y": -23.5,
