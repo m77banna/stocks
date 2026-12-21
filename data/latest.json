@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T13:42:59.440864+00:00",
+  "updated_at": "2026-12-21T21:53:30.511949+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1477,10 +1477,10 @@
       "price": 6.01,
       "cap_bn": 24.03,
       "name": "Heliopolis Housing",
-      "target": 9.56,
+      "target": 10.78,
       "target_lo": 9.56,
-      "target_hi": 9.56,
-      "target_n": 1,
+      "target_hi": 12.0,
+      "target_n": 2,
       "div_amt": 0.446,
       "div_date": "2026-05-18",
       "div_src": "TradingView",
@@ -1713,10 +1713,10 @@
       "eps_growth": 39.8,
       "eps_growth_basis": "last 12 months",
       "peg": 0.43,
-      "target": 25.0,
+      "target": 25.88,
       "target_lo": 22.5,
       "target_hi": 30.0,
-      "target_n": 3,
+      "target_n": 4,
       "ni_fy": 2889189159,
       "ni_growth": 79.8,
       "change_pct": -0.83,
