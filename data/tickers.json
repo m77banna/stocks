@@ -30,12 +30,6 @@
     "aname": "موبكو"
   },
   {
-    "symbol": "ABUK",
-    "yahoo": "ABUK.CA",
-    "name": "Abu Qir Fertilizers",
-    "aname": "أبو قير"
-  },
-  {
     "symbol": "ALCN",
     "yahoo": "ALCN.CA",
     "name": "Alexandria Container",
@@ -60,40 +54,10 @@
     "aname": "فالمور"
   },
   {
-    "symbol": "JUFO",
-    "yahoo": "JUFO.CA",
-    "name": "Juhayna",
-    "aname": "جهينة"
-  },
-  {
     "symbol": "RAYA",
     "yahoo": "RAYA.CA",
     "name": "Raya",
     "aname": "راية"
-  },
-  {
-    "symbol": "AMOC",
-    "yahoo": "AMOC.CA",
-    "name": "Alexandria Mineral Oils",
-    "aname": "اموك"
-  },
-  {
-    "symbol": "MASR",
-    "yahoo": "MASR.CA",
-    "name": "Madinet Masr",
-    "aname": "مدينة مصر"
-  },
-  {
-    "symbol": "TALM",
-    "yahoo": "TALM.CA",
-    "name": "Taaleem",
-    "aname": "تعليم"
-  },
-  {
-    "symbol": "NIPH",
-    "yahoo": "NIPH.CA",
-    "name": "EI- Nile",
-    "aname": "النيل للأدوية"
   },
   {
     "symbol": "KORA",
@@ -102,139 +66,13 @@
     "aname": "قرة"
   },
   {
-    "symbol": "ISPH",
-    "yahoo": "ISPH.CA",
-    "name": "Ibnsina Pharma",
-    "aname": "ابن سينا فارما"
-  },
-  {
-    "symbol": "AMES",
-    "yahoo": "AMES.CA",
-    "name": "New Medical Center",
-    "aname": "المركز الطبى الجديد"
-  },
-  {
-    "symbol": "OLFI",
-    "yahoo": "OLFI.CA",
-    "name": "Obour Land",
-    "aname": "عبور لاند"
-  },
-  {
-    "symbol": "MPCI",
-    "yahoo": "MPCI.CA",
-    "name": "Memphis",
-    "aname": "ممفيس للأدوية"
-  },
-  {
     "symbol": "AXPH",
     "yahoo": "AXPH.CA",
     "name": "Alexandria Pharma",
     "aname": "الأسكندرية للأدوية"
   },
   {
-    "symbol": "LUTS",
-    "yahoo": "LUTS.CA",
-    "name": "Lotus",
-    "aname": "لوتس"
-  },
-  {
-    "symbol": "DTPP",
-    "name": ""
-  },
-  {
-    "symbol": "MBSC",
-    "name": ""
-  },
-  {
-    "symbol": "FAIT",
-    "name": ""
-  },
-  {
-    "symbol": "EGAS",
-    "name": ""
-  },
-  {
-    "symbol": "MCQE",
-    "name": ""
-  },
-  {
-    "symbol": "POUL",
-    "name": ""
-  },
-  {
-    "symbol": "MICH",
-    "name": ""
-  },
-  {
-    "symbol": "CIRA",
-    "name": ""
-  },
-  {
-    "symbol": "EFIH",
-    "name": ""
-  },
-  {
-    "symbol": "INFI",
-    "name": ""
-  },
-  {
     "symbol": "ARCC",
-    "name": ""
-  },
-  {
-    "symbol": "ORWE",
-    "name": ""
-  },
-  {
-    "symbol": "SCTS",
-    "name": ""
-  },
-  {
-    "symbol": "SAUD",
-    "name": ""
-  },
-  {
-    "symbol": "RMDA",
-    "name": ""
-  },
-  {
-    "symbol": "PHAR",
-    "name": ""
-  },
-  {
-    "symbol": "GOUR",
-    "name": ""
-  },
-  {
-    "symbol": "SKPC",
-    "name": ""
-  },
-  {
-    "symbol": "OCPH",
-    "name": ""
-  },
-  {
-    "symbol": "EFID",
-    "name": ""
-  },
-  {
-    "symbol": "ETRS",
-    "name": ""
-  },
-  {
-    "symbol": "CPCI",
-    "name": ""
-  },
-  {
-    "symbol": "CSAG",
-    "name": ""
-  },
-  {
-    "symbol": "ACGC",
-    "name": ""
-  },
-  {
-    "symbol": "HELI",
     "name": ""
   },
   {
@@ -251,6 +89,16 @@
   },
   {
     "symbol": "EAST",
+    "name": ""
+  },
+  {
+    "symbol": "ABUK",
+    "yahoo": "ABUK.CA",
+    "name": "Abu Qir Fertilizers",
+    "aname": "أبو قير"
+  },
+  {
+    "symbol": "EFIH",
     "name": ""
   },
   {
@@ -278,12 +126,30 @@
     "name": ""
   },
   {
+    "symbol": "EFID",
+    "name": ""
+  },
+  {
+    "symbol": "SCTS",
+    "name": ""
+  },
+  {
     "symbol": "HRHO",
+    "name": ""
+  },
+  {
+    "symbol": "FAIT",
     "name": ""
   },
   {
     "symbol": "PHDC",
     "name": ""
+  },
+  {
+    "symbol": "JUFO",
+    "yahoo": "JUFO.CA",
+    "name": "Juhayna",
+    "aname": "جهينة"
   },
   {
     "symbol": "BIOC",
@@ -299,6 +165,10 @@
   },
   {
     "symbol": "EXPA",
+    "name": ""
+  },
+  {
+    "symbol": "HELI",
     "name": ""
   },
   {
@@ -323,6 +193,10 @@
   },
   {
     "symbol": "BTFH",
+    "name": ""
+  },
+  {
+    "symbol": "CIRA",
     "name": ""
   },
   {
@@ -354,6 +228,36 @@
     "name": ""
   },
   {
+    "symbol": "MBSC",
+    "name": ""
+  },
+  {
+    "symbol": "PHAR",
+    "name": ""
+  },
+  {
+    "symbol": "SKPC",
+    "name": ""
+  },
+  {
+    "symbol": "MCQE",
+    "name": ""
+  },
+  {
+    "symbol": "ORWE",
+    "name": ""
+  },
+  {
+    "symbol": "SAUD",
+    "name": ""
+  },
+  {
+    "symbol": "AMOC",
+    "yahoo": "AMOC.CA",
+    "name": "Alexandria Mineral Oils",
+    "aname": "اموك"
+  },
+  {
     "symbol": "EFIC",
     "name": ""
   },
@@ -362,7 +266,29 @@
     "name": ""
   },
   {
+    "symbol": "TALM",
+    "yahoo": "TALM.CA",
+    "name": "Taaleem",
+    "aname": "تعليم"
+  },
+  {
+    "symbol": "NIPH",
+    "yahoo": "NIPH.CA",
+    "name": "EI- Nile",
+    "aname": "النيل للأدوية"
+  },
+  {
+    "symbol": "MASR",
+    "yahoo": "MASR.CA",
+    "name": "Madinet Masr",
+    "aname": "مدينة مصر"
+  },
+  {
     "symbol": "EGTS",
+    "name": ""
+  },
+  {
+    "symbol": "POUL",
     "name": ""
   },
   {
@@ -374,16 +300,36 @@
     "name": ""
   },
   {
+    "symbol": "CSAG",
+    "name": ""
+  },
+  {
     "symbol": "ATQA",
     "name": ""
+  },
+  {
+    "symbol": "ISPH",
+    "yahoo": "ISPH.CA",
+    "name": "Ibnsina Pharma",
+    "aname": "ابن سينا فارما"
   },
   {
     "symbol": "CPME",
     "name": ""
   },
   {
+    "symbol": "RMDA",
+    "name": ""
+  },
+  {
     "symbol": "CICH",
     "name": ""
+  },
+  {
+    "symbol": "AMES",
+    "yahoo": "AMES.CA",
+    "name": "New Medical Center",
+    "aname": "المركز الطبى الجديد"
   },
   {
     "symbol": "GTHE",
@@ -410,6 +356,16 @@
     "name": ""
   },
   {
+    "symbol": "OLFI",
+    "yahoo": "OLFI.CA",
+    "name": "Obour Land",
+    "aname": "عبور لاند"
+  },
+  {
+    "symbol": "CPCI",
+    "name": ""
+  },
+  {
     "symbol": "IFAP",
     "name": ""
   },
@@ -422,11 +378,21 @@
     "name": ""
   },
   {
+    "symbol": "MPCI",
+    "yahoo": "MPCI.CA",
+    "name": "Memphis",
+    "aname": "ممفيس للأدوية"
+  },
+  {
     "symbol": "SUGR",
     "name": ""
   },
   {
     "symbol": "MPRC",
+    "name": ""
+  },
+  {
+    "symbol": "EGAS",
     "name": ""
   },
   {
@@ -466,6 +432,10 @@
     "name": ""
   },
   {
+    "symbol": "GOUR",
+    "name": ""
+  },
+  {
     "symbol": "ENGC",
     "name": ""
   },
@@ -486,11 +456,19 @@
     "name": ""
   },
   {
+    "symbol": "MICH",
+    "name": ""
+  },
+  {
     "symbol": "SAIB",
     "name": ""
   },
   {
     "symbol": "CNFN",
+    "name": ""
+  },
+  {
+    "symbol": "OCPH",
     "name": ""
   },
   {
@@ -511,6 +489,10 @@
   },
   {
     "symbol": "KABO",
+    "name": ""
+  },
+  {
+    "symbol": "ACGC",
     "name": ""
   },
   {
@@ -554,6 +536,10 @@
     "name": ""
   },
   {
+    "symbol": "INFI",
+    "name": ""
+  },
+  {
     "symbol": "KZPC",
     "name": ""
   },
@@ -591,6 +577,10 @@
   },
   {
     "symbol": "ACAMD",
+    "name": ""
+  },
+  {
+    "symbol": "ETRS",
     "name": ""
   },
   {
@@ -715,6 +705,10 @@
   },
   {
     "symbol": "NCCW",
+    "name": ""
+  },
+  {
+    "symbol": "DTPP",
     "name": ""
   },
   {
@@ -1014,6 +1008,12 @@
     "name": ""
   },
   {
+    "symbol": "LUTS",
+    "yahoo": "LUTS.CA",
+    "name": "Lotus",
+    "aname": "لوتس"
+  },
+  {
     "symbol": "TWSA",
     "name": ""
   },
@@ -1179,10 +1179,6 @@
   },
   {
     "symbol": "GTEX",
-    "name": ""
-  },
-  {
-    "symbol": "CAPP",
     "name": ""
   }
 ]
