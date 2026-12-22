@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:53:30.511949+00:00",
+  "updated_at": "2026-12-22T00:33:17.125909+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -1966,12 +1966,11 @@
       "price": 57.3,
       "cap_bn": 23.26,
       "name": "Ferchem Misr Co. for Fertilizers & Chemicals",
-      "pe": 8.48,
-      "pe_src": "eps_fy",
-      "eps": 6.761,
-      "eps_growth": 154.6,
-      "eps_growth_basis": "last fiscal year",
-      "peg": 0.05,
+      "pe": 12.5,
+      "pe_src": "ttm",
+      "eps": 4.584,
+      "eps_growth": -65.0,
+      "eps_growth_basis": "last 12 months",
       "ni_fy": 2129017466,
       "ni_growth": 4469.0,
       "div_amt": 1.25,
@@ -1981,15 +1980,15 @@
       "div_yield": 12.33,
       "change_pct": 2.16,
       "perf_y": -28.74,
-      "rev_growth": 1351.27,
-      "rev_growth_basis": "last fiscal year",
-      "net_margin": 21.22,
-      "net_margin_basis": "last fiscal year",
-      "roe": 55.36,
-      "roe_basis": "last fiscal year profit / equity",
-      "de": 1.1,
-      "cash": 1490808307,
-      "cash_basis": "last fiscal year",
+      "rev_growth": 409.57,
+      "rev_growth_basis": "last 12 months",
+      "net_margin": 17.29,
+      "net_margin_basis": "last 12 months",
+      "roe": 42.09,
+      "roe_basis": "latest reported period",
+      "de": 1.26,
+      "cash": 1522635311,
+      "cash_basis": "latest reported period",
       "hi52": 88.77,
       "lo52": 50.6,
       "name_ar": "فيركيم"
@@ -3549,9 +3548,9 @@
       "net_margin_basis": "last fiscal year",
       "roe": 29.35,
       "roe_basis": "last fiscal year profit / equity",
-      "de": 2.97,
-      "cash": 253400388,
-      "cash_basis": "last fiscal year",
+      "de": 3.0,
+      "cash": 365665586,
+      "cash_basis": "latest reported period",
       "hi52": 0.13,
       "lo52": 0.1,
       "name_ar": "العرفة القابضة",
@@ -3897,7 +3896,10 @@
       "cash_basis": "latest reported period",
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس"
+      "name_ar": "جولدن تكس",
+      "div_date": "2018-08-13",
+      "div_amt": 0.173,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "CEFM",
@@ -4524,8 +4526,8 @@
       "name": "El-Saeed Contracting & Real Estate Investment Co. SCCD",
       "change_pct": -1.47,
       "perf_y": 7.2,
-      "de": 1.34,
-      "cash": 55549052,
+      "de": 1.37,
+      "cash": 58116123,
       "cash_basis": "latest reported period",
       "hi52": 2.87,
       "lo52": 1.19,
@@ -6025,6 +6027,10 @@
       "perf_y": 10.81,
       "hi52": 0.047,
       "lo52": 0.031
+    },
+    {
+      "symbol": "CAPP",
+      "error": "no_data"
     }
   ]
 }
