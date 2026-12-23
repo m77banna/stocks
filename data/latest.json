@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:45:22.312096+00:00",
+  "updated_at": "2026-12-23T19:29:25.810360+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -5727,7 +5727,10 @@
     {
       "symbol": "EGWA",
       "price": 5.0,
-      "name": "General Warehouses of Egypt"
+      "name": "General Warehouses of Egypt",
+      "perf_y": 0.0,
+      "hi52": 5.0,
+      "lo52": 5.0
     },
     {
       "symbol": "GGRN",
@@ -5998,7 +6001,7 @@
       "lo52": 0.031
     },
     {
-      "symbol": "AFID",
+      "symbol": "VALMRA",
       "error": "no_data"
     }
   ]
