@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:29:25.810360+00:00",
+  "updated_at": "2026-12-23T19:45:07.026377+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -3854,10 +3854,7 @@
       "cash_basis": "latest reported period",
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس",
-      "div_date": "2018-08-13",
-      "div_amt": 0.173,
-      "div_src": "Yahoo Finance"
+      "name_ar": "جولدن تكس"
     },
     {
       "symbol": "CEFM",
@@ -5727,10 +5724,7 @@
     {
       "symbol": "EGWA",
       "price": 5.0,
-      "name": "General Warehouses of Egypt",
-      "perf_y": 0.0,
-      "hi52": 5.0,
-      "lo52": 5.0
+      "name": "General Warehouses of Egypt"
     },
     {
       "symbol": "GGRN",
@@ -5999,10 +5993,6 @@
       "perf_y": 7.89,
       "hi52": 0.047,
       "lo52": 0.031
-    },
-    {
-      "symbol": "VALMRA",
-      "error": "no_data"
     }
   ]
 }
