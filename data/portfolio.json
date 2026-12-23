@@ -1,5 +1,5 @@
 {
-  "saved_at": "2026-12-23T14:42:09.507Z",
+  "saved_at": "2026-12-23T14:42:16.655Z",
   "lists": [
     {
       "id": "my",
@@ -2373,7 +2373,13 @@
     {
       "id": "lmy08rh2p",
       "name": "Fair Value",
-      "stocks": []
+      "stocks": [
+        {
+          "id": "s626",
+          "symbol": "ADIB",
+          "shares": 1.4967177242888403
+        }
+      ]
     }
   ]
 }
