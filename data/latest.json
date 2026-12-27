@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:11:16.918379+00:00",
+  "updated_at": "2026-12-27T18:37:58.146422+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -3854,10 +3854,7 @@
       "cash_basis": "latest reported period",
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس",
-      "div_date": "2018-08-13",
-      "div_amt": 0.173,
-      "div_src": "Yahoo Finance"
+      "name_ar": "جولدن تكس"
     },
     {
       "symbol": "CEFM",
