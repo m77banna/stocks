@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:59:40.896520+00:00",
+  "updated_at": "2026-12-28T23:33:43.056960+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -403,10 +403,10 @@
       "eps_growth": 214.0,
       "eps_growth_basis": "last fiscal year",
       "peg": 0.03,
-      "target": 82.55,
-      "target_lo": 77.2,
+      "target": 79.53,
+      "target_lo": 73.5,
       "target_hi": 87.9,
-      "target_n": 2,
+      "target_n": 3,
       "ni_fy": 3580711862,
       "ni_growth": 212.7,
       "div_amt": 4.25,
@@ -1275,9 +1275,9 @@
       "pe": 20.82,
       "pe_src": "ttm",
       "eps": 1.837,
-      "eps_growth": 1615.0,
+      "eps_growth": 204.3,
       "eps_growth_basis": "last 12 months",
-      "peg": 0.01,
+      "peg": 0.1,
       "ni_fy": 1123083229,
       "ni_growth": 259.5,
       "div_amt": 0.535,
@@ -1287,7 +1287,7 @@
       "div_yield": 0.93,
       "change_pct": 2.91,
       "perf_y": 119.07,
-      "rev_growth": 77.52,
+      "rev_growth": 31.0,
       "rev_growth_basis": "last 12 months",
       "net_margin": 18.47,
       "net_margin_basis": "last 12 months",
@@ -1584,8 +1584,8 @@
       "hi52": 19.94,
       "lo52": 13.85,
       "name_ar": "سيدي كرير للبتروكيماويات",
-      "div_date": "2025-05-27",
-      "div_amt": 0.8,
+      "div_date": "2026-12-29",
+      "div_amt": 0.5,
       "div_src": "Yahoo Finance"
     },
     {
@@ -3853,7 +3853,10 @@
       "cash_basis": "latest reported period",
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس"
+      "name_ar": "جولدن تكس",
+      "div_date": "2018-08-13",
+      "div_amt": 0.173,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "CEFM",
@@ -5571,7 +5574,10 @@
       "symbol": "RMTV",
       "price": 100.0,
       "name": "Rowad Misr Tourism Investment",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 100.0,
+      "lo52": 100.0
     },
     {
       "symbol": "NBCC",
@@ -5664,37 +5670,55 @@
       "symbol": "MMHC",
       "price": 10.0,
       "name": "El Mamoura Company For Construction & Tourism Development",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "SINA",
       "price": 15.0,
       "name": "Sinai Manganese Company",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 15.0,
+      "lo52": 15.0
     },
     {
       "symbol": "ACFR",
       "price": 10.0,
       "name": "Alexandria Company For Refractories",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "SPRK",
       "price": 10.0,
       "name": "Spark For Acquisition - SPAC",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "PMSC",
       "price": 10.0,
       "name": "Petroleum Marine Services Company",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "EGWA",
       "price": 5.0,
       "name": "General Warehouses of Egypt",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 5.0,
+      "lo52": 5.0
     },
     {
       "symbol": "GGRN",
@@ -5709,19 +5733,28 @@
       "symbol": "NAMI",
       "price": 5.0,
       "name": "National Asset Management And Investment",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 5.0,
+      "lo52": 5.0
     },
     {
       "symbol": "POCO",
       "price": 5.0,
       "name": "Port Said Container And Cargo Handling",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 5.0,
+      "lo52": 5.0
     },
     {
       "symbol": "SIEG",
       "price": 10.0,
       "name": "Egyptian Company for Pipes and Cement Products -Siegwart",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "ALXD",
@@ -5736,25 +5769,37 @@
       "symbol": "ENPI",
       "price": 0.125,
       "name": "Engineering for the Petroleum and Process Industries",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 0.125,
+      "lo52": 0.125
     },
     {
       "symbol": "MITR",
       "price": 6.0,
       "name": "Misr Travel&Touris Egp6",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 6.0,
+      "lo52": 6.0
     },
     {
       "symbol": "EEP",
       "price": 1.0,
       "name": "Egypt Education Platform - EEP",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 1.0,
+      "lo52": 1.0
     },
     {
       "symbol": "CID",
       "price": 10.0,
       "name": "Chemical Development Industries (CID)",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "WATP",
@@ -5769,13 +5814,19 @@
       "symbol": "GROV",
       "price": 1.0,
       "name": "Grova Special Purpose Acquisition Company",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 1.0,
+      "lo52": 1.0
     },
     {
       "symbol": "NMIN",
       "price": 10.0,
       "name": "El Nasr Mining Co Egp10",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "FTNS",
@@ -5790,55 +5841,82 @@
       "symbol": "ELAB",
       "price": 0.1,
       "name": "Egyptian Linear Alkyl Benzene Company",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 0.1,
+      "lo52": 0.1
     },
     {
       "symbol": "NFCI",
       "price": 10.0,
       "name": "ELNASR Co For Fertilizers And Chemical Industries",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "EFAC",
       "price": 10.0,
       "name": "Egyptian Ferro All Egp10",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "APPF",
       "price": 100.0,
       "name": "Alamal Alsharif for Plastics",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 100.0,
+      "lo52": 100.0
     },
     {
       "symbol": "ANCC",
       "price": 10.0,
       "name": "ALNAHDA Industrial Co.",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "KNGC",
       "price": 10.0,
       "name": "EL- Nasr Glass And Crystal",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "YAYT",
       "price": 10.0,
       "name": "Spring & Transportation Needs Manufacturing Co.",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "DCCC",
       "price": 10.0,
       "name": "Damietta Container and Cargo Handling",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 10.0,
+      "lo52": 10.0
     },
     {
       "symbol": "EGOTH",
       "price": 100.0,
       "name": "El Masreyah Touris Egp100",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 100.0,
+      "lo52": 100.0
     },
     {
       "symbol": "PHGC",
@@ -5853,7 +5931,10 @@
       "symbol": "OCAP",
       "price": 1.0,
       "name": "OG Capital For Investments SPAC",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 1.0,
+      "lo52": 1.0
     },
     {
       "symbol": "AIDC",
@@ -5868,7 +5949,10 @@
       "symbol": "HDST",
       "price": 0.1,
       "name": "HEDGESTONE INVESTMENT",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 0.1,
+      "lo52": 0.1
     },
     {
       "symbol": "EITP",
@@ -5883,7 +5967,10 @@
       "symbol": "GEOS",
       "price": 1.0,
       "name": "Geos for trading and contracting",
-      "change_pct": 0.0
+      "change_pct": 0.0,
+      "perf_y": 0.0,
+      "hi52": 1.0,
+      "lo52": 1.0
     },
     {
       "symbol": "HBCO",
