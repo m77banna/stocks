@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:04:03.209714+00:00",
+  "updated_at": "2026-12-30T15:13:11.929153+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -3872,7 +3872,10 @@
       "cash_basis": "latest reported period",
       "hi52": 85.9,
       "lo52": 12.645,
-      "name_ar": "جولدن تكس"
+      "name_ar": "جولدن تكس",
+      "div_date": "2018-08-13",
+      "div_amt": 0.173,
+      "div_src": "Yahoo Finance"
     },
     {
       "symbol": "CEFM",
@@ -6074,6 +6077,10 @@
       "hi52": 9.21,
       "lo52": 6.6,
       "name_ar": "نايل سات"
+    },
+    {
+      "symbol": "EHGC",
+      "error": "no_data"
     }
   ]
 }
