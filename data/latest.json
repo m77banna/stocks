@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:13:11.929153+00:00",
+  "updated_at": "2026-12-30T20:28:44.002667+00:00",
   "source": "TradingView (delayed ~15 min); dividends gaps from Yahoo Finance",
   "stocks": [
     {
@@ -6079,7 +6079,7 @@
       "name_ar": "نايل سات"
     },
     {
-      "symbol": "EHGC",
+      "symbol": "FCMD",
       "error": "no_data"
     }
   ]
